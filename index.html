@@ -1,0 +1,2244 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Japan 2027" />
+  <!-- Koppeling naar jouw eigen vierkante apple-touch-icon.png in dezelfde map -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./apple-touch-icon.png" />
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)" />
+  <title>Reisgids Japan 2027 · Kansai, Setouchi &amp; Kyushu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Text', 'Segoe UI', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --sat: env(safe-area-inset-top, 0px);
+      --sab: env(safe-area-inset-bottom, 0px);
+      --sal: env(safe-area-inset-left, 0px);
+      --sar: env(safe-area-inset-right, 0px);
+      --bg: #f7f5f0;
+      --bg-header: rgba(247, 245, 240, 0.94);
+      --surface: #ffffff;
+      --surface-alt: #f2efe9;
+      --text: #17191c;
+      --text-muted: #5f6672;
+      --border: rgba(23, 25, 28, 0.11);
+      --border-soft: rgba(23, 25, 28, 0.06);
+      --accent: #c83e2b;
+      --accent-soft: #fdf2f0;
+      --accent-border: rgba(200, 62, 43, 0.35);
+      --indigo: #1e3a5f;
+      --indigo-soft: #eef4fa;
+      --moss: #2f5d46;
+      --moss-soft: #edf5f1;
+      --sky-soft: #f0f7ff;
+      --sky-border: #bae0ff;
+      --sky-text: #103a63;
+      --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.04);
+      --shadow-lg: 0 20px 45px rgba(0, 0, 0, 0.24);
+    }
+
+    html.dark {
+      --bg: #0f1115;
+      --bg-header: rgba(15, 17, 21, 0.94);
+      --surface: #171a21;
+      --surface-alt: #222631;
+      --text: #f2f4f7;
+      --text-muted: #9ca3af;
+      --border: rgba(255, 255, 255, 0.12);
+      --border-soft: rgba(255, 255, 255, 0.07);
+      --accent: #f06449;
+      --accent-soft: rgba(240, 100, 73, 0.15);
+      --accent-border: rgba(240, 100, 73, 0.4);
+      --indigo: #60a5fa;
+      --indigo-soft: rgba(96, 165, 250, 0.15);
+      --moss: #34d399;
+      --moss-soft: rgba(52, 211, 153, 0.14);
+      --sky-soft: rgba(56, 189, 248, 0.12);
+      --sky-border: rgba(56, 189, 248, 0.28);
+      --sky-text: #bae6fd;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-top: var(--sat);
+      padding-bottom: calc(92px + var(--sab));
+      padding-left: var(--sal);
+      padding-right: var(--sar);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input {
+      font: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .header-title-wrap {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .header-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-app-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--accent);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .app-title {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .app-subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 1px;
+    }
+
+    .btn-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      box-shadow: var(--shadow-xs);
+      flex-shrink: 0;
+    }
+
+    .btn-icon:active {
+      transform: scale(0.96);
+    }
+
+    .app-main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 14px 16px 0;
+    }
+
+    .sticky-controls {
+      position: sticky;
+      top: 63px;
+      z-index: 20;
+      margin: -14px -16px 12px;
+      padding: 10px 16px;
+      background: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-size: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    .chip-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding-top: 10px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .chip-row::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip-btn {
+      flex-shrink: 0;
+      padding: 8px 13px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .chip-btn.active-indigo {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    .chip-btn.active-moss {
+      background: #2f5d46;
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    .stack-sm { display: flex; flex-direction: column; gap: 10px; }
+    .stack-md { display: flex; flex-direction: column; gap: 14px; }
+    .stack-lg { display: flex; flex-direction: column; gap: 20px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .card.clickable {
+      cursor: pointer;
+      transition: transform 0.14s ease;
+    }
+
+    .card.clickable:active {
+      transform: scale(0.988);
+    }
+
+    .card.highlight {
+      border-color: var(--accent-border);
+    }
+
+    .card-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .eyebrow-accent {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .badge-soft {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .badge-moss {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+      background: var(--moss-soft);
+      color: var(--moss);
+      white-space: nowrap;
+    }
+
+    .badge-indigo {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--indigo-soft);
+      color: var(--indigo);
+      white-space: nowrap;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+
+    .card-sub {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .card-body-text {
+      font-size: 13.5px;
+      margin-top: 10px;
+      line-height: 1.52;
+    }
+
+    .card-footer-row {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .transport-label {
+      font-weight: 600;
+      color: var(--indigo);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .detail-link {
+      font-weight: 600;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .section-heading {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+
+    .bullet-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .bullet-dot {
+      color: var(--accent);
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .stop-row {
+      padding: 12px 0;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .stop-row:first-child {
+      border-top: none;
+      padding-top: 6px;
+    }
+
+    .stop-row:last-child {
+      padding-bottom: 2px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .btn-copy-primary {
+      padding: 9px 14px;
+      border-radius: 11px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #1e3a5f;
+      color: #ffffff;
+    }
+
+    .btn-copy-secondary {
+      padding: 9px 14px;
+      border-radius: 11px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    .btn-copy-primary:active, .btn-copy-secondary:active {
+      transform: scale(0.97);
+    }
+
+    .species-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+      box-shadow: var(--shadow-xs);
+      cursor: pointer;
+    }
+
+    .species-card:active {
+      transform: scale(0.988);
+    }
+
+    .species-media {
+      width: 112px;
+      min-height: 116px;
+      flex-shrink: 0;
+      position: relative;
+      background: var(--surface-alt);
+      border-right: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .species-svg-wrap {
+      position: absolute;
+      inset: 0;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .species-svg-wrap svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .species-img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .species-content {
+      flex: 1;
+      min-width: 0;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .species-title {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-top: 4px;
+    }
+
+    .species-meta {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    .species-desc {
+      font-size: 12.5px;
+      color: var(--text);
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .species-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      padding-top: 2px;
+    }
+
+    .species-where {
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .commons-link {
+      flex-shrink: 0;
+      font-weight: 700;
+      color: var(--indigo);
+      text-decoration: underline;
+    }
+
+    .segmented-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      padding: 4px;
+      border-radius: 15px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .seg-btn {
+      padding: 10px 6px;
+      border-radius: 11px;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .seg-btn.active {
+      background: #c83e2b;
+      color: #ffffff;
+    }
+
+    .btn-full {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .btn-moss { background: #2f5d46; color: #ffffff; }
+    .btn-indigo { background: #1e3a5f; color: #ffffff; }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 14px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      cursor: pointer;
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: #c83e2b;
+      flex-shrink: 0;
+    }
+
+    .check-text {
+      font-size: 13.5px;
+      line-height: 1.48;
+    }
+
+    .check-text.done {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .callout {
+      padding: 13px 14px;
+      border-radius: 15px;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .callout-neutral { background: var(--surface-alt); border: 1px solid var(--border-soft); }
+    .callout-moss { background: var(--moss-soft); border: 1px solid rgba(47, 93, 70, 0.25); }
+    .callout-sky { background: var(--sky-soft); border: 1px solid var(--sky-border); color: var(--sky-text); }
+    .callout-accent { background: var(--accent-soft); border: 1px solid var(--accent-border); }
+
+    .bottom-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      background: var(--bg-header);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      padding-top: 6px;
+      padding-bottom: calc(8px + var(--sab));
+    }
+
+    .dock-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 8px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+    }
+
+    .nav-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 6px 2px;
+      border-radius: 13px;
+      color: var(--text-muted);
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .nav-tab svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      margin-bottom: 3px;
+    }
+
+    .nav-tab span {
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1.15;
+      text-align: center;
+    }
+
+    .nav-tab.active {
+      background: #c83e2b;
+      color: #ffffff;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(0, 0, 0, 0.58);
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0;
+    }
+
+    @media (min-width: 640px) {
+      .modal-backdrop {
+        align-items: center;
+        padding: 16px;
+      }
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 620px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px 24px 0 0;
+      padding: 20px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    @media (min-width: 640px) {
+      .modal-sheet {
+        border-radius: 24px;
+        padding: 24px;
+      }
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--surface-alt);
+      font-weight: 700;
+      font-size: 14px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-body {
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 14px;
+    }
+
+    .modal-media-box {
+      position: relative;
+      width: 100%;
+      height: 210px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    .modal-media-box svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .modal-media-box img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .media-caption-pill {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      z-index: 3;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(0, 0, 0, 0.65);
+      color: #ffffff;
+    }
+
+    .toast-wrap {
+      position: fixed;
+      left: 50%;
+      bottom: 92px;
+      transform: translateX(-50%);
+      z-index: 60;
+      pointer-events: none;
+    }
+
+    .toast-pill {
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #17191c;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      white-space: nowrap;
+    }
+
+    html.dark .toast-pill {
+      background: #ffffff;
+      color: #17191c;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-title-wrap">
+        <div class="header-title-row">
+          <img
+            src="./apple-touch-icon.png"
+            alt="Japan 2027"
+            class="header-app-icon"
+            onerror="this.style.display='none'"
+          />
+          <div style="min-width:0;">
+            <h1 class="app-title">Reisgids Japan 2027</h1>
+            <p class="app-subtitle">12 mei – 2 juni 2027 · 22 dagen · Kansai, Setouchi &amp; Kyushu</p>
+          </div>
+        </div>
+      </div>
+      <button id="themeToggleBtn" type="button" aria-label="Wissel licht/donker thema" class="btn-icon">🌓</button>
+    </div>
+  </header>
+
+  <!-- Hoofdinhoud -->
+  <main id="appMain" class="app-main"></main>
+
+  <!-- Onderste navigatiebalk (5 tabs) -->
+  <nav class="bottom-dock" aria-label="Hoofdnavigatie">
+    <div class="dock-inner">
+      <button data-tab="itinerary" type="button" class="nav-tab active">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+          <line x1="16" y1="2" x2="16" y2="6" />
+          <line x1="8" y1="2" x2="8" y2="6" />
+          <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+        <span>22 Dagen</span>
+      </button>
+
+      <button data-tab="stays" type="button" class="nav-tab">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+          <path d="M9 22V12h6v10" />
+        </svg>
+        <span>Hotels &amp; OV</span>
+      </button>
+
+      <button data-tab="mapcodes" type="button" class="nav-tab">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M12 21s-6-5.35-6-10a6 6 0 0 1 12 0c0 4.65-6 10-6 10z" />
+          <circle cx="12" cy="11" r="2.2" />
+        </svg>
+        <span>Mapcodes</span>
+      </button>
+
+      <button data-tab="wildlife" type="button" class="nav-tab">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z" />
+          <path d="M16 8L2 22M17.5 15H9" />
+        </svg>
+        <span>Natuur</span>
+      </button>
+
+      <button data-tab="lists" type="button" class="nav-tab">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M9 11l3 3L22 4" />
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+        </svg>
+        <span>Lijsten</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Detail Modal / Bottom Sheet -->
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div id="modalSheet" role="dialog" aria-modal="true" class="modal-sheet">
+      <div class="modal-head">
+        <div id="modalHeader" style="min-width: 0; flex: 1;"></div>
+        <button id="closeModalBtn" type="button" aria-label="Sluiten" class="modal-close">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast melding -->
+  <div id="toastContainer" class="toast-wrap hidden">
+    <div id="toastMessage" class="toast-pill"></div>
+  </div>
+
+  <script>
+    const TRIP_DATA = {
+      flights: [
+        {
+          leg: 'Heenreis · Wo 12 mei – Do 13 mei 2027',
+          badge: 'CX 270 & CX 596',
+          steps: [
+            '12:20 uur: Vertrek Schiphol (AMS) met Cathay Pacific CX 270 (Airbus A350 Premium Economy) ➔ Aankomst Hong Kong (HKG) om 06:10 uur (+1 dag). Overstap: 2u 00m.',
+            '08:10 uur: Vertrek Hong Kong (HKG) met CX 596 ➔ Aankomst Osaka Kansai (KIX) om 12:55 uur.'
+          ]
+        },
+        {
+          leg: 'Terugreis · Di 1 juni – Wo 2 juni 2027',
+          badge: 'CX 595 & CX 271',
+          steps: [
+            '18:30 uur: Vertrek Osaka Kansai (KIX) met CX 595 ➔ Aankomst Hong Kong (HKG) om 21:40 uur. Overstap: 1u 35m.',
+            '23:15 uur: Vertrek Hong Kong (HKG) met CX 271 ➔ Aankomst Schiphol (AMS) om 06:55 uur (+1 dag).'
+          ]
+        }
+      ],
+
+      days: [
+        {
+          day: 1,
+          date: 'Woensdag 12 mei',
+          phase: 'fase1',
+          phaseLabel: 'Treinweek',
+          title: 'Vertrek uit Amsterdam',
+          emoji: '✈️',
+          location: 'Schiphol (AMS) ➔ Hong Kong (HKG)',
+          transport: 'Cathay Pacific CX 270 (A350 Premium Economy)',
+          summary: '12:20 uur vertrek vanaf Schiphol richting Hong Kong (aankomst 06:10 uur +1 dag, overstap 2u 00m). Reiskousen aan, rustig in de vakantiestemming komen en triggers voor onrustige benen vermijden.',
+          details: [
+            '12:20 uur: Vertrek vanaf Schiphol met Cathay Pacific vlucht CX 270 (Airbus A350 Premium Economy) richting Hong Kong.',
+            '06:10 uur (+1 dag): Aankomst Hong Kong (HKG), overstap van 2u 00m.',
+            'Vluchttips: trek reiskousen (klasse 1 compressie) al vóór vertrek aan, wandel op Schiphol en in HKG 15–20 min. stevig door, vermijd alcohol/cafeïne/snelle suikers en let op Rij 31 dat de voetensteun niet in de knieholte drukt.'
+          ],
+          seasonNote: 'Start van de reis; elk uur even enkelpompen en stretchen tijdens de vlucht.',
+          rainTip: 'Vluchtdag: houd CPAP-apparaat, medisch paspoort/doktersverklaring en mentholgel/warmtepleister in je handbagage.'
+        },
+        {
+          day: 2,
+          date: 'Donderdag 13 mei',
+          phase: 'fase1',
+          phaseLabel: 'Treinweek',
+          title: 'Aankomst in Osaka & Geurende Rozentuinen',
+          emoji: '🌹',
+          location: 'KIX ➔ Osaka (Zentis Osaka)',
+          transport: 'Los Haruka Discount Ticket + Suica (metro)',
+          summary: '12:55 uur landen op KIX, Visit Japan Web QR-codes gebruiken, JR-West Pass ophalen/activeren (start 14 mei) en met Haruka Express naar Osaka. Middagwandeling in Kitahama en de bloeiende rozentuin van Nakanoshima Park.',
+          details: [
+            '12:55 uur: Landen op Kansai Airport (KIX). Met de QR-codes van Visit Japan Web vlot door immigratie en douane.',
+            'Haal de fysieke 7-daagse JR-West Sanyo-San\'in Pass op en activeer deze met startdatum 14 mei (geldig van 14 t/m 20 mei).',
+            'Reis vandaag met een los Haruka Discount Ticket op de Haruka Express naar Osaka Station (laatste stukje naar Zentis Osaka in Dojima te voet of per taxi) en gebruik Suica voor de metro.',
+            'Middag & Avond: Inchecken en wandelen door Kitahama (third-wave koffietentjes langs het water) naar Nakanoshima Park.'
+          ],
+          seasonNote: 'In Nakanoshima Park staan midden mei ca. 3.700 rozenstruiken volop in bloei.',
+          rainTip: 'Bij regen: koffiestop in Kitahama, overdekte passages rond Umeda/Dojima of het Nakanoshima Museum of Art.'
+        },
+        {
+          day: 3,
+          date: 'Vrijdag 14 mei',
+          phase: 'fase1',
+          phaseLabel: 'Treinweek',
+          title: 'Stadsverkenning, Koffie & Gachapon in Osaka',
+          emoji: '🏯',
+          location: 'Osaka (Umeda / Sakuranomiya / Nakanoshima)',
+          transport: 'Fysieke JR-West Pass (JR) + Suica (Metro)',
+          summary: 'Eerste dag van de 7-daagse JR-West Pass. Optionele ochtendrun langs Sakuranomiya & Nakanoshima (9,0–9,2 km), rustig in het Japanse ritme komen en langs Gachapon no Depato in HEP FIVE (Umeda).',
+          details: [
+            'Ochtendoptie: Hardlooprondje van ca. 9 km langs het water van Sakuranomiya en het eiland Nakanoshima.',
+            'Eerste dag van de 7-daagse JR-West Pass: gebruik de fysieke pas voor de JR Osaka Loop Line en Suica voor de Osaka Metro.',
+            'Bezoek Gachapon no Depato in HEP FIVE (Umeda) voor een enorme wand aan bijzondere capsule-automaten. Overnachting: Zentis Osaka.'
+          ],
+          seasonNote: 'Heerlijke vrije stadsdag op eigen tempo zonder strakke reistijden.',
+          rainTip: 'Bij regen: gigantisch overdekt winkel- en tunnelnetwerk onder Umeda/Osaka Station en HEP FIVE.'
+        },
+        {
+          day: 4,
+          date: 'Zaterdag 15 mei',
+          phase: 'fase1',
+          phaseLabel: 'Treinweek',
+          title: 'Extra Ontspanningsdag Osaka & Optioneel Katsuo-ji',
+          emoji: '☕',
+          location: 'Osaka (Nakazakicho / Karahori / Optioneel Minoh)',
+          transport: 'Fysieke JR-West Pass + Suica (Metro)',
+          summary: 'Dwalen door vooroorlogse houten steegjes in Nakazakicho en Karahori, musea op Nakanoshima of Montbell Umeda/Namba. Optionele halve dag: Katsuo-ji (duizenden rode Daruma-poppetjes) & Minoh Falls.',
+          details: [
+            'Overdag: Verken Nakazakicho (vooroorlogse houten nagaya-panden, vintagewinkels, ateliers en specialty coffee) en Karahori (authentieke overdekte winkelstraatjes en ambachtswinkels).',
+            'Combineer dit eventueel met moderne architectuur en musea op Nakanoshima of een bezoek aan Montbell in Umeda/Namba voor een lichte daypack.',
+            'Optioneel uitstapje (halve dag): Vanuit Umeda met de metro naar Minoh-Kayano + directe bus of korte taxi (ca. 50–60 min. reistijd) naar bergtempel Katsuo-ji vol duizenden rode Daruma-poppetjes, eventueel te combineren met een boswandeling naar de Minoh Falls.'
+          ],
+          seasonNote: 'Frisgroene heuvels in Minoh en rustige weekendwandeling door karakteristieke wijken.',
+          rainTip: 'Bij regen: Karahori Shotengai is grotendeels overdekt, evenals de musea op Nakanoshima en de winkels in Umeda.'
+        },
+        {
+          day: 5,
+          date: 'Zondag 16 mei',
+          phase: 'fase1',
+          phaseLabel: 'Treinweek',
+          title: 'Met de Shinkansen naar Hiroshima',
+          emoji: '🚄',
+          location: 'Shin-Osaka ➔ Hiroshima',
+          transport: 'Sanyo Shinkansen (JR-West Pass) + Hiroden-tram (Suica)',
+          summary: 'In krap 1,5 uur met de Shinkansen (kies stoelen links A/B!) naar Hiroshima. Peace Memorial Park, A-Bomb Dome, Peace Memorial Museum (tijdslot) en ’s avonds Hiroshima-style Okonomiyaki.',
+          details: [
+            'Ochtend: Reserveer gratis zitplaatsen bij de groene automaat op de JR-pas (Nozomi/Mizuho). Kies stoelen aan de linkerkant (stoel A/B) voor uitzicht op Himeji Castle en de Seto Binnenzee.',
+            'Koffers afgeven bij Via Inn Prime Hiroshima Shinkansenguchi.',
+            'Middag: Bezoek aan Peace Memorial Park, A-Bomb Dome en het Peace Memorial Museum (vooraf gereserveerd tijdslot-ticket). Shukkeien-tuin is een flexibele buffer (kan ook woensdagochtend).',
+            'Maak een ritje met de historische Hiroden-tram (Suica) en eet ’s avonds Hiroshima-style Okonomiyaki.'
+          ],
+          seasonNote: 'Zonnig lenteweer langs de Seto Binnenzee tijdens de treinrit.',
+          rainTip: 'Bij regen: het Peace Memorial Museum en Okonomimura (gebouw vol bakplaten) zijn volledig overdekt.'
+        },
+        {
+          day: 6,
+          date: 'Maandag 17 mei',
+          phase: 'fase1',
+          phaseLabel: 'Treinweek',
+          title: 'Het Heilige Eiland Miyajima',
+          emoji: '⛩️',
+          location: 'Hiroshima ➔ Miyajimaguchi ➔ Miyajima',
+          transport: 'Lokale JR-trein + JR-veerboot (JR-West Pass)',
+          summary: 'Met trein en JR-veerboot naar Miyajima (¥ 100 eilandbelasting op Suica). Drijvende rode Torii van Itsukushima, Daisho-in tempel vol Boeddhabeeldjes met mutsjes, optioneel Mount Misen en gegrilde oesters.',
+          details: [
+            'Route: Lokale JR-trein naar Miyajimaguchi + JR-veerboot naar Miyajima (beide gedekt door de JR-pas; ¥ 100 eilandbelasting bij de pier tappen met Suica).',
+            'Bewonder het Itsukushima-heiligdom met de drijvende rode Torii-poort en wandel door de Daisho-in tempel (honderden beeldjes met gebreide mutsjes).',
+            'Optioneel: Met de kabelbaan of te voet naar de top van Mount Misen voor panorama over de eilanden, of rustig door de stillere straatjes en bosranden wandelen. Proef Momiji Manju en gegrilde oesters.'
+          ],
+          seasonNote: 'Let op de tamme Sikaherten langs de waterkant (houd papieren kaartjes en eten uit hun buurt).',
+          rainTip: 'Bij regen: de overdekte galerijen van Itsukushima, de Daisho-in tempelhallen en de winkelstraat blijven goed begaanbaar.'
+        },
+        {
+          day: 7,
+          date: 'Dinsdag 18 mei',
+          phase: 'fase1',
+          phaseLabel: 'Treinweek',
+          title: 'Havenstadje Onomichi & De Shimanami Kaido',
+          emoji: '🚲',
+          location: 'Hiroshima ➔ Onomichi (en optioneel Ikuchijima)',
+          transport: 'Shinkansen + lokale JR-trein (JR-West Pass)',
+          summary: 'Heuvelachtig havenstadje Onomichi: Temple Walk, kattensteegjes, kabelbaan naar Senkoji Park. Daarna fietsen over de eerste brug(gen) van de Shimanami Kaido of met de veerboot naar Setoda (Ikuchijima).',
+          details: [
+            'Reis op de JR-pas met Shinkansen en lokale trein naar Onomichi.',
+            'Wandel de sfeervolle Temple Walk en kattensteegjes, en zweef met de kabelbaan omhoog naar Senkoji Park voor uitzicht over de scheepswerven en eilanden.',
+            'Kies ter plekke op basis van wind, weer en energie: fiets huren bij de haven voor de eerste brug(gen) van de Shimanami Kaido, of de veerboot naar Setoda op Ikuchijima nemen.'
+          ],
+          seasonNote: 'Fotogenieke buurtkatten in de steile steegjes van Onomichi en uitzicht op de Seto Binnenzee.',
+          rainTip: 'Bij regen of harde wind: sla het fietsen over en pak de veerboot naar Setoda (Hirayama Ikuo Museum) of eet Onomichi Ramen bij het station.'
+        },
+        {
+          day: 8,
+          date: 'Woensdag 19 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Van Hiroshima naar het Culinaire Fukuoka',
+          emoji: '🍜',
+          location: 'Hiroshima ➔ Fukuoka (Hakata)',
+          transport: 'Sanyo Shinkansen (JR-West Pass)',
+          summary: 'Ochtendrun langs de rivierdelta van Hiroshima (8,8 km) en wandeling door Shukkeien-tuin. ’s Middags in 1 uur met de Shinkansen naar Hakata Station en ’s avonds Tonkotsu Ramen & yakitori bij de Yatai-kraampjes.',
+          details: [
+            'Ochtend in Hiroshima: hardlooprondje langs de rivierdelta (8,8 km) en rustige wandeling door de klassieke Shukkeien-tuin vlak bij het hotel.',
+            'Middag: Met de Shinkansen op de JR-pas in 1 uur onder de zeestraat door naar Hakata Station (Fukuoka).',
+            'Avond: Inchecken bij JR Kyushu Hotel Blossom Fukuoka en aanschuiven bij de Yatai-eetkraampjes in Nakasu of Tenjin.'
+          ],
+          seasonNote: 'Extra ontspannen avond in Fukuoka als rustige aanloop naar de roadtrip.',
+          rainTip: 'Bij regen: onder Hakata Station en in Canal City Hakata zijn talloze overdekte ramen- en gyoza-restaurants.'
+        },
+        {
+          day: 9,
+          date: 'Donderdag 20 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Volledige Ontspannings- & Stadsdag in Fukuoka',
+          emoji: '☕',
+          location: 'Fukuoka (Daimyo / Tenjin / Ohori Park / Uminonakamichi)',
+          transport: 'Laatste dag JR-West Pass + Suica (Metro/Veerboot)',
+          summary: 'Laatste geldigheidsdag van de JR-West Pass. Dwalen door Daimyo en Tenjin, relaxen in Ohori Park, Gachapon in Canal City Hakata, of een optionele veerboottocht naar de bloemenvelden van Uminonakamichi Seaside Park.',
+          details: [
+            'Ochtendoptie: Hardlopen langs de haven en kust (8,5 km).',
+            'Overdag: Platenzaken, vintage en specialty coffee in Daimyo & Tenjin, wandelen in Ohori Park en Gachapon-machines bekijken in Canal City Hakata (Bandai Namco Cross Store, 4e verdieping).',
+            'Optionele boottocht: Vanaf Bayside Place Hakata in 15–20 min. met de veerboot naar Uminonakamichi Seaside Park (rozentuinen en voorjaarsbloemen volop in bloei; huur een fiets bij de ingang).'
+          ],
+          seasonNote: 'Laatste dag van de JR-West Pass; vanaf morgen gaat al het lokale OV op Suica.',
+          rainTip: 'Bij regen: uitgebreide overdekte Tenjin Underground Shopping Mall (Tenchika) en Canal City Hakata.'
+        },
+        {
+          day: 10,
+          date: 'Vrijdag 21 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Fukuoka & De Irissenbloei in Dazaifu',
+          emoji: '🌸',
+          location: 'Fukuoka ➔ Dazaifu Tenman-gū',
+          transport: 'Lokale trein / Nishitetsu (Suica)',
+          summary: 'Ochtendrun langs Maizuru Castle & Ohori Park (8,8 km). Uitstapje per trein naar Dazaifu Tenman-gū (bloeiende Japanse irissen), het golvende Kyushu National Museum en warme Umegae Mochi.',
+          details: [
+            'Ochtendoptie: Hardlopen vanuit het hotel naar Maizuru Park en de verende baan van Ohori Park (8,8 km).',
+            'Uitstapje (op Suica): Met de trein naar Dazaifu Tenman-gū, waar eind mei duizenden paarse en witte irissen (Hanashobu) in de tempelvijvers bloeien.',
+            'Bezoek het naastgelegen Kyushu National Museum en eet een warme Umegae Mochi langs de tempelstraat.'
+          ],
+          seasonNote: 'Eind mei start de bloei van duizenden Hanashobu-irissen in Dazaifu.',
+          rainTip: 'Bij regen: het gigantische, overdekte Kyushu National Museum biedt urenlang droge cultuur en architectuur.'
+        },
+        {
+          day: 11,
+          date: 'Zaterdag 22 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Start Roadtrip: Fukuoka ➔ Yufuin (~120 km)',
+          emoji: '♨️',
+          location: 'Hakata Station ➔ Yufuin (Yufuin Baien Garden Resort)',
+          transport: 'Huurauto Compact SUV + ETC-kaart (Oita Expressway)',
+          summary: '09:00 uur huurauto ophalen bij Toyota Rent a Car Hakata. Via de Oita Expressway (optionele stop Sakuradaki Waterfall) naar bergdorp Yufuin: Floral Village, Showa Retro Park, Kinrin-meer, privé-rotenburo en vuurvliegjes.',
+          details: [
+            '09:00 uur: Compact SUV + ETC-kaart ophalen bij Toyota Rent a Car Hakata (NL rijbewijs + Internationaal Rijbewijs 1949 + fysieke creditcard). Links houden en via Kuko-dori de Oita Expressway op.',
+            'Optionele stop onderweg: Sakuradaki Waterfall bij afrit Amagase Takatsuka IC (Mapcode 202 355 837*63, 6–10 min. lopen).',
+            'In Yufuin (Mapcode ryokan: 269 329 589): struinen door Yufuin Floral Village en het naastgelegen Yufuin Showa Retro Park (Yufuin Showa-kan), wandelen langs het Kinrin-meer en genieten van jullie eigen privé-rotenburo.',
+            'Avond (20:00–21:00 uur): Na het Kaiseki-diner avondwandeling langs de beekjes rond het Kinrin-meer voor honderden vuurvliegjes (Hotaru).'
+          ],
+          seasonNote: 'Magische vuurvliegjes (Hotaru) langs de zuivere bergbeekjes van Yufuin tussen 20:00 en 21:00 uur.',
+          rainTip: 'Regen-alternatief: sla Sakuradaki Waterfall over; in Yufuin zijn Yufuin Showa Retro Park (grotendeels overdekt), Comico Art Museum Yufuin, Café La Ruche en je eigen privé-rotenburo ideale droge opties.'
+        },
+        {
+          day: 12,
+          date: 'Zondag 23 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Yufuin ➔ Yamanami Highway ➔ Mount Aso (~95 km)',
+          emoji: '🌋',
+          location: 'Yufuin ➔ Kuju Flower Park ➔ Daikanbo ➔ Aso Farm Land',
+          transport: 'Huurauto (Yamanami Highway / Route 11)',
+          summary: 'Vroege ochtendrun door mistig Yufuin (8,0 km). Koningsetappe over de Yamanami Highway langs Kuju Flower Park, Daikanbo, Kusasenri-ga-hama en de Nakadake-krater. Overnachting in koepelhuisje bij Aso Farm Land.',
+          details: [
+            'Ochtendoptie: Hardlooprondje van 8,0 km door de ochtendmist langs de rijstvelden van Yufuin en het Kinrin-meer.',
+            'De Koningsetappe: Rijd over de panoramische Yamanami Highway (Route 11) door het Kuju-gebergte en stop bij Kuju Flower Park (269 128 537*33, voorjaarsbloemen & rozen op 850 m).',
+            'Highlights Aso: Uitzichtpunt Daikanbo (256 878 130*41), Kusasenri Observatory & grasvlakte Kusasenri-ga-hama (256 456 766*63) en – indien open qua vulkanisch gas – de Nakadake-krater (256 460 193).',
+            'Aso Farm Land (256 480 803*66): rijd naar de aparte hotelgasten-parking (Wellness Resort / Kenko no Mori). Sleuteluitgifte vanaf 16:00 uur; halfpension in BIG FARM Restaurant.'
+          ],
+          seasonNote: 'Check vooraf de live vulkaanstatus van Nakadake (aso-volcano.jp/eng).',
+          rainTip: 'Regen- & mist-alternatief: sla Daikanbo en de krater over en bezoek het Aso Volcano Museum (met live kratercamera’s) of Kuju Winery.'
+        },
+        {
+          day: 13,
+          date: 'Maandag 24 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Mount Aso ➔ Mystiek Takachiho (~65 km)',
+          emoji: '🌲',
+          location: 'Mount Aso ➔ Shirakawa ➔ Kamishikimi ➔ Takachiho',
+          transport: 'Huurauto (Route 265 / 325)',
+          summary: 'Via de kristalheldere Shirakawa-bronnen en de bemoste Kamishikimi Kumanoza Shrine naar Takachiho. Direct kaartjes halen bij Amaterasu Railway, optioneel Amano Iwato grot en ’s avonds Yokagura-dansen.',
+          details: [
+            'Ochtendstops: Shirakawa-bronnen (256 312 634*55) en de sprookjesachtige, met mos begroeide Kamishikimi Kumanoza Shrine (256 379 371*35).',
+            'Optionele stop: Tokubetto Rice Terraces in Oshikata (330 767 346*44) – parkeer langs de doorgaande weg en rijd niet de smalle veldpaden op.',
+            'Actie bij aankomst Takachiho: Rijd direct eerst naar Amaterasu Railway (330 772 303*03) voor kaartjes voor het openluchttreintje over het 105 meter hoge spoorviaduct.',
+            'Middag & Avond: Optioneel Amanoiwato Shrine & grot Amano Yasukawara (330 837 671). Om 20:00 uur te voet naar Takachiho Shrine voor de gemaskerde Yokagura-avonddans. Overnachting: Hotel Grateful Takachiho.'
+          ],
+          seasonNote: 'Eind mei staan de rijstterrassen van Tokubetto onder water met frisgroene jonge rijstscheuten.',
+          rainTip: 'Regen-alternatief: overdekte streekmarkt Takachiho Gamadase Market (330 711 200) met Restaurant Nagomi (Takachiho Beef).'
+        },
+        {
+          day: 14,
+          date: 'Dinsdag 25 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Takachiho Gorge ➔ Kasteelstad Kumamoto (~85 km)',
+          emoji: '🚣',
+          location: 'Takachiho Gorge ➔ Kumamoto (KOKO HOTEL Premier)',
+          transport: 'Huurauto (Route 218 + Kyushu Expressway)',
+          summary: '08:30 uur roeien in de basaltkloof van Takachiho Gorge vlak langs de Manai-waterval. Daarna naar Kumamoto: parkeren in Sakuramachi Parking onder het hotel, Kumamoto Castle en ’s avonds Kumamoto Ramen.',
+          details: [
+            'Vroege ochtend (08:30 uur): Parkeer bij Oshioi Parking 1 (330 711 760*60) en stap in jullie vooraf gereserveerde roeibootje langs de Manai-waterval in Takachiho Gorge.',
+            'Rit naar Kumamoto: Navigeer rechtstreeks naar de vlakke parkeergarage Sakuramachi Kumamoto Parking (29 459 422*52, hoogte 2,10 m, lift naar receptie op 14F) direct onder KOKO HOTEL Premier Kumamoto.',
+            'Middag & Avond: Wandel in 5–7 min. naar Kumamoto Castle, Sakuranobaba Josaien en de eetgalerijen (Shinshigai/Shimotori), of bezoek Suizenji Jojuen (29 433 464*18). Eet ’s avonds Kumamoto Ramen met zwarte knoflookolie.'
+          ],
+          seasonNote: 'Het vroege tijdslot van 08:30 uur geeft prachtig ochtendlicht in de kloof vóór de drukte uit.',
+          rainTip: 'Regen-alternatief: bij harde regen varen de bootjes niet; mijd de gladde trappen in de kloof en winkel droog in Sakuramachi en de overdekte Shimotori/Shinshigai arcades.'
+        },
+        {
+          day: 15,
+          date: 'Woensdag 26 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Kumamoto ➔ Veerboot Ariake-zee ➔ Nagasaki (~115 km + 30m boot)',
+          emoji: '⛴️',
+          location: 'Kumamoto Port ➔ Shimabara ➔ Nagasaki (Candeo Hotels)',
+          transport: 'Huurauto + Kumamoto Ferry (Ocean Arrow)',
+          summary: 'Met huurauto en al op de snelle Kumamoto Ferry naar Shimabara. Via het schiereiland (optioneel zwavelbronnen van Unzen Jigoku) naar Nagasaki. Parkeren in Reference Doza Park en genieten van de SkySpa op het dak.',
+          details: [
+            'De Overtocht: Rijd naar Kumamoto Port Ferry Terminal (415 356 182) en vaar in 30 min. met de Ocean Arrow over de Ariake-zee naar Shimabara.',
+            'Optionele wildcard onderweg: Omweg via de kokende zwavelbronnen van Unzen Jigoku (173 556 446) op het schiereiland Shimabara als de dag ruim loopt.',
+            'Aankomst Nagasaki: Navigeer NIET op het hotel (straat voor de deur is 13:00–19:00 uur voetgangerszone), maar direct naar Reference Doza Park (44 240 614*70, hoogte 2,30 m, ¥ 1.200/24u) op 1 min. lopen van CANDEO HOTELS Nagasaki Shinchi Chinatown.'
+          ],
+          seasonNote: 'Kijk op de Ariake-zee uit naar de vinloze Indische bruinvis (Sunameri) en de slikken van Shimabara.',
+          rainTip: 'Regen-alternatief: de Kumamoto Ferry vaart gewoon (droog binnen met koffie); sla bij nat weer Unzen Jigoku over en rijd direct naar Reference Doza Park.'
+        },
+        {
+          day: 16,
+          date: 'Donderdag 27 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Historisch Nagasaki & Mount Inasa (Autovrije dag)',
+          emoji: '🚋',
+          location: 'Nagasaki (Dejima / Glover Garden / Mount Inasa)',
+          transport: 'Historische stadstrams (Suica) + kabelbaan',
+          summary: 'Rustdag voor de auto. Ochtendrun langs Dejima Wharf (8,2 km). Met de stadstram naar Dejima, Glover Garden, Oranda-zaka en Vredespark. Tegen zonsondergang met de kabelbaan naar Mount Inasa.',
+          details: [
+            'Ochtendoptie: Vlak hardlooprondje van 8,2 km langs Dejima Wharf en het groene Seaside Park.',
+            'Overdag (op Suica): Met de nostalgische stadstrams naar het voormalige Nederlandse handelseiland Dejima, Glover Garden, de hellingen van Oranda-zaka (Dutch Slope) en het Vredespark & Atoombommuseum.',
+            'Proef tussendoor Castella-cake en een kom Champon. Avond: kabelbaan naar de top van Mount Inasa (Inasayama) voor het beroemde nachtpanorama.'
+          ],
+          seasonNote: 'Let in de straten van Nagasaki op de beroemde "kromstaartkatten" (Kagi-shippo), nazaten van VOC-scheepskatten.',
+          rainTip: 'Regen-alternatief: overdekt Nagasaki Atomic Bomb Museum, historische pakhuizen op Dejima, Hamanomachi Arcade en de SkySpa van het hotel.'
+        },
+        {
+          day: 17,
+          date: 'Vrijdag 28 mei',
+          phase: 'fase2',
+          phaseLabel: 'Fukuoka & Roadtrip',
+          title: 'Nagasaki ➔ Omura-baai ➔ Imari ➔ Karatsu ➔ Fukuoka',
+          emoji: '🏺',
+          location: 'Nagasaki ➔ Imari (Okawachiyama) ➔ Karatsu ➔ Hakata',
+          transport: 'Huurauto (Optie A kustroute ~190–195 km / Optie B snelweg ~155 km)',
+          summary: 'Slotetappe van de roadtrip! Optie A: binnendoor langs de Omura-baai naar pottenbakkersdorp Okawachiyama (Imari), Karatsu Castle, dennenbos Niji-no-Matsubara (Karatsu Burger!) en optioneel Itoshima. Auto aftanken en inleveren bij Hakata.',
+          details: [
+            'Optie A (Binnendoor langs de Omura-baai – ~190–195 km / 3u 15m – 3u 30m): Vanuit Nagasaki via Isahaya langs de glinsterende kustroute van de Omura-baai noordwaarts richting de porseleinsteden Imari (verborgen pottenbakkersdorpje Okawachiyama, Mapcode 104 512 849) en optioneel Arita (104 274 367*77).',
+            'Langs de kust naar Fukuoka: Via Karatsu Castle (182 402 737*36) en dwars door het dennenbos Niji-no-Matsubara (182 408 112 – stop voor een Karatsu Burger!). Bij ruime tijd optioneel Yobuko (182 722 076*80) of de witte Torii van Sakurai Futamigaura op Itoshima (224 756 322*82).',
+            'Optie B (Snelweg – ~155 km / ca. 2u 00m): Snel alternatief rechtstreeks via de Nagasaki & Kyushu Expressway naar Hakata Station.',
+            'Namiddag: Vlak voor Hakata volgooien met Regular (rode hendel) en inleveren bij Toyota Rent a Car Hakata (13 321 450*75). Overnachting: Tokyu Stay Hakata (eigen was-droogcombinatie op de kamer!).'
+          ],
+          seasonNote: 'Was vanavond alvast jullie kleren op de kamer van Tokyu Stay Hakata zodat morgen alles fris met de koffers mee kan!',
+          rainTip: 'Regen-alternatief: kies Optie B (snelweg ~2u) met eventueel één overdekte stop bij het Kyushu Ceramic Museum in Arita (gratis entree).'
+        },
+        {
+          day: 18,
+          date: 'Zaterdag 29 mei',
+          phase: 'fase3',
+          phaseLabel: 'Ferry, Kobe & Osaka',
+          title: 'Koffers Vooruitsturen & Hankyu Nachtferry',
+          emoji: '🚢',
+          location: 'Fukuoka ➔ Mojiko / Shinmoji ➔ Nachtferry naar Kobe',
+          transport: 'Takkyubin bagageservice + JR-trein (Suica) + Hankyu Ferry',
+          summary: 'Grote koffers bij de receptie via Takkyubin vooruitsturen naar Osaka. Licht reizen met weekendtas: vrije dag in Fukuoka (of strand/cafés in Itoshima), optioneel Mojiko Retro en ’s avonds de Hankyu Nachtferry.',
+          details: [
+            'Slimme bagage-actie (Takkyubin): Lever vanochtend de grote koffers in bij de receptie van Tokyu Stay Hakata om ze voor een paar euro per koffer rechtstreeks vooruit te sturen naar Hotel Keihan Namba Grande in Osaka.',
+            'Overdag: Ongedwongen vrije dag in Fukuoka of bij mooi weer met de trein naar de kust en cafés van Itoshima.',
+            'Namiddag / Avond: Met de trein (op Suica) naar Kokura/Moji (eventueel korte stop in havenwijk Mojiko Retro) en de gratis shuttlebus naar Shinmoji Ferry Terminal voor de Hankyu Ferry (privékajuit en openlucht-onsen aan boord).'
+          ],
+          seasonNote: 'Heerlijk licht reizen met alleen een kleine weekendtas of rugzak voor de boot en Kobe!',
+          rainTip: 'Bij regen: relaxte koffiedag in Fukuoka en ’s avonds heerlijk warm in de binnen-onsen aan boord van de Hankyu Ferry.'
+        },
+        {
+          day: 19,
+          date: 'Zondag 30 mei',
+          phase: 'fase3',
+          phaseLabel: 'Ferry, Kobe & Osaka',
+          title: 'Aankomst Kobe ➔ Himeji Castle & Koko-en ➔ Osaka',
+          emoji: '🏯',
+          location: 'Kobe (Rokko Island) ➔ Himeji ➔ Osaka (Namba)',
+          transport: 'Rokko Liner + JR Kobe Line (Suica)',
+          summary: 'Na aankomst van de ferry licht doorreizen naar Himeji Station voor het spierwitte Himeji Castle en tuin Koko-en. Daarna terug via Kobe naar Hotel Keihan Namba Grande in Osaka, waar de koffers al klaarstaan.',
+          details: [
+            'Ochtend & Vroege middag: Vanaf Rokko Island met de Rokko Liner en JR Kobe Line (op Suica, ca. 50–55 min.) naar Himeji Station.',
+            'Bezoek het iconische spierwitte Himeji Castle en de naastgelegen landschapstuin Koko-en (kleine tas kan in een kluisje op het station).',
+            'Vrijblijvend alternatief: Liever in Kobe blijven? Dit weekend vindt in Meriken Park het Greenroom Festival plaats.',
+            'Middag: Per trein (Suica) door naar Hotel Keihan Namba Grande in Osaka, waar jullie vooruitgestuurde koffers al netjes klaarstaan.'
+          ],
+          seasonNote: 'Zonder grote koffers is de doorreis langs Himeji Castle superlicht en ontspannen.',
+          rainTip: 'Bij regen: Himeji Castle is van binnen te bezoeken, of kies voor een overdekte lunch met Kobe Beef rond station Sannomiya.'
+        },
+        {
+          day: 20,
+          date: 'Maandag 31 mei',
+          phase: 'fase3',
+          phaseLabel: 'Ferry, Kobe & Osaka',
+          title: 'Muziek, Vintage, Cultuur & Culinaire Finale in Osaka',
+          emoji: '🎶',
+          location: 'Osaka (Amerikamura / Den Den Town / Nakazakicho / Karahori)',
+          transport: 'Te voet & Osaka Metro (Suica)',
+          summary: 'Laatste volle dag in Japan: platenzaken en vintage in Amerikamura, elektronica/retro in Den Den Town (15–20 min. lopen), of Nakazakicho/Karahori. Tax-Free inkopen en een feestelijk afscheidsdiner.',
+          details: [
+            'Overdag: Struin langs de onafhankelijke platen- en muziekwinkels in Amerikamura en wandel in 15–20 min. door naar Den Den Town.',
+            'Of pak met de metro (Suica) nog een keer de creatieve steegjes van Nakazakicho en Karahori mee.',
+            'Haal de laatste Tax-Free souvenirs (bewaar alle bonnen en paspoort!) en sluit de reis ’s avonds feestelijk af met een afscheidsdiner in Osaka.'
+          ],
+          seasonNote: 'Controleer vanavond of alle Tax-Free bonnen klaarliggen voor de paspoortscan op Kansai Airport.',
+          rainTip: 'Bij regen: Namba Parks, Namba Walk en de overdekte winkelstraten rond Shinsaibashi liggen direct naast het hotel.'
+        },
+        {
+          day: 21,
+          date: 'Dinsdag 1 juni',
+          phase: 'fase3',
+          phaseLabel: 'Ferry, Kobe & Osaka',
+          title: 'Laatste Koffie in Osaka & Terugvlucht',
+          emoji: '🛫',
+          location: 'Osaka (Namba) ➔ Kansai Airport (KIX) ➔ Hong Kong',
+          transport: 'Nankai Rapi:t (38 min) + Cathay Pacific CX 595 & CX 271',
+          summary: 'Koffers bij het hotel laten staan voor een rustige laatste ochtend met pour-over koffie en lunch. Rond 15:15 uur koffers pakken en met de Nankai Rapi:t naar KIX voor de terugvlucht om 18:30 uur.',
+          details: [
+            'Ochtend & Vroege middag: Uitchecken, koffers in bewaring geven bij de 24-uurs receptie van Hotel Keihan Namba Grande en nog één keer genieten van specialty coffee en lunch in Osaka.',
+            '15:15–15:30 uur: Koffers ophalen en in 5–6 min. (grotendeels overdekt via Namba Parks) naar Nankai Namba Station lopen voor de rechtstreekse Nankai Rapi:t (38 min.) naar Kansai Airport (KIX).',
+            'Scan op KIX voor de douanecontrole je paspoort bij de Tax-Free balie / Visit Japan Web. 18:30 uur vlucht CX 595 naar HKG (overstap 1u 35m) en 23:15 uur vlucht CX 271 naar Amsterdam.'
+          ],
+          seasonNote: 'Denk op de terugvlucht weer aan de reiskousen en voldoende water/elektrolyten.',
+          rainTip: 'De route van Hotel Keihan Namba Grande naar Nankai Namba Station loopt grotendeels overdekt via Namba Parks.'
+        },
+        {
+          day: 22,
+          date: 'Woensdag 2 juni',
+          phase: 'fase3',
+          phaseLabel: 'Ferry, Kobe & Osaka',
+          title: 'Welkom Thuis!',
+          emoji: '🏡',
+          location: 'Amsterdam Schiphol (AMS)',
+          transport: 'Cathay Pacific CX 271',
+          summary: '06:55 uur landen op Schiphol met een koffer vol mooie verhalen, foto’s en Japanse herinneringen.',
+          details: [
+            '06:55 uur: Landing op Amsterdam Schiphol (AMS).'
+          ],
+          seasonNote: 'Einde van een onvergetelijke reis van 22 dagen door Kansai, Setouchi en Kyushu.',
+          rainTip: 'Welkom terug in Nederland!'
+        }
+      ],
+
+      accommodations: [
+        { dates: '13 mei – 16 mei', nights: 3, city: 'Osaka', name: 'Zentis Osaka', status: 'Gereserveerd', note: 'Stijlvol designhotel in Dojima/Umeda, op loopafstand van Kitahama & Nakanoshima Park.' },
+        { dates: '16 mei – 19 mei', nights: 3, city: 'Hiroshima', name: 'Via Inn Prime Hiroshima Shinkansenguchi', status: 'Gereserveerd', note: 'Direct bij het Shinkansen-station met grote openbare onsen.' },
+        { dates: '19 mei – 22 mei', nights: 3, city: 'Fukuoka', name: 'JR Kyushu Hotel Blossom Fukuoka', status: 'Gereserveerd', note: 'Ruime kamers vlak bij Hakata Station (Chikushi-zijde).' },
+        { dates: '22 mei – 23 mei', nights: 1, city: 'Yufuin', name: 'Yufuin Baien Garden Resort', status: 'Gereserveerd', note: 'Traditionele luxe ryokan incl. halfpension (Kaiseki) & eigen privé-rotenburo.' },
+        { dates: '23 mei – 24 mei', nights: 1, city: 'Regio Aso', name: 'Aso Farm Land (Kenko no Mori)', status: 'Gereserveerd (Trip.com)', note: 'Bijzondere koepelhuisjes op de vulkaanhelling incl. halfpension in BIG FARM Restaurant.' },
+        { dates: '24 mei – 25 mei', nights: 1, city: 'Takachiho', name: 'Hotel Grateful Takachiho', status: 'Gereserveerd (Trip.com)', note: 'Centraal aan de hoofdstraat in Mitai, gratis parkeren, 24-uurs FamilyMart beneden, 7–8 min. lopen naar Takachiho Shrine.' },
+        { dates: '25 mei – 26 mei', nights: 1, city: 'Kumamoto', name: 'KOKO HOTEL Premier Kumamoto', status: 'Gereserveerd', note: 'Deluxe King Room boven het Sakuramachi-complex, op 5 min. lopen van Kumamoto Castle en eetgalerijen.' },
+        { dates: '26 mei – 28 mei', nights: 2, city: 'Nagasaki', name: 'CANDEO HOTELS Nagasaki Shinchi Chinatown', status: 'Gereserveerd', note: 'King Room met SkySpa/openlucht-onsen op het dak, vlak bij Chinatown en Dejima.' },
+        { dates: '28 mei – 29 mei', nights: 1, city: 'Fukuoka', name: 'Tokyu Stay Hakata', status: 'Gereserveerd', note: 'Moderate Double Room met eigen was-droogcombinatie op de kamer, 7–8 min. lopen van Toyota Rent a Car.' },
+        { dates: '29 mei – 30 mei', nights: 1, city: 'Op zee', name: 'Hankyu Ferry (Shinmoji ➔ Kobe)', status: 'Gepland (2 mnd vooraf)', note: 'Privékajuit + openlucht-onsen aan boord.' },
+        { dates: '30 mei – 1 juni', nights: 2, city: 'Osaka', name: 'Hotel Keihan Namba Grande', status: 'Gereserveerd', note: 'Standard Double in Namba Parks South, 24-uursreceptie, 5–6 min. lopen naar Nankai Namba Station.' }
+      ],
+
+      mapcodeDays: [
+        {
+          dayTitle: 'Dag 11 · Za 22 mei: Fukuoka ➔ Yufuin (~120 km)',
+          stops: [
+            { name: 'Toyota Rent a Car (Hakata Station)', mapcode: '13 321 450*75', phone: '092-441-0100', note: 'Start- én inleverpunt op 28 mei (Chikushi Exit)' },
+            { name: 'JR Kyushu Hotel Blossom Fukuoka', mapcode: '13 319 862*44', phone: '092-413-8787', note: 'Hotel bij Hakata Station' },
+            { name: 'Sakuradaki Waterfall (Optionele stop)', mapcode: '202 355 837*63', phone: '0973-57-2166', note: 'Vlak bij afrit Amagase Takatsuka IC, 6–10 min. lopen' },
+            { name: 'Yufuin Baien Garden Resort', mapcode: '269 329 589', phone: '0977-28-8288', note: 'Eigen gratis parkeerplaats bij de ryokan' },
+            { name: 'Kinrin-meer (Betaald parkeren)', mapcode: '269 359 552*41', phone: '', note: 'Handig als je niet vanuit Baien loopt' }
+          ]
+        },
+        {
+          dayTitle: 'Dag 12 · Zo 23 mei: Yufuin ➔ Yamanami Highway ➔ Mount Aso (~95 km)',
+          stops: [
+            { name: 'Kokonoe Yume Suspension Bridge', mapcode: '269 012 125*71', phone: '0973-73-3800', note: 'Optionele stop langs de bergroute' },
+            { name: 'Kuju Flower Park', mapcode: '269 128 537*33', phone: '0974-76-1422', note: 'Voorjaarsbloemen & rozen op 850 m hoogte, gratis parkeren' },
+            { name: 'Daikanbo Uitzichtpunt (Aso)', mapcode: '256 878 130*41', phone: '0967-32-3856', note: 'Panoramisch uitzicht over de Aso-caldera' },
+            { name: 'Kusasenri-ga-hama & Aso Volcano Museum', mapcode: '256 456 766*63', phone: '0967-34-2111', note: 'Grote parking op de grasvlakte incl. Kusasenri Observatory' },
+            { name: 'Mount Aso Nakadake Krater', mapcode: '256 460 193', phone: '0967-34-1600', note: 'Bovenste parkeerplaats bij de kratermond' },
+            { name: 'Aso Farm Land (Hotelgasten-parking)', mapcode: '256 480 803*66', phone: '0967-67-3737', note: 'Volg borden Wellness Resort / Kenko no Mori (incheck vanaf 16:00)' }
+          ]
+        },
+        {
+          dayTitle: 'Dag 13 · Ma 24 mei: Mount Aso ➔ Takachiho (~65 km)',
+          stops: [
+            { name: 'Shirakawa-bronnen (Shirakawa Suigen)', mapcode: '256 312 634*55', phone: '0967-62-9999', note: 'Kristalheldere bergbron in Zuid-Aso' },
+            { name: 'Kamishikimi Kumanoza Shrine', mapcode: '256 379 371*35', phone: '0967-62-1111', note: 'Gratis bezoekersparkeerplaats onderaan het pad' },
+            { name: 'Tokubetto Rice Terraces (Optioneel)', mapcode: '330 767 346*44', phone: '', note: 'Parkeer langs doorgaande weg (smalle veldpaden mijden)' },
+            { name: 'Amaterasu Railway (Takachiho)', mapcode: '330 772 303*03', phone: '0982-72-3216', note: 'Eerst hierheen rijden voor treinkaartjes!' },
+            { name: 'Amanoiwato Shrine (West Shrine)', mapcode: '330 837 671', phone: '0982-74-8239', note: 'Startpunt wandeling naar heilige grot Amano Yasukawara' },
+            { name: 'Hotel Grateful Takachiho', mapcode: '', phone: '0982-72-4111', note: 'Navigeer op tel.nr. · Gratis parkeren voor de deur' },
+            { name: 'Takachiho Shrine (Yokagura-dans)', mapcode: '330 741 348*85', phone: '0982-72-2413', note: '10 min. lopen vanaf het hotel (voorstelling 20:00 uur)' }
+          ]
+        },
+        {
+          dayTitle: 'Dag 14 · Di 25 mei: Takachiho Gorge ➔ Kumamoto (~85 km)',
+          stops: [
+            { name: 'Takachiho Gorge (Oshioi Parking 1)', mapcode: '330 711 760*60', phone: '0982-72-2068', note: 'Parkeerplaats direct beneden bij de roeibootjes (08:30 uur)' },
+            { name: 'Suizenji Jojuen Garden (Kumamoto)', mapcode: '29 433 464*18', phone: '096-383-0074', note: 'Parkeerplaats direct naast de landschapstuin' },
+            { name: 'Kumamoto Castle (Ninomaru Parking)', mapcode: '29 489 225', phone: '096-352-5900', note: 'Grote parkeerplaats boven bij het kasteel' },
+            { name: 'KOKO HOTEL Premier Kumamoto (Sakuramachi Parking)', mapcode: '29 459 422*52', phone: '096-355-6700', note: 'Vlakke parkeergarage onder Sakuramachi (hoogte 2,10 m, lift naar 14F)' }
+          ]
+        },
+        {
+          dayTitle: 'Dag 15 & 16 · Wo 26 & Do 27 mei: Kumamoto ➔ Ferry ➔ Nagasaki (~115 km)',
+          stops: [
+            { name: 'Kumamoto Port Ferry Terminal', mapcode: '415 356 182', phone: '096-311-4100', note: 'Vertrek Kumamoto Ferry (Ocean Arrow) naar Shimabara' },
+            { name: 'Unzen Jigoku (Optionele wildcard)', mapcode: '173 556 446', phone: '0957-73-3434', note: 'Kokende zwavelbronnen op schiereiland Shimabara' },
+            { name: 'Reference Doza Park (Parking Candeo Nagasaki)', mapcode: '44 240 614*70', phone: '095-823-4120', note: 'Navigeer hierheen i.p.v. hotel (straat voor hotel is 13–19u autovrij). 2,30 m hoog, ¥ 1.200/24u' },
+            { name: 'Dejima Wharf (Nagasaki Haven)', mapcode: '443 854 802', phone: '095-811-1677', note: 'Havenpromenade (tram is makkelijker)' },
+            { name: 'Mount Inasa Uitzichtpunt (Inasayama)', mapcode: '443 882 815*46', phone: '095-861-3640', note: 'Parkeerplaats bij park/kabelbaan' }
+          ]
+        },
+        {
+          dayTitle: 'Dag 17 · Vr 28 mei: Nagasaki ➔ Omura-baai ➔ Imari ➔ Karatsu ➔ Fukuoka',
+          stops: [
+            { name: 'Imari – Okawachiyama (Porseleindorp)', mapcode: '104 512 849', phone: '0955-22-6333', note: 'Gratis bezoekersparkeerplaats bij de ingang van het dorp' },
+            { name: 'Arita Porseleinstadje (Optioneel)', mapcode: '104 274 367*77', phone: '0955-43-2121', note: 'Nabij Okawachiyama & Kyushu Ceramic Museum' },
+            { name: 'Karatsu Castle (Parkeerplaats aan zee)', mapcode: '182 402 737*36', phone: '0955-72-5697', note: 'Parkeren direct onder het kasteel aan het water' },
+            { name: 'Niji-no-Matsubara (Dennenboskustweg)', mapcode: '182 408 112', phone: '0955-56-6937', note: 'Kustroute door dennenbos (stop voor een Karatsu Burger!)' },
+            { name: 'Itoshima – Sakurai Futamigaura (Optioneel)', mapcode: '224 756 322*82', phone: '092-322-2098', note: 'Witte Torii in zee & strandcafés op Optie A' },
+            { name: 'Toyota Rent a Car (Hakata Station)', mapcode: '13 321 450*75', phone: '092-441-0100', note: 'Eindpunt roadtrip (vlak daarvoor aftanken op Regular)' }
+          ]
+        }
+      ],
+
+      wildlife: [
+        {
+          id: 'tobi',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          name: 'Zwarte Wouw',
+          jp: 'Tobi (トビ)',
+          latin: 'Milvus migrans',
+          where: 'Hiroshima, Fukuoka & Nagasaki',
+          wikiFile: 'Milvus_migrans_lineatus_Osaka.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Milvus+migrans+lineatus+Japan&type=image',
+          svgType: 'raptor',
+          desc: 'Dé roofvogel van Japan met gevorkte staart en fluitende roep. Cirkelt laag boven rivieren en havens — let buiten goed op je snack!'
+        },
+        {
+          id: 'mejiro',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          name: 'Japanse Brilvogel',
+          jp: 'Mejiro (メジロ)',
+          latin: 'Zosterops japonicus',
+          where: 'Bloeiende bomen in parken',
+          wikiFile: 'Zosterops_japonicus_(with_Sakura).JPG',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Zosterops_japonicus_(with_Sakura).JPG',
+          svgType: 'mejiro',
+          desc: 'Olijfgroen parkjuweeltje met spierwitte oogring; trekt in groepjes door bloeiende bomen en struiken in tempeltuinen.'
+        },
+        {
+          id: 'sika',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          name: 'Sikahert van Miyajima',
+          jp: 'Nihon-jika (ニホンジカ)',
+          latin: 'Cervus nippon',
+          where: 'Miyajima',
+          wikiFile: 'Cervus_nippon_Miyajima.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Cervus+nippon+Miyajima&type=image',
+          svgType: 'deer',
+          desc: 'Heilige, tamme herten die vrij langs de waterkant en het Itsukushima-heiligdom wandelen. Houd papieren kaartjes en snacks goed uit hun buurt!'
+        },
+        {
+          id: 'mutsugoro',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          name: 'Slijkkruiper (Mutsugoro)',
+          jp: 'Mutsugoro (ムツゴロウ)',
+          latin: 'Boleophthalmus pectinirostris',
+          where: 'Slikken van de Ariake-zee (Shimabara)',
+          wikiFile: 'Boleophthalmus_pectinirostris_(ムツゴロウ).jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Boleophthalmus_pectinirostris_(%E3%83%A0%E3%83%84%E3%82%B4%E3%83%AD%E3%82%A6).jpg',
+          svgType: 'mudskipper',
+          desc: 'Amfibische moddervis met bolle ogen bovenop de kop die bij eb over de droogvallende slikken van de Ariake-zee wandelt en springt.'
+        },
+        {
+          id: 'firefly',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          name: 'Genji-vuurvliegje',
+          jp: 'Genji-botaru (ゲンジボタル)',
+          latin: 'Nipponoluciola cruciata',
+          where: 'Bergbeekjes Yufuin (20:00–21:00 uur)',
+          wikiFile: 'Luciola_cruciata.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Luciola+cruciata&type=image',
+          svgType: 'firefly',
+          desc: 'Zweeft op 22 mei na zonsondergang met honderden tegelijk als zacht pulserende groengele lichtjes boven de beekjes rond het Kinrin-meer.'
+        },
+        {
+          id: 'pheasant',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          name: 'Groene Fazant (Nationale Vogel)',
+          jp: 'Kiji (キジ)',
+          latin: 'Phasianus versicolor',
+          where: 'Rijstvelden Yufuin & grashellingen Aso',
+          wikiFile: 'Phasianus_versicolor.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Phasianus_versicolor.jpg',
+          svgType: 'pheasant',
+          desc: 'Endemische nationale vogel van Japan! Smaragdgroen mannetje met scharlakenrode gezichtslellen; goed te spotten tijdens de ochtendrun in Yufuin.'
+        },
+        {
+          id: 'tanuki',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          name: 'Tanuki (Japanse Wasbeerhond)',
+          jp: 'Tanuki (タヌキ)',
+          latin: 'Nyctereutes viverrinus',
+          where: 'Schemering in Yufuin, Kuju & Aso',
+          wikiFile: 'Nyctereutes_procyonoides_viverrinus.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Nyctereutes_procyonoides_viverrinus.jpg',
+          svgType: 'tanuki',
+          desc: 'Het echte voorbeeld achter de keramieken beeldjes: een schuwe, nachtactieve hondachtige met een donker wasbeermasker.'
+        },
+        {
+          id: 'kamoshika',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          name: 'Japanse Bosgems (Kamoshika)',
+          jp: 'Nihon-kamoshika (ニホンカモシカ)',
+          latin: 'Capricornis crispus',
+          where: 'Rotswanden Takachiho & bergen Aso',
+          wikiFile: 'Capricornis_crispus_(head_s4).jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Capricornis_crispus_(head_s4).jpg',
+          svgType: 'serow',
+          desc: 'Prehistorisch ogend, streng beschermd zoogdier met dikke grijswitte vacht; klimt moeiteloos op steile rotswanden.'
+        },
+        {
+          id: 'newt',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          name: 'Japanse Vuursalamander',
+          jp: 'Akahara-imori (アカハライモリ)',
+          latin: 'Cynops pyrrhogaster',
+          where: 'Heldere bosbeekjes bij Amano Iwato',
+          wikiFile: 'Cynops_pyrrhogaster_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Cynops_pyrrhogaster_01.jpg',
+          svgType: 'newt',
+          desc: 'Kleine zwarte watersalamander met een knaloranje/rode gevlekte buik in kristalheldere, koele bosbeekjes en rotspoeltjes.'
+        },
+        {
+          id: 'oruri',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          name: 'Blauwe Niltava',
+          jp: 'Ōruri (オオルリ)',
+          latin: 'Cyanoptila cyanomelana',
+          where: 'Kronendak Kamishikimi & Takachiho',
+          wikiFile: 'Cyanoptila_cyanomelana_male_crying.JPG',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Cyanoptila_cyanomelana_male_crying.JPG',
+          svgType: 'oruri',
+          desc: 'Diep kobaltblauwe rug en kop met zwarte keel en spierwitte buik in de oude bergbossen van Kyushu.'
+        }
+      ],
+
+      foodRegions: [
+        {
+          region: 'Osaka · De Keuken van Japan',
+          items: [
+            { dish: 'Takoyaki', desc: 'Krokant vanbuiten, romig vanbinnen met octopus en bonito-vlokken.', spots: 'Wanaka (Sennichimae/Namba) of Kukuru (Dotonbori)' },
+            { dish: 'Kansai-style Okonomiyaki', desc: 'Hartige pannenkoek waarin kool, beslag en varkensbuik of zeevruchten door elkaar zijn gemengd.', spots: 'Mizuno (Dotonbori) of Kiji (Takimi-koji onder Umeda Sky Building)' },
+            { dish: 'Kushikatsu', desc: 'Gefrituurde spiesjes in knapperig jasje (nooit twee keer dippen in de gezamenlijke sausbak!).', spots: 'Daruma (Shinsekai/Dotonbori) of Yaekatsu (Janjan Yokocho)' }
+          ]
+        },
+        {
+          region: 'Hiroshima, Miyajima & Onomichi',
+          items: [
+            { dish: 'Hiroshima-style Okonomiyaki', desc: 'In laagjes op de teppan gebakken met crêpe, kool, taugé, yakisoba-noedels en ei.', spots: 'Hassho of Suigun (Okonomimura) of Rei-chan (Hiroshima Station ekie)' },
+            { dish: 'Kaki (Oesters) & Anago-meshi', desc: 'Vlezige oesters van de houtskoolgrill en gelakte zeepaling op dashi-rijst.', spots: 'Yakigaki no Hayashi (Miyajima) & Anagomeshi Ueno (bij de pier)' },
+            { dish: 'Momiji Manju & Onomichi Ramen', desc: 'Gefrituurde esdoornblad-cakejes en rijke sojabouillon met platte noedels.', spots: 'Momijido Honten (Miyajima) & Shukaen of Tsutafuji (Onomichi)' }
+          ]
+        },
+        {
+          region: 'Fukuoka, Yufuin, Aso, Takachiho, Kumamoto & Nagasaki',
+          items: [
+            { dish: 'Hakata Tonkotsu Ramen & Motsunabe', desc: 'Romige varkensbottenbouillon met dunne noedels en warme hotpot in Fukuoka.', spots: 'Hakata Issou, Shin-Shin & Yamanaka' },
+            { dish: 'Akaushi-don & Takachiho Beef', desc: 'Mals roodbruin Aso-rund op rijst en Miyazaki Wagyu in de bergen.', spots: 'Imakin Shokudo (Aso) & Restaurant Nagomi (Takachiho)' },
+            { dish: 'Kumamoto Ramen, Champon & Karatsu Burger', desc: 'Zwarte knoflookolie in Kumamoto, rijke noedelsoep in Nagasaki en burger in het dennenbos.', spots: 'Kokutei, Shikairo & Karatsu Burger Matsubaraten' }
+          ]
+        }
+      ],
+
+      runs: [
+        {
+          id: 'run1',
+          title: 'Route 1: Osaka · Kitahama, Sakuranomiya & Nakanoshima',
+          dist: '~9,0 km',
+          start: 'Zentis Osaka',
+          desc: 'Vlak en grotendeels autovrij langs het water van de Okawa-rivier, het groene Kema Sakuranomiya Park en de rozentuin van Nakanoshima.',
+          url: 'https://www.google.com/maps/dir/34.6913,135.5065/34.6923,135.5110/34.7085,135.5195/34.6925,135.4950/34.6913,135.5065'
+        },
+        {
+          id: 'run2',
+          title: 'Route 2: Hiroshima · Rivierdelta, Kasteel & Peace Park',
+          dist: '~8,8 km',
+          start: 'Via Inn Prime Hiroshima Shinkansenguchi',
+          desc: 'Over de verlaagde rivierpaden langs Shukkeien, Hiroshima Castle, A-Bomb Dome en Peace Memorial Park.',
+          url: 'https://www.google.com/maps/dir/34.3976,132.4754/34.4002,132.4675/34.4025,132.4590/34.3955,132.4536/34.3892,132.4542/34.3860,132.4668/34.3976,132.4754'
+        },
+        {
+          id: 'run3a',
+          title: 'Route 3A: Fukuoka · Maizuru Castle & Ohori Park Lus',
+          dist: '~8,8 km',
+          start: 'JR Kyushu Hotel Blossom Fukuoka',
+          desc: 'Direct vanaf het hotel door rustig Tenjin naar de kasteelruïnes van Maizuru Park en de verende 2km-hardloopbaan van Ohori Park.',
+          url: 'https://www.google.com/maps/dir/33.5936,130.4063/33.5919,130.4024/33.5861,130.3832/33.5866,130.3763/33.5915,130.3752/33.5815,130.3765/33.5880,130.4015/33.5936,130.4063'
+        },
+        {
+          id: 'run4',
+          title: 'Route 4: Yufuin · Rijstvelden, Oita-rivier & Kinrin-meer',
+          dist: '~8,0 km',
+          start: 'Yufuin Baien Garden Resort',
+          desc: 'Ochtendrun rond 06:30 uur door de mistige vallei met zicht op Mount Yufu, langs de Oita-rivier en het dampende Kinrin-meer.',
+          url: 'https://www.google.com/maps/dir/33.2558,131.3524/33.2625,131.3551/33.2685,131.3620/33.2662,131.3688/33.2601,131.3655/33.2558,131.3524'
+        }
+      ],
+
+      checklists: [
+        {
+          category: 'Boekingskalender & Openstaande Acties',
+          items: [
+            { id: 'act_flights', text: 'Vluchten Cathay Pacific boeken (12 mei heen – 1 juni terug, A350 Premium Economy) + CPAP-apparaat aanmelden als medische handbagage.' },
+            { id: 'act_car', text: 'Huurauto vastleggen bij Toyota Rent a Car Hakata (22–28 mei, Compact SUV + ETC-kaart) + Kumamoto Ferry (26 mei) noteren.' },
+            { id: 'act_ferry', text: 'Eind maart 2027 (exact 2 mnd vooraf): Privékajuit reserveren op de Hankyu Ferry Shinmoji ➔ Kobe voor za 29 mei 2027.' },
+            { id: 'act_april', text: 'Medio april 2027 (1 mnd vooraf): 7-daagse JR-West Sanyo-San\'in Area Pass kopen + Yokagura-dans Takachiho (24 mei 20:00) + tijdslot Hiroshima Peace Memorial Museum (16 mei) reserveren.' },
+            { id: 'act_vjw', text: 'Begin mei 2027 (2 wkn vooraf): Visit Japan Web invullen (Zentis Osaka) + Internationaal Rijbewijs (model 1949) halen bij ANWB.' },
+            { id: 'act_boat', text: 'Dinsdag 11 mei 2027 (exact 2 wkn vooraf om 09:00 Japanse tijd!): Roeibootje Takachiho Gorge (08:30/09:00 uur) reserveren voor di 25 mei.' }
+          ]
+        },
+        {
+          category: 'Essentiële Documenten & Pasjes',
+          items: [
+            { id: 'doc_passport', text: 'Paspoorten (ook onderweg op zak voor JR-pas, hotels en Tax-Free aankopen) + paspoortgegevens in Cathay-profiel.' },
+            { id: 'doc_drive', text: 'Nederlands Rijbewijs + fysiek Internationaal Rijbewijs (Model 1949) + fysieke Creditcard (met pincode) op naam hoofdbestuurder.' },
+            { id: 'doc_cards', text: 'Pinpas op Wereld-dekking + fysieke Suica partner + digitale Suica op Express Travel in Apple Wallet.' },
+            { id: 'doc_med', text: 'Voucher JR-West Pass, Visit Japan Web QR-codes, Europees Medicijnpaspoort + Engelstalige doktersverklaring CPAP.' }
+          ]
+        }
+      ]
+    };
+
+    const state = {
+      activeTab: 'itinerary',
+      phaseFilter: 'all',
+      daySearch: '',
+      habitatFilter: 'all',
+      wildlifeSearch: '',
+      listSubTab: 'food',
+      checkedItems: JSON.parse(localStorage.getItem('japan2027_checks_v2') || '{}')
+    };
+
+    const wikiCache = new Map();
+
+    function getSpeciesSvg(type) {
+      const icons = {
+        raptor: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#eef4fa"/><path d="M18 66 Q45 34 60 56 Q75 34 102 66 Q76 62 60 76 Q44 62 18 66Z" fill="#5c4033"/><circle cx="60" cy="49" r="7" fill="#5c4033"/></svg>`,
+        mejiro: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#edf7ed"/><ellipse cx="62" cy="66" rx="22" ry="15" fill="#65a30d"/><circle cx="46" cy="52" r="11" fill="#65a30d"/><circle cx="44" cy="50" r="4.5" fill="#ffffff"/></svg>`,
+        deer: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#fef3c7"/><ellipse cx="64" cy="68" rx="24" ry="15" fill="#b45309"/><circle cx="40" cy="40" r="9" fill="#b45309"/></svg>`,
+        mudskipper: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#e7e5e4"/><ellipse cx="62" cy="68" rx="28" ry="12" fill="#57534e"/><circle cx="42" cy="54" r="5" fill="#ffffff"/><circle cx="51" cy="54" r="5" fill="#ffffff"/></svg>`,
+        firefly: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#0f172a"/><circle cx="60" cy="76" r="14" fill="#bef264"/><ellipse cx="60" cy="56" rx="8" ry="14" fill="#1e293b"/></svg>`,
+        pheasant: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#ecfdf5"/><ellipse cx="56" cy="66" rx="20" ry="14" fill="#15803d"/><circle cx="42" cy="48" r="9" fill="#1e3a8a"/></svg>`,
+        tanuki: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#f5efe6"/><circle cx="60" cy="64" r="26" fill="#927558"/><ellipse cx="49" cy="60" rx="8" ry="6" fill="#292524"/><ellipse cx="71" cy="60" rx="8" ry="6" fill="#292524"/></svg>`,
+        serow: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#eef2f6"/><circle cx="60" cy="66" r="24" fill="#d1d5db"/><path d="M50 44 L46 26 M70 44 L74 26" stroke="#1f2937" stroke-width="4" stroke-linecap="round"/></svg>`,
+        newt: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#fff1f2"/><path d="M26 60 Q58 46 94 64" stroke="#18181b" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M36 62 Q58 55 76 64" stroke="#ef4444" stroke-width="6" fill="none" stroke-linecap="round"/></svg>`,
+        oruri: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#eff6ff"/><ellipse cx="62" cy="68" rx="21" ry="15" fill="#1d4ed8"/><circle cx="45" cy="50" r="11" fill="#1e40af"/></svg>`
+      };
+      return icons[type] || icons.mejiro;
+    }
+
+    async function fetchWikimediaThumb(fileTitle, fallbackQuery = '', width = 320) {
+      const cacheKey = `${fileTitle}_${fallbackQuery}_${width}`;
+      if (wikiCache.has(cacheKey)) return wikiCache.get(cacheKey);
+      const cleanLatin = (fallbackQuery || '').split('/')[0].replace(/\(.*?\)/g, '').trim();
+      try {
+        if (fileTitle) {
+          const endpoint = `https://commons.wikimedia.org/w/api.php?action=query&titles=File:${encodeURIComponent(fileTitle)}&prop=imageinfo&iiprop=url&iiurlwidth=${width}&format=json&origin=*`;
+          const res = await fetch(endpoint);
+          if (res.ok) {
+            const data = await res.json();
+            const firstPage = Object.values(data?.query?.pages || {})[0];
+            const directUrl = firstPage?.imageinfo?.[0]?.thumburl || firstPage?.imageinfo?.[0]?.url || null;
+            if (directUrl) {
+              wikiCache.set(cacheKey, directUrl);
+              return directUrl;
+            }
+          }
+        }
+        if (cleanLatin) {
+          const searchEndpoint = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(cleanLatin)}&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url&iiurlwidth=${width}&format=json&origin=*`;
+          const sRes = await fetch(searchEndpoint);
+          if (sRes.ok) {
+            const sData = await sRes.json();
+            const validPage = Object.values(sData?.query?.pages || {}).find((p) => {
+              const u = p?.imageinfo?.[0]?.thumburl || p?.imageinfo?.[0]?.url || '';
+              return /\.(jpg|jpeg|png|webp)/i.test(u);
+            });
+            const foundUrl = validPage?.imageinfo?.[0]?.thumburl || validPage?.imageinfo?.[0]?.url || null;
+            if (foundUrl) {
+              wikiCache.set(cacheKey, foundUrl);
+              return foundUrl;
+            }
+          }
+        }
+        wikiCache.set(cacheKey, null);
+        return null;
+      } catch (err) {
+        wikiCache.set(cacheKey, null);
+        return null;
+      }
+    }
+
+    async function hydrateVisibleWildlifeImages() {
+      const imgs = Array.from(document.querySelectorAll('img[data-wiki-file]'));
+      for (const img of imgs) {
+        const file = img.getAttribute('data-wiki-file');
+        const latin = img.getAttribute('data-wiki-latin') || '';
+        const width = parseInt(img.getAttribute('data-wiki-width') || '320', 10);
+        fetchWikimediaThumb(file, latin, width).then((url) => {
+          if (url && document.body.contains(img)) {
+            img.src = url;
+            img.classList.remove('hidden');
+            img.onerror = () => img.classList.add('hidden');
+          }
+        });
+      }
+    }
+
+    function applyInitialTheme() {
+      const saved = localStorage.getItem('japan2027_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('japan2027_theme', isDark ? 'dark' : 'light');
+      showToast(isDark ? 'Donkere modus ingeschakeld' : 'Lichte modus ingeschakeld');
+    }
+
+    function showToast(msg) {
+      const container = document.getElementById('toastContainer');
+      const textEl = document.getElementById('toastMessage');
+      textEl.textContent = msg;
+      container.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        container.classList.add('hidden');
+      }, 2200);
+    }
+
+    function copyText(text, label) {
+      if (!text) return;
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} gekopieerd: ${text}`);
+      } catch (e) {
+        showToast(`Kopieer handmatig: ${text}`);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function renderItinerary() {
+      const filteredDays = TRIP_DATA.days.filter((d) => {
+        const matchPhase = state.phaseFilter === 'all' || d.phase === state.phaseFilter;
+        const q = state.daySearch.trim().toLowerCase();
+        const matchQuery = !q ||
+          d.title.toLowerCase().includes(q) ||
+          d.location.toLowerCase().includes(q) ||
+          d.summary.toLowerCase().includes(q) ||
+          d.date.toLowerCase().includes(q);
+        return matchPhase && matchQuery;
+      });
+
+      const phases = [
+        { id: 'all', label: 'Alle 22 dagen' },
+        { id: 'fase1', label: 'Fase 1 · Treinweek' },
+        { id: 'fase2', label: 'Fase 2 · Kyushu' },
+        { id: 'fase3', label: 'Fase 3 · Ferry & Osaka' }
+      ];
+
+      return `
+        <div class="sticky-controls">
+          <input id="daySearchInput" type="search" value="${state.daySearch.replace(/"/g, '&quot;')}"
+            placeholder="Zoek op stad, tempel, Katsuo-ji, ferry, Aso..."
+            class="search-input" />
+          <div class="chip-row">
+            ${phases.map((p) => `
+              <button type="button" data-phase="${p.id}"
+                class="chip-btn ${state.phaseFilter === p.id ? 'active-indigo' : ''}">
+                ${p.label}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="stack-sm">
+          ${filteredDays.length === 0 ? `
+            <div class="card" style="text-align:center; padding: 28px 16px;">
+              <p class="card-sub">Geen dagen gevonden voor "${state.daySearch}".</p>
+            </div>
+          ` : filteredDays.map((d) => `
+            <article data-day-detail="${d.day}" class="card clickable">
+              <div class="card-top-row">
+                <span class="eyebrow-accent">Dag ${d.day} · ${d.date}</span>
+                <span class="badge-soft">${d.phaseLabel}</span>
+              </div>
+              <h2 class="card-title">${d.emoji} ${d.title}</h2>
+              <p class="card-sub">${d.location}</p>
+              <p class="card-body-text">${d.summary}</p>
+              <div class="card-footer-row">
+                <span class="transport-label">🚆 ${d.transport}</span>
+                <span class="detail-link">Details &amp; regenplan ➔</span>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderStaysAndTransport() {
+      return `
+        <div class="stack-lg">
+          <section class="card highlight">
+            <div class="card-top-row">
+              <span class="eyebrow-accent" style="text-transform:uppercase; letter-spacing:0.04em;">Gouden Vuistregel · 13 t/m 20 mei</span>
+            </div>
+            <ul class="bullet-list" style="margin-top:10px;">
+              <li><span class="bullet-dot">•</span><span><strong>Do 13 mei (Aankomst):</strong> Los <em>Haruka Discount Ticket</em> (KIX ➔ Osaka) + <strong>Suica</strong> voor de metro.</span></li>
+              <li><span class="bullet-dot">•</span><span><strong>Vr 14 t/m Do 20 mei (JR-West Pass):</strong> Bij JR-treinen, Shinkansen en Miyajima-ferry altijd het <strong>fysieke JR-ticket</strong> in de gleuf steken.</span></li>
+              <li><span class="bullet-dot">•</span><span><strong>Metro, tram &amp; bus (13–20 mei):</strong> Tik hier wél met je <strong>Suica</strong>.</span></li>
+              <li><span class="bullet-dot">•</span><span><strong>Vanaf Vr 21 mei t/m 1 juni:</strong> Alles op <strong>Suica</strong>.</span></li>
+            </ul>
+          </section>
+
+          <section class="stack-sm">
+            <h2 class="section-heading">✈️ Vluchtschema (Cathay Pacific A350)</h2>
+            ${TRIP_DATA.flights.map((f) => `
+              <div class="card">
+                <div class="card-top-row">
+                  <span style="font-weight:700;">${f.leg}</span>
+                  <span class="badge-indigo">${f.badge}</span>
+                </div>
+                <ul class="bullet-list" style="margin-top:8px;">
+                  ${f.steps.map((s) => `<li><span class="bullet-dot">•</span><span>${s}</span></li>`).join('')}
+                </ul>
+              </div>
+            `).join('')}
+          </section>
+
+          <section class="stack-sm">
+            <h2 class="section-heading">🏨 Accommodaties (19 nachten · 11 stops)</h2>
+            ${TRIP_DATA.accommodations.map((a) => `
+              <div class="card">
+                <div class="card-top-row">
+                  <span class="eyebrow-accent">${a.dates} · ${a.nights} ${a.nights === 1 ? 'nacht' : 'nachten'}</span>
+                  <span class="badge-moss">${a.status}</span>
+                </div>
+                <h3 class="card-title">${a.name}</h3>
+                <p class="card-sub" style="font-weight:600; color:var(--indigo);">${a.city}</p>
+                <p class="card-body-text" style="color:var(--text-muted);">${a.note}</p>
+              </div>
+            `).join('')}
+          </section>
+        </div>
+      `;
+    }
+
+    function renderMapcodes() {
+      return `
+        <div class="stack-md">
+          <div class="card">
+            <h2 class="section-heading">📍 Kyushu Roadtrip Navigatie (22 – 28 mei)</h2>
+            <p class="card-body-text" style="color:var(--text-muted);">
+              Tik op <strong>Mapcode</strong> of <strong>Tel.nr.</strong> om direct te kopiëren. Voer de cijfers vóór het sterretje (*) in op de Toyota-navigatie.
+            </p>
+          </div>
+
+          ${TRIP_DATA.mapcodeDays.map((group) => `
+            <section class="card">
+              <h3 style="font-size:14.5px; font-weight:700; color:var(--accent); padding-bottom:6px;">${group.dayTitle}</h3>
+              <div>
+                ${group.stops.map((s) => `
+                  <div class="stop-row">
+                    <div style="font-weight:700; font-size:14.5px;">${s.name}</div>
+                    <p class="card-sub" style="margin-top:3px;">${s.note}</p>
+                    <div class="btn-row">
+                      ${s.mapcode ? `
+                        <button type="button" data-copy="${s.mapcode}" data-label="Mapcode" class="btn-copy-primary">
+                          📋 Mapcode: ${s.mapcode}
+                        </button>
+                      ` : ''}
+                      ${s.phone ? `
+                        <button type="button" data-copy="${s.phone}" data-label="Telefoonnr." class="btn-copy-secondary">
+                          📞 Tel: ${s.phone}
+                        </button>
+                      ` : ''}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </section>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderWildlife() {
+      const habitats = [
+        { id: 'all', label: `Alle (${TRIP_DATA.wildlife.length})` },
+        { id: 'stad', label: '🏙️ Stad & Delta' },
+        { id: 'kust', label: '🌊 Zee & Kust' },
+        { id: 'vulkaan', label: '🌋 Vallei & Aso' },
+        { id: 'bos', label: '🌲 Bos & Kloof' }
+      ];
+
+      const filtered = TRIP_DATA.wildlife.filter((w) => {
+        const matchHab = state.habitatFilter === 'all' || w.habitat === state.habitatFilter;
+        const q = state.wildlifeSearch.trim().toLowerCase();
+        const matchQ = !q ||
+          w.name.toLowerCase().includes(q) ||
+          w.jp.toLowerCase().includes(q) ||
+          w.latin.toLowerCase().includes(q) ||
+          w.where.toLowerCase().includes(q) ||
+          w.desc.toLowerCase().includes(q);
+        return matchHab && matchQ;
+      });
+
+      return `
+        <div class="sticky-controls">
+          <input id="wildlifeSearchInput" type="search" value="${state.wildlifeSearch.replace(/"/g, '&quot;')}"
+            placeholder="Zoek soort: Mejiro, Tanuki, Kamoshika, Mutsugoro..."
+            class="search-input" />
+          <div class="chip-row">
+            ${habitats.map((h) => `
+              <button type="button" data-habitat="${h.id}"
+                class="chip-btn ${state.habitatFilter === h.id ? 'active-moss' : ''}">
+                ${h.label}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="stack-sm">
+          ${filtered.length === 0 ? `
+            <div class="card" style="text-align:center; padding: 28px 16px;">
+              <p class="card-sub">Geen soorten gevonden voor "${state.wildlifeSearch}".</p>
+            </div>
+          ` : filtered.map((w) => `
+            <article data-species-id="${w.id}" class="species-card">
+              <div class="species-media">
+                <div class="species-svg-wrap">${getSpeciesSvg(w.svgType)}</div>
+                <img
+                  data-wiki-file="${w.wikiFile}"
+                  data-wiki-latin="${w.latin}"
+                  data-wiki-width="320"
+                  alt="${w.name}"
+                  loading="lazy"
+                  class="species-img hidden" />
+              </div>
+
+              <div class="species-content">
+                <div>
+                  <div class="card-top-row">
+                    <span class="badge-moss">${w.habitatLabel}</span>
+                    <span style="font-size:11px; color:var(--text-muted); font-weight:600;">Vergroot ➔</span>
+                  </div>
+                  <h3 class="species-title">${w.name}</h3>
+                  <p class="species-meta">${w.jp} · <em>${w.latin}</em></p>
+                </div>
+
+                <p class="species-desc">${w.desc}</p>
+
+                <div class="species-foot">
+                  <span class="species-where">📍 ${w.where}</span>
+                  <a href="${w.commonsUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="commons-link">
+                    Foto's ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderLists() {
+      const subTabs = [
+        { id: 'food', label: '🍜 Eten & Drinken' },
+        { id: 'runs', label: '🏃‍♂️ Hardlooproutes' },
+        { id: 'check', label: '🎒 Inpak & Acties' }
+      ];
+
+      let inner = '';
+      if (state.listSubTab === 'food') {
+        inner = `
+          <div class="stack-md">
+            ${TRIP_DATA.foodRegions.map((reg) => `
+              <section class="card">
+                <h3 style="font-size:15px; font-weight:700; color:var(--accent);">${reg.region}</h3>
+                <div>
+                  ${reg.items.map((item) => `
+                    <div class="stop-row">
+                      <div style="font-weight:700; font-size:14.5px;">${item.dish}</div>
+                      <p class="card-body-text" style="margin-top:4px;">${item.desc}</p>
+                      <p style="font-size:12px; font-weight:600; color:var(--indigo); margin-top:4px;">📍 ${item.spots}</p>
+                    </div>
+                  `).join('')}
+                </div>
+              </section>
+            `).join('')}
+          </div>
+        `;
+      } else if (state.listSubTab === 'runs') {
+        inner = `
+          <div class="stack-sm">
+            ${TRIP_DATA.runs.map((r) => `
+              <div class="card">
+                <div class="card-top-row">
+                  <span style="font-weight:700; color:var(--moss);">${r.dist}</span>
+                  <span class="card-sub">Start: ${r.start}</span>
+                </div>
+                <h3 class="card-title">${r.title}</h3>
+                <p class="card-body-text">${r.desc}</p>
+                <div style="margin-top:12px;">
+                  <a href="${r.url}" target="_blank" rel="noopener" class="btn-full btn-moss">
+                    🗺️ Open GPS-route in Google Maps
+                  </a>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else {
+        inner = `
+          <div class="stack-lg">
+            ${TRIP_DATA.checklists.map((cat) => `
+              <section class="stack-sm">
+                <h3 class="section-heading">${cat.category}</h3>
+                <div class="stack-sm">
+                  ${cat.items.map((item) => {
+                    const checked = !!state.checkedItems[item.id];
+                    return `
+                      <label class="check-item">
+                        <input type="checkbox" data-check-id="${item.id}" ${checked ? 'checked' : ''} />
+                        <span class="check-text ${checked ? 'done' : ''}">${item.text}</span>
+                      </label>
+                    `;
+                  }).join('')}
+                </div>
+              </section>
+            `).join('')}
+
+            <section class="callout callout-accent">
+              <h3 style="font-weight:700; font-size:14px; color:var(--accent);">⚠️ Belangrijkste Aandachtspunten</h3>
+              <ul class="bullet-list" style="margin-top:8px;">
+                <li><span class="bullet-dot">•</span><span>Geen verkoudheidspillen/neussprays met <em>pseudo-efedrine</em> of <em>codeïne</em> meenemen.</span></li>
+                <li><span class="bullet-dot">•</span><span>Zakmessen/multitools (&gt;6 cm) nooit in broekzak of handbagage; alleen in ruimbagage.</span></li>
+              </ul>
+            </section>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="stack-md">
+          <div class="segmented-bar">
+            ${subTabs.map((t) => `
+              <button type="button" data-subtab="${t.id}"
+                class="seg-btn ${state.listSubTab === t.id ? 'active' : ''}">
+                ${t.label}
+              </button>
+            `).join('')}
+          </div>
+          ${inner}
+        </div>
+      `;
+    }
+
+    function openDayModal(dayNum) {
+      const d = TRIP_DATA.days.find((item) => item.day === dayNum);
+      if (!d) return;
+      document.getElementById('modalHeader').innerHTML = `
+        <div class="eyebrow-accent" style="font-size:12px;">Dag ${d.day} · ${d.date}</div>
+        <h3 class="card-title">${d.emoji} ${d.title}</h3>
+        <p class="card-sub">${d.location}</p>
+      `;
+
+      document.getElementById('modalBody').innerHTML = `
+        <div class="callout callout-neutral" style="font-size:12.5px;">
+          <strong>🚆 Vervoer:</strong> ${d.transport}
+        </div>
+        <ul class="bullet-list">
+          ${d.details.map((line) => `<li><span class="bullet-dot">•</span><span>${line}</span></li>`).join('')}
+        </ul>
+        <div class="callout callout-moss">
+          <strong>🌿 Seizoen &amp; Praktisch:</strong> ${d.seasonNote}
+        </div>
+        <div class="callout callout-sky">
+          <strong>☔ Regen-alternatief:</strong> ${d.rainTip}
+        </div>
+      `;
+      document.getElementById('modalBackdrop').classList.remove('hidden');
+    }
+
+    async function openSpeciesModal(speciesId) {
+      const w = TRIP_DATA.wildlife.find((item) => item.id === speciesId);
+      if (!w) return;
+      document.getElementById('modalHeader').innerHTML = `
+        <div style="font-size:12px; font-weight:700; color:var(--moss);">${w.habitatLabel}</div>
+        <h3 class="card-title">${w.name}</h3>
+        <p class="card-sub">${w.jp} · <em>${w.latin}</em></p>
+      `;
+
+      document.getElementById('modalBody').innerHTML = `
+        <div class="modal-media-box">
+          <div class="species-svg-wrap" style="padding:20px;">${getSpeciesSvg(w.svgType)}</div>
+          <img id="modalSpeciesPhoto" alt="${w.name}" class="species-img hidden" />
+          <span class="media-caption-pill">Veldgids-illustratie + Wikimedia Commons</span>
+        </div>
+        <div class="callout callout-neutral">
+          <strong>📍 Waar te spotten:</strong> ${w.where}
+        </div>
+        <p style="line-height:1.6;">${w.desc}</p>
+        <a href="${w.commonsUrl}" target="_blank" rel="noopener" class="btn-full btn-indigo">
+          📷 Bekijk meer foto's op Wikimedia Commons ↗
+        </a>
+      `;
+
+      document.getElementById('modalBackdrop').classList.remove('hidden');
+
+      const thumbUrl = await fetchWikimediaThumb(w.wikiFile, w.latin, 800);
+      const modalImg = document.getElementById('modalSpeciesPhoto');
+      if (thumbUrl && modalImg) {
+        modalImg.src = thumbUrl;
+        modalImg.classList.remove('hidden');
+      }
+    }
+
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.add('hidden');
+    }
+
+    function renderApp() {
+      document.querySelectorAll('.nav-tab').forEach((btn) => {
+        btn.classList.toggle('active', btn.getAttribute('data-tab') === state.activeTab);
+      });
+
+      const main = document.getElementById('appMain');
+      if (state.activeTab === 'itinerary') {
+        main.innerHTML = renderItinerary();
+        const searchInput = document.getElementById('daySearchInput');
+        if (searchInput) {
+          searchInput.addEventListener('input', (e) => {
+            state.daySearch = e.target.value;
+            renderApp();
+            const el = document.getElementById('daySearchInput');
+            if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+          });
+        }
+      } else if (state.activeTab === 'stays') {
+        main.innerHTML = renderStaysAndTransport();
+      } else if (state.activeTab === 'mapcodes') {
+        main.innerHTML = renderMapcodes();
+      } else if (state.activeTab === 'wildlife') {
+        main.innerHTML = renderWildlife();
+        const wInput = document.getElementById('wildlifeSearchInput');
+        if (wInput) {
+          wInput.addEventListener('input', (e) => {
+            state.wildlifeSearch = e.target.value;
+            renderApp();
+            const el = document.getElementById('wildlifeSearchInput');
+            if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+          });
+        }
+        hydrateVisibleWildlifeImages();
+      } else if (state.activeTab === 'lists') {
+        main.innerHTML = renderLists();
+      }
+    }
+
+    document.addEventListener('click', (e) => {
+      const tabBtn = e.target.closest('.nav-tab');
+      if (tabBtn) {
+        state.activeTab = tabBtn.getAttribute('data-tab');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        renderApp();
+        return;
+      }
+      const phaseBtn = e.target.closest('[data-phase]');
+      if (phaseBtn) {
+        state.phaseFilter = phaseBtn.getAttribute('data-phase');
+        renderApp();
+        return;
+      }
+      const habitatBtn = e.target.closest('[data-habitat]');
+      if (habitatBtn) {
+        state.habitatFilter = habitatBtn.getAttribute('data-habitat');
+        renderApp();
+        return;
+      }
+      const subTabBtn = e.target.closest('[data-subtab]');
+      if (subTabBtn) {
+        state.listSubTab = subTabBtn.getAttribute('data-subtab');
+        renderApp();
+        return;
+      }
+      const copyBtn = e.target.closest('[data-copy]');
+      if (copyBtn) {
+        copyText(copyBtn.getAttribute('data-copy'), copyBtn.getAttribute('data-label') || 'Tekst');
+        return;
+      }
+      const dayCard = e.target.closest('[data-day-detail]');
+      if (dayCard) {
+        openDayModal(parseInt(dayCard.getAttribute('data-day-detail'), 10));
+        return;
+      }
+      const speciesCard = e.target.closest('[data-species-id]');
+      if (speciesCard) {
+        openSpeciesModal(speciesCard.getAttribute('data-species-id'));
+      }
+    });
+
+    document.addEventListener('change', (e) => {
+      const cb = e.target.closest('[data-check-id]');
+      if (cb) {
+        const id = cb.getAttribute('data-check-id');
+        state.checkedItems[id] = cb.checked;
+        localStorage.setItem('japan2027_checks_v2', JSON.stringify(state.checkedItems));
+        renderApp();
+      }
+    });
+
+    document.getElementById('themeToggleBtn').addEventListener('click', toggleTheme);
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    document.getElementById('modalBackdrop').addEventListener('click', (e) => {
+      if (e.target.id === 'modalBackdrop') closeModal();
+    });
+
+    applyInitialTheme();
+    renderApp();
+  </script>
+</body>
+</html>
