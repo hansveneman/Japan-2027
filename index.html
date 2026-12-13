@@ -856,12 +856,12 @@
         <span>22 Dagen</span>
       </button>
 
-      <button data-tab="stays" type="button" class="nav-tab">
+      <button data-tab="destinations" type="button" class="nav-tab">
         <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-          <path d="M9 22V12h6v10" />
+          <circle cx="12" cy="12" r="9" />
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
         </svg>
-        <span>Hotels &amp; OV</span>
+        <span>Bestemmingen</span>
       </button>
 
       <button data-tab="mapcodes" type="button" class="nav-tab">
@@ -880,12 +880,12 @@
         <span>Natuur</span>
       </button>
 
-      <button data-tab="lists" type="button" class="nav-tab">
+      <button data-tab="info" type="button" class="nav-tab">
         <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path d="M9 11l3 3L22 4" />
           <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
         </svg>
-        <span>Lijsten</span>
+        <span>Reis &amp; Info</span>
       </button>
     </div>
   </nav>
@@ -1349,64 +1349,64 @@
         {
           dayTitle: 'Dag 11 · Za 22 mei: Fukuoka ➔ Yufuin (~120 km)',
           stops: [
-            { name: 'Toyota Rent a Car (Hakata Station)', mapcode: '13 321 450*75', phone: '092-441-0100', note: 'Start- én inleverpunt op 28 mei (Chikushi Exit)' },
-            { name: 'JR Kyushu Hotel Blossom Fukuoka', mapcode: '13 319 862*44', phone: '092-413-8787', note: 'Hotel bij Hakata Station' },
-            { name: 'Sakuradaki Waterfall (Optionele stop)', mapcode: '202 355 837*63', phone: '0973-57-2166', note: 'Vlak bij afrit Amagase Takatsuka IC, 6–10 min. lopen' },
-            { name: 'Yufuin Baien Garden Resort', mapcode: '269 329 589', phone: '0977-28-8288', note: 'Eigen gratis parkeerplaats bij de ryokan' },
-            { name: 'Kinrin-meer (Betaald parkeren)', mapcode: '269 359 552*41', phone: '', note: 'Handig als je niet vanuit Baien loopt' }
+            { name: 'Toyota Rent a Car (Hakata Station)', mapcode: '13 321 450*75', phone: '092-441-0100', gps: '33.5887, 130.4227', mapsQuery: 'Toyota Rent a Car Hakata Ekimae', note: 'Start- én inleverpunt op 28 mei (Chikushi Exit)' },
+            { name: 'JR Kyushu Hotel Blossom Fukuoka', mapcode: '13 319 862*44', phone: '092-413-8787', gps: '33.5882, 130.4221', mapsQuery: 'JR Kyushu Hotel Blossom Fukuoka', note: 'Hotel bij Hakata Station' },
+            { name: 'Sakuradaki Waterfall (Optionele stop)', mapcode: '202 355 837*63', phone: '0973-57-2166', gps: '33.2494, 131.0281', mapsQuery: 'Sakuradaki Waterfall Amagase Oita', note: 'Vlak bij afrit Amagase Takatsuka IC, 6–10 min. lopen' },
+            { name: 'Yufuin Baien Garden Resort', mapcode: '269 329 589', phone: '0977-28-8288', gps: '33.2558, 131.3524', mapsQuery: 'Yufuin Baien Garden Resort', note: 'Eigen gratis parkeerplaats bij de ryokan' },
+            { name: 'Kinrin-meer (Betaald parkeren)', mapcode: '269 359 552*41', phone: '', gps: '33.2662, 131.3688', mapsQuery: 'Lake Kinrin Yufuin', note: 'Handig als je niet vanuit Baien loopt' }
           ]
         },
         {
           dayTitle: 'Dag 12 · Zo 23 mei: Yufuin ➔ Yamanami Highway ➔ Mount Aso (~95 km)',
           stops: [
-            { name: 'Kokonoe Yume Suspension Bridge', mapcode: '269 012 125*71', phone: '0973-73-3800', note: 'Optionele stop langs de bergroute' },
-            { name: 'Kuju Flower Park', mapcode: '269 128 537*33', phone: '0974-76-1422', note: 'Voorjaarsbloemen & rozen op 850 m hoogte, gratis parkeren' },
-            { name: 'Daikanbo Uitzichtpunt (Aso)', mapcode: '256 878 130*41', phone: '0967-32-3856', note: 'Panoramisch uitzicht over de Aso-caldera' },
-            { name: 'Kusasenri-ga-hama & Aso Volcano Museum', mapcode: '256 456 766*63', phone: '0967-34-2111', note: 'Grote parking op de grasvlakte incl. Kusasenri Observatory' },
-            { name: 'Mount Aso Nakadake Krater', mapcode: '256 460 193', phone: '0967-34-1600', note: 'Bovenste parkeerplaats bij de kratermond' },
-            { name: 'Aso Farm Land (Hotelgasten-parking)', mapcode: '256 480 803*66', phone: '0967-67-3737', note: 'Volg borden Wellness Resort / Kenko no Mori (incheck vanaf 16:00)' }
+            { name: 'Kokonoe Yume Suspension Bridge', mapcode: '269 012 125*71', phone: '0973-73-3800', gps: '33.1736, 131.2269', mapsQuery: 'Kokonoe Yume Otsurihashi', note: 'Optionele stop langs de bergroute' },
+            { name: 'Kuju Flower Park', mapcode: '269 128 537*33', phone: '0974-76-1422', gps: '33.0581, 131.2981', mapsQuery: 'Kuju Flower Park Taketa Oita', note: 'Voorjaarsbloemen & rozen op 850 m hoogte, gratis parkeren' },
+            { name: 'Daikanbo Uitzichtpunt (Aso)', mapcode: '256 878 130*41', phone: '0967-32-3856', gps: '32.9908, 131.0747', mapsQuery: 'Daikanbo Lookout Aso', note: 'Panoramisch uitzicht over de Aso-caldera' },
+            { name: 'Kusasenri-ga-hama & Aso Volcano Museum', mapcode: '256 456 766*63', phone: '0967-34-2111', gps: '32.8853, 131.0519', mapsQuery: 'Aso Volcano Museum Kusasenri', note: 'Grote parking op de grasvlakte incl. Kusasenri Observatory' },
+            { name: 'Mount Aso Nakadake Krater', mapcode: '256 460 193', phone: '0967-34-1600', gps: '32.8842, 131.0864', mapsQuery: 'Mount Aso Nakadake Crater', note: 'Bovenste parkeerplaats bij de kratermond' },
+            { name: 'Aso Farm Land · Shukuhakushasenyo Parking (Hotelgasten)', mapcode: '256 480 803*66', phone: '0967-67-3737', gps: '32.8998, 131.0068', mapsUrl: 'https://maps.app.goo.gl/wXzDMVJ6j8AXPTpd8', mapsQuery: 'Shukuhakushasenyo Parking Lot 5542-5 Kawayo Minamiaso', note: '宿泊者専用駐車場 (5542-5 Kawayo) · Volg borden Kenko no Mori / Hotelgasten (incheck vanaf 16:00)' }
           ]
         },
         {
           dayTitle: 'Dag 13 · Ma 24 mei: Mount Aso ➔ Takachiho (~65 km)',
           stops: [
-            { name: 'Shirakawa-bronnen (Shirakawa Suigen)', mapcode: '256 312 634*55', phone: '0967-62-9999', note: 'Kristalheldere bergbron in Zuid-Aso' },
-            { name: 'Kamishikimi Kumanoza Shrine', mapcode: '256 379 371*35', phone: '0967-62-1111', note: 'Gratis bezoekersparkeerplaats onderaan het pad' },
-            { name: 'Tokubetto Rice Terraces (Optioneel)', mapcode: '330 767 346*44', phone: '', note: 'Parkeer langs doorgaande weg (smalle veldpaden mijden)' },
-            { name: 'Amaterasu Railway (Takachiho)', mapcode: '330 772 303*03', phone: '0982-72-3216', note: 'Eerst hierheen rijden voor treinkaartjes!' },
-            { name: 'Amanoiwato Shrine (West Shrine)', mapcode: '330 837 671', phone: '0982-74-8239', note: 'Startpunt wandeling naar heilige grot Amano Yasukawara' },
-            { name: 'Hotel Grateful Takachiho', mapcode: '', phone: '0982-72-4111', note: 'Navigeer op tel.nr. · Gratis parkeren voor de deur' },
-            { name: 'Takachiho Shrine (Yokagura-dans)', mapcode: '330 741 348*85', phone: '0982-72-2413', note: '10 min. lopen vanaf het hotel (voorstelling 20:00 uur)' }
+            { name: 'Shirakawa-bronnen (Shirakawa Suigen)', mapcode: '256 312 634*55', phone: '0967-62-9999', gps: '32.8245, 131.0945', mapsQuery: 'Shirakawa Suigen Minamiaso', note: 'Kristalheldere bergbron in Zuid-Aso' },
+            { name: 'Kamishikimi Kumanoza Shrine', mapcode: '256 379 371*35', phone: '0967-62-1111', gps: '32.8545, 131.1587', mapsQuery: 'Kamishikimi Kumanoimasu Shrine', note: 'Gratis bezoekersparkeerplaats onderaan het pad' },
+            { name: 'Tokubetto Rice Terraces (Optioneel)', mapcode: '330 767 346*44', phone: '', gps: '32.7258, 131.2814', mapsQuery: 'Tokubetto Rice Terraces Takachiho', note: 'Parkeer langs doorgaande weg (smalle veldpaden mijden)' },
+            { name: 'Amaterasu Railway (Takachiho)', mapcode: '330 772 303*03', phone: '0982-72-3216', gps: '32.7128, 131.3144', mapsQuery: 'Takachiho Amaterasu Railway', note: 'Eerst hierheen rijden voor treinkaartjes!' },
+            { name: 'Amanoiwato Shrine (West Shrine)', mapcode: '330 837 671', phone: '0982-74-8239', gps: '32.7356, 131.3514', mapsQuery: 'Amanoiwato Shrine Takachiho', note: 'Startpunt wandeling naar heilige grot Amano Yasukawara' },
+            { name: 'Hotel Grateful Takachiho', mapcode: '', phone: '0982-72-4111', gps: '32.7122, 131.3075', mapsQuery: 'Hotel Grateful Takachiho', note: 'Navigeer op tel.nr. · Gratis parkeren voor de deur' },
+            { name: 'Takachiho Shrine (Yokagura-dans)', mapcode: '330 741 348*85', phone: '0982-72-2413', gps: '32.7075, 131.3022', mapsQuery: 'Takachiho Shrine', note: '10 min. lopen vanaf het hotel (voorstelling 20:00 uur)' }
           ]
         },
         {
           dayTitle: 'Dag 14 · Di 25 mei: Takachiho Gorge ➔ Kumamoto (~85 km)',
           stops: [
-            { name: 'Takachiho Gorge (Oshioi Parking 1)', mapcode: '330 711 760*60', phone: '0982-72-2068', note: 'Parkeerplaats direct beneden bij de roeibootjes (08:30 uur)' },
-            { name: 'Suizenji Jojuen Garden (Kumamoto)', mapcode: '29 433 464*18', phone: '096-383-0074', note: 'Parkeerplaats direct naast de landschapstuin' },
-            { name: 'Kumamoto Castle (Ninomaru Parking)', mapcode: '29 489 225', phone: '096-352-5900', note: 'Grote parkeerplaats boven bij het kasteel' },
-            { name: 'KOKO HOTEL Premier Kumamoto (Sakuramachi Parking)', mapcode: '29 459 422*52', phone: '096-355-6700', note: 'Vlakke parkeergarage onder Sakuramachi (hoogte 2,10 m, lift naar 14F)' }
+            { name: 'Takachiho Gorge (Oshioi Parking 1)', mapcode: '330 711 760*60', phone: '0982-72-2068', gps: '32.7013, 131.3007', mapsQuery: 'Takachiho Gorge Freshwater Fish Aquarium', note: 'Parkeerplaats direct beneden bij de roeibootjes (08:30 uur)' },
+            { name: 'Suizenji Jojuen Garden (Kumamoto)', mapcode: '29 433 464*18', phone: '096-383-0074', gps: '32.7908, 130.7344', mapsQuery: 'Suizenji Jojuen Garden Kumamoto', note: 'Parkeerplaats direct naast de landschapstuin' },
+            { name: 'Kumamoto Castle (Ninomaru Parking)', mapcode: '29 489 225', phone: '096-352-5900', gps: '32.8064, 130.7014', mapsQuery: 'Kumamoto Castle Ninomaru Parking', note: 'Grote parkeerplaats boven bij het kasteel' },
+            { name: 'KOKO HOTEL Premier Kumamoto (Sakuramachi Parking)', mapcode: '29 459 422*52', phone: '096-355-6700', gps: '32.8011, 130.7039', mapsQuery: 'SAKURAMACHI Kumamoto', note: 'Vlakke parkeergarage onder Sakuramachi (hoogte 2,10 m, lift naar 14F)' }
           ]
         },
         {
           dayTitle: 'Dag 15 & 16 · Wo 26 & Do 27 mei: Kumamoto ➔ Ferry ➔ Nagasaki (~115 km)',
           stops: [
-            { name: 'Kumamoto Port Ferry Terminal', mapcode: '415 356 182', phone: '096-311-4100', note: 'Vertrek Kumamoto Ferry (Ocean Arrow) naar Shimabara' },
-            { name: 'Unzen Jigoku (Optionele wildcard)', mapcode: '173 556 446', phone: '0957-73-3434', note: 'Kokende zwavelbronnen op schiereiland Shimabara' },
-            { name: 'Reference Doza Park (Parking Candeo Nagasaki)', mapcode: '44 240 614*70', phone: '095-823-4120', note: 'Navigeer hierheen i.p.v. hotel (straat voor hotel is 13–19u autovrij). 2,30 m hoog, ¥ 1.200/24u' },
-            { name: 'Dejima Wharf (Nagasaki Haven)', mapcode: '443 854 802', phone: '095-811-1677', note: 'Havenpromenade (tram is makkelijker)' },
-            { name: 'Mount Inasa Uitzichtpunt (Inasayama)', mapcode: '443 882 815*46', phone: '095-861-3640', note: 'Parkeerplaats bij park/kabelbaan' }
+            { name: 'Kumamoto Port Ferry Terminal', mapcode: '415 356 182', phone: '096-311-4100', gps: '32.7635, 130.5915', mapsQuery: 'Kumamoto Port Ferry Terminal', note: 'Vertrek Kumamoto Ferry (Ocean Arrow) naar Shimabara' },
+            { name: 'Unzen Jigoku (Optionele wildcard)', mapcode: '173 556 446', phone: '0957-73-3434', gps: '32.7406, 130.2619', mapsQuery: 'Unzen Jigoku Nagasaki', note: 'Kokende zwavelbronnen op schiereiland Shimabara' },
+            { name: 'Reference Doza Park (Parking Candeo Nagasaki)', mapcode: '44 240 614*70', phone: '095-823-4120', gps: '32.7428, 129.8764', mapsQuery: 'Reference Doza Park Nagasaki', note: 'Navigeer hierheen i.p.v. hotel (straat voor hotel is 13–19u autovrij). 2,30 m hoog, ¥ 1.200/24u' },
+            { name: 'Dejima Wharf (Nagasaki Haven)', mapcode: '443 854 802', phone: '095-811-1677', gps: '32.7433, 129.8711', mapsQuery: 'Dejima Wharf Nagasaki', note: 'Havenpromenade (tram is makkelijker)' },
+            { name: 'Mount Inasa Uitzichtpunt (Inasayama)', mapcode: '443 882 815*46', phone: '095-861-3640', gps: '32.7539, 129.8492', mapsQuery: 'Mount Inasa Observatory Nagasaki', note: 'Parkeerplaats bij park/kabelbaan' }
           ]
         },
         {
           dayTitle: 'Dag 17 · Vr 28 mei: Nagasaki ➔ Omura-baai ➔ Imari ➔ Karatsu ➔ Fukuoka',
           stops: [
-            { name: 'Imari – Okawachiyama (Porseleindorp)', mapcode: '104 512 849', phone: '0955-22-6333', note: 'Gratis bezoekersparkeerplaats bij de ingang van het dorp' },
-            { name: 'Arita Porseleinstadje (Optioneel)', mapcode: '104 274 367*77', phone: '0955-43-2121', note: 'Nabij Okawachiyama & Kyushu Ceramic Museum' },
-            { name: 'Karatsu Castle (Parkeerplaats aan zee)', mapcode: '182 402 737*36', phone: '0955-72-5697', note: 'Parkeren direct onder het kasteel aan het water' },
-            { name: 'Niji-no-Matsubara (Dennenboskustweg)', mapcode: '182 408 112', phone: '0955-56-6937', note: 'Kustroute door dennenbos (stop voor een Karatsu Burger!)' },
-            { name: 'Itoshima – Sakurai Futamigaura (Optioneel)', mapcode: '224 756 322*82', phone: '092-322-2098', note: 'Witte Torii in zee & strandcafés op Optie A' },
-            { name: 'Toyota Rent a Car (Hakata Station)', mapcode: '13 321 450*75', phone: '092-441-0100', note: 'Eindpunt roadtrip (vlak daarvoor aftanken op Regular)' }
+            { name: 'Imari – Okawachiyama (Porseleindorp)', mapcode: '104 512 849', phone: '0955-22-6333', gps: '33.2358, 129.8928', mapsQuery: 'Okawachiyama Imari Saga', note: 'Gratis bezoekersparkeerplaats bij de ingang van het dorp' },
+            { name: 'Arita Porseleinstadje (Optioneel)', mapcode: '104 274 367*77', phone: '0955-43-2121', gps: '33.1869, 129.8994', mapsQuery: 'Kyushu Ceramic Museum Arita', note: 'Nabij Okawachiyama & Kyushu Ceramic Museum' },
+            { name: 'Karatsu Castle (Parkeerplaats aan zee)', mapcode: '182 402 737*36', phone: '0955-72-5697', gps: '33.4536, 129.9781', mapsQuery: 'Karatsu Castle', note: 'Parkeren direct onder het kasteel aan het water' },
+            { name: 'Niji-no-Matsubara (Dennenboskustweg)', mapcode: '182 408 112', phone: '0955-56-6937', gps: '33.4441, 130.0136', mapsQuery: 'Nijinomatsubara Karatsu', note: 'Kustroute door dennenbos (stop voor een Karatsu Burger!)' },
+            { name: 'Itoshima – Sakurai Futamigaura (Optioneel)', mapcode: '224 756 322*82', phone: '092-322-2098', gps: '33.6402, 130.1967', mapsQuery: 'Sakurai Futamigaura Itoshima', note: 'Witte Torii in zee & strandcafés op Optie A' },
+            { name: 'Toyota Rent a Car (Hakata Station)', mapcode: '13 321 450*75', phone: '092-441-0100', gps: '33.5887, 130.4227', mapsQuery: 'Toyota Rent a Car Hakata Ekimae', note: 'Eindpunt roadtrip (vlak daarvoor aftanken op Regular)' }
           ]
         }
       ],
@@ -1416,84 +1416,189 @@
           id: 'tobi',
           habitat: 'stad',
           habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
           name: 'Zwarte Wouw',
           jp: 'Tobi (トビ)',
           latin: 'Milvus migrans',
-          where: 'Hiroshima, Fukuoka & Nagasaki',
+          where: 'Hiroshima, Fukuoka & Nagasaki (12 mei – 2 juni)',
           wikiFile: 'Milvus_migrans_lineatus_Osaka.jpg',
           commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Milvus+migrans+lineatus+Japan&type=image',
           svgType: 'raptor',
-          desc: 'Dé roofvogel van Japan met gevorkte staart en fluitende roep. Cirkelt laag boven rivieren en havens — let buiten goed op je snack!'
+          desc: 'Dé roofvogel van Japan met gevorkte staart en fluitende roep ("pīhyororo"). In mei/juni volop actief langs rivieroevers en havens — let buiten goed op je snack!'
+        },
+        {
+          id: 'hiyodori',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Bruinoorbuulbuul',
+          jp: 'Hiyodori (ヒヨドリ)',
+          latin: 'Hypsipetes amaurotis',
+          where: 'Overal in parken, tempeltuinen & steden',
+          wikiFile: 'Hypsipetes_amaurotis_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Hypsipetes_amaurotis_01.jpg',
+          svgType: 'mejiro',
+          desc: 'De luidruchtigste en meest karakteristieke zangvogel van Japan: leigrijs met kastanjebruine wangen, kuifje en een schril, energiek "pi-yo! pi-yo!" tijdens het broedseizoen in mei.'
         },
         {
           id: 'mejiro',
           habitat: 'stad',
           habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
           name: 'Japanse Brilvogel',
           jp: 'Mejiro (メジロ)',
           latin: 'Zosterops japonicus',
-          where: 'Bloeiende bomen in parken',
+          where: 'Bloeiende bomen & struiken in parken',
           wikiFile: 'Zosterops_japonicus_(with_Sakura).JPG',
           commonsUrl: 'https://commons.wikimedia.org/wiki/File:Zosterops_japonicus_(with_Sakura).JPG',
           svgType: 'mejiro',
-          desc: 'Olijfgroen parkjuweeltje met spierwitte oogring; trekt in groepjes door bloeiende bomen en struiken in tempeltuinen.'
+          desc: 'Olijfgroen parkjuweeltje met spierwitte oogring; trekt in mei/juni in levendige paartjes en groepjes door bloeiende tuinheesters op zoek naar nectar en insecten.'
+        },
+        {
+          id: 'goisagi',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Kwak (Nachtreiger)',
+          jp: 'Goisagi (ゴイサギ)',
+          latin: 'Nycticorax nycticorax',
+          where: 'Kasteelgrachten, vijvers & rivieroevers in de schemering',
+          wikiFile: 'Nycticorax_nycticorax_Japan.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Nycticorax+nycticorax+Japan&type=image',
+          svgType: 'raptor',
+          desc: 'Gedrongen nachtreiger met zwarte kruin en rug, witte buik en robijnrode ogen; broedt in mei/juni in bomen boven kasteelgrachten en jaagt in de schemering op vis.'
+        },
+        {
+          id: 'kurosagi',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Oosterse Rifreiger (Donkere morf)',
+          jp: 'Kurosagi (クロサギ)',
+          latin: 'Egretta sacra (donkere morf)',
+          where: 'Rotskusten Seto Binnenzee, Miyajima & Kyushu',
+          directUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Pacific_reef_heron_%28Egretta_sacra%29_dark_morph_Rarotonga.jpg/480px-Pacific_reef_heron_%28Egretta_sacra%29_dark_morph_Rarotonga.jpg',
+          wikiFile: 'Pacific_reef_heron_(Egretta_sacra)_dark_morph_Rarotonga.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Pacific_reef_heron_(Egretta_sacra)_dark_morph_Rarotonga.jpg',
+          svgType: 'kurosagi',
+          desc: 'Deze kustreiger kent twee kleurvormen (morfes): een leizwarte tot houtskoolgrijze donkere morf en een spierwitte lichte morf. In Japan is de donkere variant (Kurosagi) met groengele poten de kenmerkende verschijning langs rotsbaaien en pieren.'
+        },
+        {
+          id: 'kosagi',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Kleine Zilverreiger',
+          jp: 'Kosagi (コサギ)',
+          latin: 'Egretta garzetta',
+          where: 'Ondergelopen rijstvelden Yufuin & ondiepe kustlijn',
+          wikiFile: 'Egretta_garzetta_Japan.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Egretta+garzetta+Japan&type=image',
+          svgType: 'raptor',
+          desc: 'Slanke, spierwitte reiger met zwarte snavel en opvallend gele tenen; in mei volop foeragerend in de pas onder water gezette rijstvelden van Kyushu.'
+        },
+        {
+          id: 'aosagi',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Blauwe Reiger',
+          jp: 'Aosagi (アオサギ)',
+          latin: 'Ardea cinerea',
+          where: 'Rivierdelta’s Hiroshima, Fukuoka & kasteelgrachten',
+          wikiFile: 'Ardea_cinerea_Japan.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Ardea+cinerea+Japan&type=image',
+          svgType: 'raptor',
+          desc: 'Grote, statige grijsblauwe reiger die roerloos aan de rand van stadsrivieren, kasteelgrachten en baaien staat te turen naar vis.'
         },
         {
           id: 'sika',
           habitat: 'kust',
           habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
           name: 'Sikahert van Miyajima',
           jp: 'Nihon-jika (ニホンジカ)',
           latin: 'Cervus nippon',
-          where: 'Miyajima',
+          where: 'Miyajima (17 mei)',
           wikiFile: 'Cervus_nippon_Miyajima.jpg',
           commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Cervus+nippon+Miyajima&type=image',
           svgType: 'deer',
-          desc: 'Heilige, tamme herten die vrij langs de waterkant en het Itsukushima-heiligdom wandelen. Houd papieren kaartjes en snacks goed uit hun buurt!'
+          desc: 'Heilige, tamme herten die in mei hun gevlekte zomervacht dragen en vrij langs het Itsukushima-heiligdom wandelen. Houd papieren kaartjes en snacks goed uit hun buurt!'
+        },
+        {
+          id: 'sunameri',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Indische Bruinvis (Sunameri)',
+          jp: 'Sunameri (スナメリ)',
+          latin: 'Neophocaena phocaenoides',
+          where: 'Ariake-zee (Kumamoto Ferry 26 mei) & Seto Binnenzee',
+          wikiFile: 'Neophocaena_phocaenoides_asaeorientalis.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Neophocaena+phocaenoides&type=image',
+          svgType: 'mudskipper',
+          desc: 'Kleine, lichtgrijze dolfijnachtige zonder rugvin die in het late voorjaar bij rustig weer vaak vlak langs de veerboten in de Ariake-zee en Seto Binnenzee opduikt.'
         },
         {
           id: 'mutsugoro',
           habitat: 'kust',
           habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
           name: 'Slijkkruiper (Mutsugoro)',
           jp: 'Mutsugoro (ムツゴロウ)',
           latin: 'Boleophthalmus pectinirostris',
-          where: 'Slikken van de Ariake-zee (Shimabara)',
+          where: 'Slikken van de Ariake-zee (Shimabara, 26 mei)',
           wikiFile: 'Boleophthalmus_pectinirostris_(ムツゴロウ).jpg',
           commonsUrl: 'https://commons.wikimedia.org/wiki/File:Boleophthalmus_pectinirostris_(%E3%83%A0%E3%83%84%E3%82%B4%E3%83%AD%E3%82%A6).jpg',
           svgType: 'mudskipper',
-          desc: 'Amfibische moddervis met bolle ogen bovenop de kop die bij eb over de droogvallende slikken van de Ariake-zee wandelt en springt.'
+          desc: 'Amfibische moddervis met bolle ogen bovenop de kop. Eind mei/begin juni is hun baltsperiode: dan springen de mannetjes met opgezette rugvin hoog op boven de droogvallende slikken van de Ariake-zee!'
         },
         {
           id: 'firefly',
           habitat: 'vulkaan',
           habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'insecten',
+          groupLabel: 'Insecten',
           name: 'Genji-vuurvliegje',
           jp: 'Genji-botaru (ゲンジボタル)',
           latin: 'Nipponoluciola cruciata',
-          where: 'Bergbeekjes Yufuin (20:00–21:00 uur)',
+          where: 'Bergbeekjes Yufuin (22 mei, 20:00–21:00 uur)',
           wikiFile: 'Luciola_cruciata.jpg',
           commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Luciola+cruciata&type=image',
           svgType: 'firefly',
-          desc: 'Zweeft op 22 mei na zonsondergang met honderden tegelijk als zacht pulserende groengele lichtjes boven de beekjes rond het Kinrin-meer.'
+          desc: 'Eind mei is exact het piekseizoen op Kyushu! Zweeft op 22 mei na zonsondergang met honderden tegelijk als zacht pulserende groengele lichtjes boven de beekjes rond het Kinrin-meer.'
         },
         {
           id: 'pheasant',
           habitat: 'vulkaan',
           habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'vogels',
+          groupLabel: 'Vogels',
           name: 'Groene Fazant (Nationale Vogel)',
           jp: 'Kiji (キジ)',
           latin: 'Phasianus versicolor',
-          where: 'Rijstvelden Yufuin & grashellingen Aso',
+          where: 'Rijstvelden Yufuin & grashellingen Aso (22–24 mei)',
           wikiFile: 'Phasianus_versicolor.jpg',
           commonsUrl: 'https://commons.wikimedia.org/wiki/File:Phasianus_versicolor.jpg',
           svgType: 'pheasant',
-          desc: 'Endemische nationale vogel van Japan! Smaragdgroen mannetje met scharlakenrode gezichtslellen; goed te spotten tijdens de ochtendrun in Yufuin.'
+          desc: 'Endemische nationale vogel van Japan! In mei zijn de smaragdgroene hanen met scharlakenrode gezichtslellen het actiefst en goed te spotten tijdens de ochtendrun in Yufuin.'
         },
         {
           id: 'tanuki',
           habitat: 'vulkaan',
           habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
           name: 'Tanuki (Japanse Wasbeerhond)',
           jp: 'Tanuki (タヌキ)',
           latin: 'Nyctereutes viverrinus',
@@ -1507,6 +1612,8 @@
           id: 'kamoshika',
           habitat: 'bos',
           habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
           name: 'Japanse Bosgems (Kamoshika)',
           jp: 'Nihon-kamoshika (ニホンカモシカ)',
           latin: 'Capricornis crispus',
@@ -1520,6 +1627,665 @@
           id: 'newt',
           habitat: 'bos',
           habitatLabel: 'Cederbos & Bergkloof',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
+          name: 'Japanse Vuursalamander',
+          jp: 'Akahara-imori (アカハライモリ)',
+          latin: 'Cynops pyrrhogaster',
+          where: 'Heldere bosbeekjes & rijstterrassen Kyushu',
+          wikiFile: 'Cynops_pyrrhogaster_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Cynops_pyrrhogaster_01.jpg',
+          svgType: 'newt',
+          desc: 'Kleine zwarte watersalamander met een knaloranje/rode gevlekte buik; in mei/juni extra zichtbaar tijdens de paartijd in heldere bosbeekjes en ondergelopen rijstterrassen.'
+        },
+        {
+          id: 'oruri',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Blauwe Niltava',
+          jp: 'Ōruri (オオルリ)',
+          latin: 'Cyanoptila cyanomelana',
+          where: 'Kronendak Kamishikimi & Takachiho (24–25 mei)',
+          wikiFile: 'Cyanoptila_cyanomelana_male_crying.JPG',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Cyanoptila_cyanomelana_male_crying.JPG',
+          svgType: 'oruri',
+          desc: 'Zomergast die net in mei terug is uit Zuidoost-Azië: diep kobaltblauwe rug en kop met zwarte keel en spierwitte buik hoog in de oude ceders van Kyushu.'
+        },
+        {
+          id: 'kagishippo',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Kromstaartkat van Nagasaki',
+          jp: 'Kagi-shippo (尾曲がり猫)',
+          latin: 'Felis catus',
+          where: 'Steegjes Nagasaki (26–27 mei) & Onomichi',
+          wikiFile: 'Japanese_Bobtail_cat.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Japanese+Bobtail+cat+Nagasaki&type=image',
+          svgType: 'tanuki',
+          desc: 'De beroemde katten met een geknikte, korte of krullende "sleutelstaart" — nazaten van scheepskatten uit de VOC-tijd op Dejima en geluksbrengers in Nagasaki.'
+        },
+        {
+          id: 'kawasemi',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'IJsvogel',
+          jp: 'Kawasemi (カワセミ)',
+          latin: 'Alcedo atthis',
+          where: 'Beekjes Yufuin, Shirakawa & stadsparken',
+          wikiFile: 'Alcedo_atthis_2_(Lukasz_Lukasik).jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Alcedo_atthis_2_(Lukasz_Lukasik).jpg',
+          svgType: 'oruri',
+          desc: 'Schiet als een turquoise-oranje flits rakelings over helder stromend water in Yufuin, Shirakawa en rustige vijvers in Osaka en Fukuoka.'
+        },
+        {
+          id: 'shimahebi',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
+          name: 'Japanse Gestreepte Rattenslang',
+          jp: 'Shima-hebi (シマヘビ)',
+          latin: 'Elaphe quadrivirgata',
+          where: 'Zonnige paden bij rijstvelden & berghellingen',
+          wikiFile: 'Elaphe_quadrivirgata_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Elaphe_quadrivirgata_01.jpg',
+          svgType: 'newt',
+          desc: 'Niet-giftige, snelle slang met vier lengtestrepen die in mei graag opwarmt op zonnige stenen en paden langs rijstterrassen.'
+        },
+        {
+          id: 'mamushi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
+          name: 'Mamushi (Japanse Groefkopadder)',
+          jp: 'Mamushi (マムシ)',
+          latin: 'Gloydius blomhoffii',
+          where: 'Vochtige bosranden & hoog gras',
+          wikiFile: 'Gloydius_blomhoffii.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Gloydius_blomhoffii.jpg',
+          svgType: 'newt',
+          desc: 'Enige giftige slang op het hoofdeiland met muntvormige vlekken; schuw, maar blijf op de gemarkeerde wandelpaden in bergbossen en steek geen handen in hoog gras.'
+        },
+        {
+          id: 'suzumebachi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Japanse Reuzenhoornaar',
+          jp: 'Ō-suzumebachi (オオスズメバチ)',
+          latin: 'Vespa mandarinia',
+          where: 'Bosranden & cederbossen op Kyushu',
+          wikiFile: 'Vespa_mandarinia_japonica_2.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_japonica_2.jpg',
+          svgType: 'firefly',
+          desc: 'In mei vliegen de grote koninginnen rond om nieuwe nesten te stichten. Blijf rustig op afstand, sla niet om je heen en draag bij boswandelingen bij voorkeur lichte kleding.'
+        },
+        {
+          id: 'oniyanma',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Gouden Reuzenlibel',
+          jp: 'Oniyanma (オニヤンマ)',
+          latin: 'Anotogaster sieboldii',
+          where: 'Bergbeekjes Yufuin, Aso & Takachiho',
+          wikiFile: 'Anotogaster_sieboldii_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Anotogaster_sieboldii_01.jpg',
+          svgType: 'firefly',
+          desc: 'Grootste libel van Japan (tot 11 cm!) met glanzend zwarte en knalgele ringen en smaragdgroene ogen boven heldere bergbeken.'
+        },
+        {
+          id: 'kuroageha',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Zwarte Zwaluwstaartvlinder',
+          jp: 'Kuro-ageha (クロアゲハ)',
+          latin: 'Papilio protenor',
+          where: 'Tempeltuinen, Miyajima & bergbossen',
+          wikiFile: 'Papilio_protenor_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Papilio_protenor_01.jpg',
+          svgType: 'oruri',
+          desc: 'Grote fluweelzwarte vlinder met rode maantjes op de achtervleugels die in mei/juni sierlijk door tempeltuinen en bosopeningen zweeft.'
+        },
+        {
+          id: 'asagimadara',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Kastanjebruine Tijgervlinder',
+          jp: 'Asagi-madara (アサギマダラ)',
+          latin: 'Parantica sita',
+          where: 'Kuju-gebergte, Aso & eilandhellingen (mei trek)',
+          wikiFile: 'Parantica_sita_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Parantica_sita_01.jpg',
+          svgType: 'mejiro',
+          desc: 'Beroemde trekkende vlinder met doorschijnend lichtblauwe en kastanjebruine vleugels die precies in mei vanuit het zuiden noordwaarts over Kyushu trekt.'
+        },
+        {
+          id: 'nihonzaru',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japanse Makaak (Sneeuwaap)',
+          jp: 'Nihonzaru (ニホンザル)',
+          latin: 'Macaca fuscata',
+          where: 'Minoh-vallei (Osaka), Mount Misen & bergbossen',
+          wikiFile: 'Macaca_fuscata_fuscata_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Macaca_fuscata_fuscata_01.jpg',
+          svgType: 'tanuki',
+          desc: 'Slimme, roodgezichte apen die in mei vaak met pasgeboren jongen door beboste berghellingen trekken (o.a. Minoh Falls en Mount Misen). Voer ze nooit en berg plastic tasjes goed op.'
+        },
+        {
+          id: 'inoshishi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japans Wild Zwijn (Inoshishi)',
+          jp: 'Inoshishi (イノシシ)',
+          latin: 'Sus scrofa leucomystax',
+          where: 'Berghellingen Kuju, Aso & Takachiho',
+          wikiFile: 'Sus_scrofa_leucomystax.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Sus+scrofa+leucomystax&type=image',
+          svgType: 'tanuki',
+          desc: 'Komt in de schemering tevoorschijn aan de rand van bergbossen en akkers; een belangrijk symbool in de Japanse dierenriem.'
+        },
+        {
+          id: 'anaguma',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japanse Das (Anaguma)',
+          jp: 'Nihon-anaguma (ニホンアナグマ)',
+          latin: 'Meles anakuma',
+          where: 'Bodem van cederbossen op Kyushu',
+          wikiFile: 'Meles_anakuma_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Meles_anakuma_01.jpg',
+          svgType: 'tanuki',
+          desc: 'Endemische das met donkere oogstrepen die ’s nachts naar wormen en knollen graaft in de bergbossen rond Aso en Takachiho.'
+        },
+        {
+          id: 'musasabi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japanse Reuzenvliegende Eekhoorn',
+          jp: 'Musasabi (ムササビ)',
+          latin: 'Petaurista leucogenys',
+          where: 'Oude tempelceders (Kamishikimi & Takachiho)',
+          wikiFile: 'Petaurista_leucogenys_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Petaurista_leucogenys_01.jpg',
+          svgType: 'tanuki',
+          desc: 'Zweeft in de schemering met een vlieghuid tussen eeuwenoude Sugi-cederbomen bij heiligdommen; vaak te herkennen aan knaagsporen op bladeren.'
+        },
+        {
+          id: 'uguisu',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Japanse Struikzanger (Lentebode)',
+          jp: 'Uguisu (ウグイス)',
+          latin: 'Horornis diphone',
+          where: 'Berghellingen Yufuin, Kuju & tempelbossen',
+          wikiFile: 'Horornis_diphone_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Horornis_diphone_01.jpg',
+          svgType: 'mejiro',
+          desc: 'Onopvallend bruingroen vogeltje met een beroemde, glasheldere fluitzang ("hō-hokekyo") die in mei en juni onafgebroken in de bergbossen van Kyushu weerklinkt.'
+        },
+        {
+          id: 'kawagarasu',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Bruine Waterspreeuw',
+          jp: 'Kawagarasu (カワガラス)',
+          latin: 'Cinclus pallasii',
+          where: 'Snelstromende beken Yufuin, Shirakawa & Takachiho',
+          wikiFile: 'Cinclus_pallasii_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Cinclus_pallasii_01.jpg',
+          svgType: 'oruri',
+          desc: 'Chocoladebruine watervogel die onder het bruisende water van bergbeken over de stenen loopt op zoek naar waterinsecten.'
+        },
+        {
+          id: 'oshidori',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Mandarijneend',
+          jp: 'Oshidori (オシドリ)',
+          latin: 'Aix galericulata',
+          where: 'Kasteelgrachten & bosvijvers',
+          wikiFile: 'Aix_galericulata_male_2.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Aix_galericulata_male_2.jpg',
+          svgType: 'pheasant',
+          desc: 'Kleurrijkste eend van Oost-Azië en in Japan het symbool voor huwelijkstrouw; te zien op rustige vijvers en kasteelgrachten.'
+        },
+        {
+          id: 'sawagani',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
+          name: 'Japanse Beekkrab (Sawagani)',
+          jp: 'Sawagani (サワガニ)',
+          latin: 'Geothelphusa dehaani',
+          where: 'Vochtige bospaadjes & beekranden (Minoh / Takachiho)',
+          wikiFile: 'Geothelphusa_dehaani_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Geothelphusa_dehaani_01.jpg',
+          svgType: 'newt',
+          desc: 'Kleine oranjerode tot paarsbruine zoetwaterkrab die bij vochtig weer in mei en juni vaak gewoon over bospaden bij watervallen en beekjes scharrelt.'
+        },
+        {
+          id: 'flora_bara',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Lenterozen (Bara) · Piekbloei',
+          jp: 'Bara (バラ)',
+          latin: 'Rosa cultivars',
+          where: 'Nakanoshima Park Osaka (13–15 mei) & Uminonakamichi (20 mei)',
+          wikiFile: 'Nakanoshima_Park_Rose_Garden_Osaka.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Nakanoshima+Park+Rose+Garden&type=image',
+          svgType: 'flora',
+          desc: 'Midden mei is de absolute piekbloei van ca. 3.700 rozenstruiken in Nakanoshima Park (Osaka) en duizenden rozen in Uminonakamichi Seaside Park (Fukuoka).'
+        },
+        {
+          id: 'flora_hanashobu',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Japanse Iris (Hanashobu)',
+          jp: 'Hanashobu (ハナショウブ)',
+          latin: 'Iris ensata',
+          where: 'Dazaifu Tenman-gū (21 mei) & tempelvijvers',
+          wikiFile: 'Iris_ensata_Dazaifu.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Iris+ensata+Japan&type=image',
+          svgType: 'flora',
+          desc: 'Eind mei opent de iconische voorjaars- en vroege regentijdbloem van Japan in de vijvers van Dazaifu Tenman-gū met duizenden paarse, witte en lila bloemen.'
+        },
+        {
+          id: 'flora_kirishima',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Miyama-kirishima (Kyushu-bergazalea)',
+          jp: 'Miyama-kirishima (ミヤマキリシマ)',
+          latin: 'Rhododendron kiusianum',
+          where: 'Kuju-gebergte, Yamanami Highway & Mount Aso (23 mei)',
+          wikiFile: 'Rhododendron_kiusianum_Kuju.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Rhododendron+kiusianum&type=image',
+          svgType: 'flora',
+          desc: 'Endemische vulkaan-azalea van Kyushu die eind mei tot begin juni de groene hellingen van Kuju en Mount Aso kleurt met felroze en paarse bloementapijten.'
+        },
+        {
+          id: 'flora_ajisai',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Vroege Hortensia (Ajisai)',
+          jp: 'Ajisai (アジサイ)',
+          latin: 'Hydrangea macrophylla',
+          where: 'Kamishikimi, Takachiho & tempeltuinen (eind mei – 1 juni)',
+          wikiFile: 'Hydrangea_macrophylla_Japan.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Hydrangea+macrophylla+Japan+temple&type=image',
+          svgType: 'flora',
+          desc: 'Tegen eind mei en begin juni kleuren de eerste Japanse hortensia’s blauw en violet langs stenen tempeltrappen en in vochtige bergkloven.'
+        },
+        {
+          id: 'flora_sugi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Sugi (Japanse Ceder) & Mosbossen',
+          jp: 'Sugi & Koke (スギ・苔)',
+          latin: 'Cryptomeria japonica',
+          where: 'Kamishikimi Kumanoza, Takachiho & Miyajima',
+          wikiFile: 'Kamishikimi_Kumanoimasu_Shrine.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Kamishikimi+Kumanoimasu+Shrine&type=image',
+          svgType: 'flora',
+          desc: 'Eeuwenoude, kaarsrechte Japanse ceders omgeven door felgroene mostapijten die in het late voorjaar extra fris geuren na een ochtendbui.'
+        }
+      ],
+
+      destinations: [
+        {
+          id: 'osaka',
+          name: 'Osaka & KIX',
+          dates: '13–16 mei & 30 mei–1 juni',
+          tagline: 'De keuken van Japan, rozentuinen, vintage steegjes & rivierruns',
+          food: [
+            { dish: 'Takoyaki', desc: 'Krokant vanbuiten, romig vanbinnen met stukjes octopus, gember, lente-ui en dansende bonito-vlokken.', spots: 'Wanaka (Sennichimae/Namba) of Kukuru (Dotonbori)' },
+            { dish: 'Kansai-style Okonomiyaki & Negiyaki', desc: 'Hartige pannenkoek waarin kool, beslag en varkensbuik of zeevruchten door elkaar zijn gemengd; Negiyaki gebruikt extra veel fijne lente-ui en sojasaus.', spots: 'Mizuno (Dotonbori), Kiji (Takimi-koji onder Umeda Sky Building) of Yamamoto Negiyaki (Umeda)' },
+            { dish: 'Kushikatsu', desc: 'Gefrituurde spiesjes van vlees, vis en groenten in een flinterdun krokant jasje (regel: nooit twee keer dippen in de gezamenlijke sausbak!).', spots: 'Daruma (Shinsekai/Dotonbori) of Yaekatsu (Janjan Yokocho)' },
+            { dish: 'Kitsune Udon & Dashi-cultuur', desc: 'Dikke, veerkrachtige udon-noedels in heldere kombu- en bonito-bouillon met een zoet-hartig gestoofde plak tofu (abura-age).', spots: 'Usami-tei Matsubaya (Minamisenba) of Imai (Dotonbori)' }
+          ],
+          nature: 'Piekbloei van ca. 3.700 rozenstruiken in Nakanoshima Park (midden mei), Zwarte Wouw boven de rivier, Bruinoorbuulbuul en – bij de optionele halve dag naar Katsuo-ji / Minoh Falls – Japanse Makaken en Beekkrabben (Sawagani).',
+          runs: ['run1'],
+          tips: 'Gebruik op 13 mei een los Haruka Discount Ticket + Suica, op 14–15 mei de JR-West Pass + Suica en op 30 mei–1 juni alles op Suica. Bewaar alle Tax-Free bonnen en paspoort voor de paspoortscan op KIX.'
+        },
+        {
+          id: 'hiroshima',
+          name: 'Hiroshima, Miyajima & Onomichi',
+          dates: '16–19 mei',
+          tagline: 'Seto Binnenzee, drijvende Torii, eilandfietsen & oesters',
+          food: [
+            { dish: 'Hiroshima-style Okonomiyaki', desc: 'In duidelijke laagjes op de teppan gebakken met een dunne crêpe, berg kool, taugé, yakisoba-noedels en een spiegelei.', spots: 'Hassho of Suigun (Okonomimura) of Rei-chan (Hiroshima Station ekie)' },
+            { dish: 'Kaki (Oesters) & Anago-meshi', desc: 'Vlezige oesters uit de Hiroshima-baai (rauw, gegrild of gefrituurd) en gelakte zeepaling op smaakvolle dashi-rijst.', spots: 'Yakigaki no Hayashi (Miyajima) & Anagomeshi Ueno (bij de veerhaven Miyajimaguchi)' },
+            { dish: 'Momiji Manju & Age-Momiji', desc: 'Esdoornblad-cakejes gevuld met rode bonenpasta, matcha of custard — op Miyajima ook vers gefrituurd op een stokje.', spots: 'Momijido Honten (Miyajima winkelstraat)' },
+            { dish: 'Onomichi Ramen', desc: 'Rijke, heldere shoyu-bouillon met vis- en kipaccenten, platte noedels en kleine stukjes gesmolten varkensvet (seabura).', spots: 'Shukaen, Tsutafuji of Maruboshi (Onomichi haven)' }
+          ],
+          nature: 'Tamme Sikaherten in zomervacht op Miyajima, Oosterse Rifreiger (donkere morf) langs de rotskust, Zwarte Wouw boven de delta, Blauwe Reiger bij Shukkeien en Japanse Makaken op Mount Misen.',
+          runs: ['run2'],
+          tips: 'Kies in de Shinkansen vanuit Shin-Osaka stoelen aan de linkerkant (A/B) voor uitzicht op Himeji Castle en de Seto Binnenzee. Voor de Miyajima-veerboot tik je ¥ 100 eilandbelasting met Suica.'
+        },
+        {
+          id: 'fukuoka',
+          name: 'Fukuoka, Dazaifu & Noord-Kyushu',
+          dates: '19–22 mei & 28–29 mei',
+          tagline: 'Tonkotsu Ramen, Yatai-kraampjes, irissenbloei & kustroutes',
+          food: [
+            { dish: 'Hakata Tonkotsu Ramen', desc: 'Romige, urenlang getrokken varkensbottenbouillon met flinterdunne rechte noedels (bestel "katamen" voor stevig en vraag een "kaedama" voor extra noedels).', spots: 'Hakata Issou, Shin-Shin of Ichiran Main Shop (Nakasu)' },
+            { dish: 'Motsunabe & Hakata Tetsunabe Gyoza', desc: 'Gezellige hotpot met runderorgaanvlees, kool, bieslook en knoflook in miso- of sojabouillon, plus knapperige kleine gyoza uit een gietijzeren pan.', spots: 'Yamanaka, Rakutenchi & Hakata Gion Tetsunabe' },
+            { dish: 'Yatai-straatstalletjes (Yakitori & Oden)', desc: 'Kleine houten eetkarretjes langs de rivier met plaats voor 8–10 gasten voor houtskool-yakitori, mentaiko-omelet en ramen.', spots: 'Nakasu-eiland & Tenjin (Watanabe-dori)' },
+            { dish: 'Umegae Mochi (Dazaifu)', desc: 'Vers gegrild rijstcakeje met een subtiel pruimenbloesemstempel en warme zoete rode bonenpasta.', spots: 'Kasanoya (tempelstraat Dazaifu Tenman-gū)' },
+            { dish: 'Karatsu Burger, Yobuko Ika & Mojiko Yaki Curry', desc: 'Ambachtelijke burger tussen de dennenbomen van Niji-no-Matsubara, glasheldere pijlinktvis in Yobuko en gegratineerde curry met ei in Mojiko.', spots: 'Karatsu Burger Matsubaraten & Bear Fruits (Mojiko Retro)' }
+          ],
+          nature: 'Start van de Hanashobu-irissenbloei in Dazaifu Tenman-gū (21 mei), piekbloei van de rozentuinen in Uminonakamichi (20 mei), Kwak en Mandarijneend in Ohori Park & Maizuru.',
+          runs: ['run3a', 'run3b'],
+          tips: '20 mei is de laatste dag van de JR-West Pass; vanaf 21 mei gaat al het OV op Suica. Op 28 mei was je kleren op de kamer in Tokyu Stay Hakata en op 29 mei stuur je de grote koffers via Takkyubin vooruit naar Osaka.'
+        },
+        {
+          id: 'yufuin_aso',
+          name: 'Yufuin, Yamanami Highway & Mount Aso',
+          dates: '22–24 mei',
+          tagline: 'Privé-rotenburo, vuurvliegjes, vulkaanhellingen & bergazalea',
+          food: [
+            { dish: 'Bungo Beef, Toriten & Dango-jiru (Yufuin)', desc: 'Lokaal Oita Wagyu-rundvlees, krokante kip-tempura met ponzu-saus en stevige misosoep met platte tarwenoedels en wortelgroenten.', spots: 'Yufuin Baien Kaiseki-diner & Yunotsubo Kaido' },
+            { dish: 'Akaushi-don (Mount Aso)', desc: 'Plakjes mals, roodbruin Aso-weiderund op een kom rijst met een gepocheerd ei, miso en wasabi.', spots: 'Imakin Shokudo (Uchinomaki, Aso)' }
+          ],
+          nature: 'Genji-vuurvliegjes (22 mei 20:00–21:00 uur langs de beekjes bij het Kinrin-meer), Groene Fazant en Kleine Zilverreiger in de rijstvelden, Miyama-kirishima bergazalea in bloei op Kuju & Aso, Kastanjebruine Tijgervlinder en Tanuki in de schemering.',
+          runs: ['run4'],
+          tips: 'Op 850–1.500 m hoogte koelt het ’s ochtends en ’s avonds af tot 7–11 °C (laagjes meenemen!). Check vooraf de live kraterstatus van Nakadake op aso-volcano.jp/eng.'
+        },
+        {
+          id: 'takachiho',
+          name: 'Takachiho & Zuid-Aso',
+          dates: '24–25 mei',
+          tagline: 'Bemoste cederbossen, basaltkloof per roeiboot & Yokagura-dans',
+          food: [
+            { dish: 'Takachiho Beef & Nagashi Somen', desc: 'Prijswinnend Miyazaki Wagyu uit de bergvallei en ijskoude somen-noedels die door bamboegoten naar beneden glijden.', spots: 'Restaurant Nagomi (Gamadase Market) & Chiho-no-Ie (Takachiho Gorge)' }
+          ],
+          nature: 'Eeuwenoude Sugi-ceders en mostapijten bij Kamishikimi Kumanoza, Japanse Bosgems (Kamoshika), Blauwe Niltava in het kronendak, Japanse Vuursalamander, Bruine Waterspreeuw en vroege Hortensia’s.',
+          runs: [],
+          tips: 'Rijd bij aankomst in Takachiho direct eerst naar Amaterasu Railway voor treinkaartjes. Roeibootje Takachiho Gorge op 25 mei om 08:30 uur (parkeren bij Oshioi Parking 1).'
+        },
+        {
+          id: 'kumamoto_nagasaki',
+          name: 'Kumamoto, Ariake-zee & Nagasaki',
+          dates: '25–28 mei',
+          tagline: 'Kasteelstad, veerboot over de Ariake-zee, Dejima & Mount Inasa',
+          food: [
+            { dish: 'Kumamoto Ramen, Basashi & Karashi Renkon', desc: 'Tonkotsu-ramen met geroosterde zwarte knoflookolie (mayu), flinterdun gesneden rauw paardenvlees (basashi) en lotuswortel gevuld met pittige mosterdmiso.', spots: 'Kokutei (Kumamoto Ramen) & Suganoya (Sakuranobaba Josaien)' },
+            { dish: 'Nagasaki Champon, Sara Udon & Castella', desc: 'Rijke noedelsoep met varkensvlees, zeevruchten en groenten (uitgevonden in Nagasaki), knapperige gefrituurde noedels met groentesaus en luchtige honing-sponscake.', spots: 'Shikairo (geboorteplaats Champon) & Fukusaya / Bunmeido (Castella)' }
+          ],
+          nature: 'Indische Bruinvis (Sunameri) en springende Slijkkruipers (Mutsugoro) tijdens de Kumamoto Ferry overtocht op 26 mei, en de beroemde Kromstaartkatten (Kagi-shippo) in de straten van Nagasaki.',
+          runs: ['run5'],
+          tips: 'In Kumamoto direct naar Sakuramachi Parking onder het hotel rijden; in Nagasaki direct naar Reference Doza Park (straat voor Candeo is 13:00–19:00 uur voetgangerszone).'
+        },
+        {
+          id: 'kobe_himeji',
+          name: 'Kobe & Himeji (Ferry-aankomst)',
+          dates: '30 mei',
+          tagline: 'Spierwit Himeji Castle, tuin Koko-en & Kobe Beef',
+          food: [
+            { dish: 'Kobe Beef & Akashiyaki', desc: 'Botermals gemarmerd Tajima/Kobe-rund van de teppan of luchtige eier-octopusballetjes gedoopt in warme dashi.', spots: 'Steakland / Mouriya (Sannomiya, Kobe) of Uonotana-markt (Akashi)' }
+          ],
+          nature: 'Kwak, Mandarijneend en Blauwe Reiger langs de brede kasteelgrachten van Himeji Castle en de vijvers van Koko-en.',
+          runs: [],
+          tips: 'Reis na aankomst van de Hankyu Ferry licht door met je weekendtas (grote koffers staan al in Osaka). Kleine tas kan in een kluisje op Himeji Station.'
+        }
+      ],
+
+      wildlife: [
+        {
+          id: 'tobi',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Zwarte Wouw',
+          jp: 'Tobi (トビ)',
+          latin: 'Milvus migrans',
+          where: 'Hiroshima, Fukuoka & Nagasaki',
+          wikiFile: 'Milvus_migrans_lineatus_Osaka.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Milvus+migrans+lineatus+Japan&type=image',
+          svgType: 'raptor',
+          desc: 'Dé roofvogel van Japan met gevorkte staart en fluitende roep ("pīhyororo"). Cirkelt laag boven rivieren en havens — let buiten goed op je snack!'
+        },
+        {
+          id: 'hiyodori',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Bruinoorbuulbuul',
+          jp: 'Hiyodori (ヒヨドリ)',
+          latin: 'Hypsipetes amaurotis',
+          where: 'Overal in parken, tempeltuinen & steden',
+          wikiFile: 'Hypsipetes_amaurotis_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Hypsipetes_amaurotis_01.jpg',
+          svgType: 'mejiro',
+          desc: 'De luidruchtigste en meest karakteristieke zangvogel van Japan: leigrijs met kastanjebruine wangen, kuifje en een schril, energiek "pi-yo! pi-yo!" in bijna elke tuin.'
+        },
+        {
+          id: 'mejiro',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Japanse Brilvogel',
+          jp: 'Mejiro (メジロ)',
+          latin: 'Zosterops japonicus',
+          where: 'Bloeiende bomen in parken & tempeltuinen',
+          wikiFile: 'Zosterops_japonicus_(with_Sakura).JPG',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Zosterops_japonicus_(with_Sakura).JPG',
+          svgType: 'mejiro',
+          desc: 'Olijfgroen parkjuweeltje met spierwitte oogring; trekt in levendige groepjes door bloeiende bomen en struiken.'
+        },
+        {
+          id: 'goisagi',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Kwak (Nachtreiger)',
+          jp: 'Goisagi (ゴイサギ)',
+          latin: 'Nycticorax nycticorax',
+          where: 'Kasteelgrachten, vijvers & rivieroevers in de schemering',
+          wikiFile: 'Nycticorax_nycticorax_Japan.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Nycticorax+nycticorax+Japan&type=image',
+          svgType: 'raptor',
+          desc: 'Gedrongen nachtreiger met zwarte kruin en rug, witte buik en robijnrode ogen; zit overdag verscholen in bomen boven grachten en jaagt in de schemering op vis.'
+        },
+        {
+          id: 'kurosagi',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Oosterse Rifreiger (Donkere morf)',
+          jp: 'Kurosagi (クロサギ)',
+          latin: 'Egretta sacra',
+          where: 'Rotskusten Seto Binnenzee, Miyajima & Kyushu',
+          wikiFile: 'Pacific_reef_heron_(Egretta_sacra)_dark_morph_Rarotonga.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Pacific_reef_heron_(Egretta_sacra)_dark_morph_Rarotonga.jpg',
+          svgType: 'raptor',
+          desc: 'Deze kustreiger kent twee kleurvormen (morfes): een leizwarte tot houtskoolgrijze donkere morf en een spierwitte lichte morf. In Japan is de donkere variant (Kurosagi) met groengele poten de kenmerkende verschijning langs rotsbaaien en pieren.'
+        },
+        {
+          id: 'kosagi',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Kleine Zilverreiger',
+          jp: 'Kosagi (コサギ)',
+          latin: 'Egretta garzetta',
+          where: 'Rijstvelden Yufuin & ondiepe kustlijn',
+          wikiFile: 'Egretta_garzetta_Japan.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Egretta+garzetta+Japan&type=image',
+          svgType: 'raptor',
+          desc: 'Slanke, spierwitte reiger met zwarte snavel en opvallend gele tenen die actief door ondergelopen rijstvelden en langs ondiepe kusten stapt.'
+        },
+        {
+          id: 'aosagi',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Blauwe Reiger',
+          jp: 'Aosagi (アオサギ)',
+          latin: 'Ardea cinerea',
+          where: 'Rivierdelta’s Hiroshima, Fukuoka & kasteelgrachten',
+          wikiFile: 'Ardea_cinerea_Japan.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Ardea+cinerea+Japan&type=image',
+          svgType: 'raptor',
+          desc: 'Grote, statige grijsblauwe reiger die roerloos aan de rand van stadsrivieren, kasteelgrachten en baaien staat te turen naar vis.'
+        },
+        {
+          id: 'sika',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Sikahert van Miyajima',
+          jp: 'Nihon-jika (ニホンジカ)',
+          latin: 'Cervus nippon',
+          where: 'Miyajima',
+          wikiFile: 'Cervus_nippon_Miyajima.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Cervus+nippon+Miyajima&type=image',
+          svgType: 'deer',
+          desc: 'Heilige, tamme herten die vrij langs de waterkant en het Itsukushima-heiligdom wandelen. Houd papieren kaartjes en snacks goed uit hun buurt!'
+        },
+        {
+          id: 'sunameri',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Indische Bruinvis (Sunameri)',
+          jp: 'Sunameri (スナメリ)',
+          latin: 'Neophocaena phocaenoides',
+          where: 'Ariake-zee (Kumamoto Ferry) & Seto Binnenzee',
+          wikiFile: 'Neophocaena_phocaenoides_asaeorientalis.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Neophocaena+phocaenoides&type=image',
+          svgType: 'mudskipper',
+          desc: 'Kleine, lichtgrijze dolfijnachtige zonder rugvin die bij rustig weer vaak vlak langs de veerboten in de Ariake-zee en Seto Binnenzee opduikt.'
+        },
+        {
+          id: 'mutsugoro',
+          habitat: 'kust',
+          habitatLabel: 'Zee, Kust & Eilanden',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
+          name: 'Slijkkruiper (Mutsugoro)',
+          jp: 'Mutsugoro (ムツゴロウ)',
+          latin: 'Boleophthalmus pectinirostris',
+          where: 'Slikken van de Ariake-zee (Shimabara)',
+          wikiFile: 'Boleophthalmus_pectinirostris_(ムツゴロウ).jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Boleophthalmus_pectinirostris_(%E3%83%A0%E3%83%84%E3%82%B4%E3%83%AD%E3%82%A6).jpg',
+          svgType: 'mudskipper',
+          desc: 'Amfibische moddervis met bolle ogen bovenop de kop die bij eb over de droogvallende slikken van de Ariake-zee wandelt en springt.'
+        },
+        {
+          id: 'firefly',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Genji-vuurvliegje',
+          jp: 'Genji-botaru (ゲンジボタル)',
+          latin: 'Nipponoluciola cruciata',
+          where: 'Bergbeekjes Yufuin (20:00–21:00 uur)',
+          wikiFile: 'Luciola_cruciata.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Luciola+cruciata&type=image',
+          svgType: 'firefly',
+          desc: 'Zweeft op 22 mei na zonsondergang met honderden tegelijk als zacht pulserende groengele lichtjes boven de beekjes rond het Kinrin-meer.'
+        },
+        {
+          id: 'pheasant',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Groene Fazant (Nationale Vogel)',
+          jp: 'Kiji (キジ)',
+          latin: 'Phasianus versicolor',
+          where: 'Rijstvelden Yufuin & grashellingen Aso',
+          wikiFile: 'Phasianus_versicolor.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Phasianus_versicolor.jpg',
+          svgType: 'pheasant',
+          desc: 'Endemische nationale vogel van Japan! Smaragdgroen mannetje met scharlakenrode gezichtslellen; goed te spotten tijdens de ochtendrun in Yufuin.'
+        },
+        {
+          id: 'tanuki',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Tanuki (Japanse Wasbeerhond)',
+          jp: 'Tanuki (タヌキ)',
+          latin: 'Nyctereutes viverrinus',
+          where: 'Schemering in Yufuin, Kuju & Aso',
+          wikiFile: 'Nyctereutes_procyonoides_viverrinus.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Nyctereutes_procyonoides_viverrinus.jpg',
+          svgType: 'tanuki',
+          desc: 'Het echte voorbeeld achter de keramieken beeldjes: een schuwe, nachtactieve hondachtige met een donker wasbeermasker.'
+        },
+        {
+          id: 'kamoshika',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japanse Bosgems (Kamoshika)',
+          jp: 'Nihon-kamoshika (ニホンカモシカ)',
+          latin: 'Capricornis crispus',
+          where: 'Rotswanden Takachiho & bergen Aso',
+          wikiFile: 'Capricornis_crispus_(head_s4).jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Capricornis_crispus_(head_s4).jpg',
+          svgType: 'serow',
+          desc: 'Prehistorisch ogend, streng beschermd zoogdier met dikke grijswitte vacht; klimt moeiteloos op steile rotswanden.'
+        },
+        {
+          id: 'newt',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
           name: 'Japanse Vuursalamander',
           jp: 'Akahara-imori (アカハライモリ)',
           latin: 'Cynops pyrrhogaster',
@@ -1533,6 +2299,8 @@
           id: 'oruri',
           habitat: 'bos',
           habitatLabel: 'Cederbos & Bergkloof',
+          group: 'vogels',
+          groupLabel: 'Vogels',
           name: 'Blauwe Niltava',
           jp: 'Ōruri (オオルリ)',
           latin: 'Cyanoptila cyanomelana',
@@ -1541,32 +2309,389 @@
           commonsUrl: 'https://commons.wikimedia.org/wiki/File:Cyanoptila_cyanomelana_male_crying.JPG',
           svgType: 'oruri',
           desc: 'Diep kobaltblauwe rug en kop met zwarte keel en spierwitte buik in de oude bergbossen van Kyushu.'
+        },
+        {
+          id: 'kagishippo',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Kromstaartkat van Nagasaki',
+          jp: 'Kagi-shippo (尾曲がり猫)',
+          latin: 'Felis catus',
+          where: 'Steegjes Nagasaki & Onomichi',
+          wikiFile: 'Japanese_Bobtail_cat.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Japanese+Bobtail+cat+Nagasaki&type=image',
+          svgType: 'tanuki',
+          desc: 'De beroemde katten met een geknikte, korte of krullende "sleutelstaart" — nazaten van scheepskatten uit de VOC-tijd op Dejima en geluksbrengers in Nagasaki.'
+        },
+        {
+          id: 'kawasemi',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'IJsvogel',
+          jp: 'Kawasemi (カワセミ)',
+          latin: 'Alcedo atthis',
+          where: 'Beekjes Yufuin, Shirakawa & stadsparken',
+          wikiFile: 'Alcedo_atthis_2_(Lukasz_Lukasik).jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Alcedo_atthis_2_(Lukasz_Lukasik).jpg',
+          svgType: 'oruri',
+          desc: 'Schiet als een turquoise-oranje flits rakelings over helder stromend water in Yufuin, Shirakawa en rustige vijvers in Osaka en Fukuoka.'
+        },
+        {
+          id: 'shimahebi',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
+          name: 'Japanse Gestreepte Rattenslang',
+          jp: 'Shima-hebi (シマヘビ)',
+          latin: 'Elaphe quadrivirgata',
+          where: 'Zonnige paden bij rijstvelden & berghellingen',
+          wikiFile: 'Elaphe_quadrivirgata_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Elaphe_quadrivirgata_01.jpg',
+          svgType: 'newt',
+          desc: 'Niet-giftige, snelle slang met vier lengtestrepen die in mei graag opwarmt op zonnige stenen en paden langs rijstterrassen.'
+        },
+        {
+          id: 'mamushi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
+          name: 'Mamushi (Japanse Groefkopadder)',
+          jp: 'Mamushi (マムシ)',
+          latin: 'Gloydius blomhoffii',
+          where: 'Vochtige bosranden & hoog gras',
+          wikiFile: 'Gloydius_blomhoffii.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Gloydius_blomhoffii.jpg',
+          svgType: 'newt',
+          desc: 'Enige giftige slang op het hoofdeiland met muntvormige vlekken; schuw, maar blijf op de gemarkeerde wandelpaden in bergbossen en steek geen handen in hoog gras.'
+        },
+        {
+          id: 'suzumebachi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Japanse Reuzenhoornaar',
+          jp: 'Ō-suzumebachi (オオスズメバチ)',
+          latin: 'Vespa mandarinia',
+          where: 'Bosranden & cederbossen op Kyushu',
+          wikiFile: 'Vespa_mandarinia_japonica_2.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_japonica_2.jpg',
+          svgType: 'firefly',
+          desc: 'Indrukwekkende wesp tot 4,5 cm met oranje kop. Blijf rustig op afstand, sla niet om je heen en draag bij boswandelingen bij voorkeur lichte kleding.'
+        },
+        {
+          id: 'oniyanma',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Gouden Reuzenlibel',
+          jp: 'Oniyanma (オニヤンマ)',
+          latin: 'Anotogaster sieboldii',
+          where: 'Bergbeekjes Yufuin, Aso & Takachiho',
+          wikiFile: 'Anotogaster_sieboldii_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Anotogaster_sieboldii_01.jpg',
+          svgType: 'firefly',
+          desc: 'Grootste libel van Japan (tot 11 cm!) met glanzend zwarte en knalgele ringen en smaragdgroene ogen boven heldere bergbeken.'
+        },
+        {
+          id: 'kuroageha',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Zwarte Zwaluwstaartvlinder',
+          jp: 'Kuro-ageha (クロアゲハ)',
+          latin: 'Papilio protenor',
+          where: 'Tempeltuinen, Miyajima & bergbossen',
+          wikiFile: 'Papilio_protenor_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Papilio_protenor_01.jpg',
+          svgType: 'oruri',
+          desc: 'Grote fluweelzwarte vlinder met rode maantjes op de achtervleugels die in mei sierlijk door tempeltuinen en bosopeningen zweeft.'
+        },
+        {
+          id: 'asagimadara',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'insecten',
+          groupLabel: 'Insecten',
+          name: 'Kastanjebruine Tijgervlinder',
+          jp: 'Asagi-madara (アサギマダラ)',
+          latin: 'Parantica sita',
+          where: 'Kuju-gebergte, Aso & eilandhellingen',
+          wikiFile: 'Parantica_sita_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Parantica_sita_01.jpg',
+          svgType: 'mejiro',
+          desc: 'Beroemde trekkende vlinder met doorschijnend lichtblauwe en kastanjebruine vleugels die duizenden kilometers over Japan aflegt.'
+        },
+        {
+          id: 'nihonzaru',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japanse Makaak (Sneeuwaap)',
+          jp: 'Nihonzaru (ニホンザル)',
+          latin: 'Macaca fuscata',
+          where: 'Minoh-vallei (Osaka), Mount Misen & bergbossen',
+          wikiFile: 'Macaca_fuscata_fuscata_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Macaca_fuscata_fuscata_01.jpg',
+          svgType: 'tanuki',
+          desc: 'Slimme, roodgezichte apen die in familiegroepen door beboste berghellingen trekken (zoals bij Minoh Falls en Mount Misen). Voer ze nooit en berg plastic tasjes goed op.'
+        },
+        {
+          id: 'inoshishi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japans Wild Zwijn (Inoshishi)',
+          jp: 'Inoshishi (イノシシ)',
+          latin: 'Sus scrofa leucomystax',
+          where: 'Berghellingen Kuju, Aso & Takachiho',
+          wikiFile: 'Sus_scrofa_leucomystax.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Sus+scrofa+leucomystax&type=image',
+          svgType: 'tanuki',
+          desc: 'Komt in de schemering tevoorschijn aan de rand van bergbossen en akkers; een belangrijk symbool in de Japanse dierenriem.'
+        },
+        {
+          id: 'anaguma',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japanse Das (Anaguma)',
+          jp: 'Nihon-anaguma (ニホンアナグマ)',
+          latin: 'Meles anakuma',
+          where: 'Bodem van cederbossen op Kyushu',
+          wikiFile: 'Meles_anakuma_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Meles_anakuma_01.jpg',
+          svgType: 'tanuki',
+          desc: 'Endemische das met donkere oogstrepen die ’s nachts naar wormen en knollen graaft in de bergbossen rond Aso en Takachiho.'
+        },
+        {
+          id: 'musasabi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'zoogdieren',
+          groupLabel: 'Zoogdieren',
+          name: 'Japanse Reuzenvliegende Eekhoorn',
+          jp: 'Musasabi (ムササビ)',
+          latin: 'Petaurista leucogenys',
+          where: 'Oude tempelceders (Kamishikimi & Takachiho)',
+          wikiFile: 'Petaurista_leucogenys_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Petaurista_leucogenys_01.jpg',
+          svgType: 'tanuki',
+          desc: 'Zweeft in de schemering met een vlieghuid tussen eeuwenoude Sugi-cederbomen bij heiligdommen; vaak te herkennen aan knaagsporen op bladeren.'
+        },
+        {
+          id: 'uguisu',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Japanse Struikzanger (Lentebode)',
+          jp: 'Uguisu (ウグイス)',
+          latin: 'Horornis diphone',
+          where: 'Berghellingen Yufuin, Kuju & tempelbossen',
+          wikiFile: 'Horornis_diphone_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Horornis_diphone_01.jpg',
+          svgType: 'mejiro',
+          desc: 'Onopvallend bruingroen vogeltje met een beroemde, glasheldere fluitzang ("hō-hokekyo") die overal in de bergbossen van Kyushu weerklinkt.'
+        },
+        {
+          id: 'kawagarasu',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Bruine Waterspreeuw',
+          jp: 'Kawagarasu (カワガラス)',
+          latin: 'Cinclus pallasii',
+          where: 'Snelstromende beken Yufuin, Shirakawa & Takachiho',
+          wikiFile: 'Cinclus_pallasii_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Cinclus_pallasii_01.jpg',
+          svgType: 'oruri',
+          desc: 'Chocoladebruine watervogel die onder het bruisende water van bergbeken over de stenen loopt op zoek naar waterinsecten.'
+        },
+        {
+          id: 'oshidori',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'vogels',
+          groupLabel: 'Vogels',
+          name: 'Mandarijneend',
+          jp: 'Oshidori (オシドリ)',
+          latin: 'Aix galericulata',
+          where: 'Kasteelgrachten & bosvijvers',
+          wikiFile: 'Aix_galericulata_male_2.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Aix_galericulata_male_2.jpg',
+          svgType: 'pheasant',
+          desc: 'Kleurrijkste eend van Oost-Azië en in Japan het symbool voor huwelijkstrouw; te zien op rustige vijvers en kasteelgrachten.'
+        },
+        {
+          id: 'sawagani',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'overig',
+          groupLabel: 'Reptielen, Amfibieën & Vissen',
+          name: 'Japanse Beekkrab (Sawagani)',
+          jp: 'Sawagani (サワガニ)',
+          latin: 'Geothelphusa dehaani',
+          where: 'Vochtige bospaadjes & beekranden (Minoh / Takachiho)',
+          wikiFile: 'Geothelphusa_dehaani_01.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/File:Geothelphusa_dehaani_01.jpg',
+          svgType: 'newt',
+          desc: 'Kleine oranjerode tot paarsbruine zoetwaterkrab die bij vochtig weer vaak gewoon over bospaden bij watervallen en beekjes scharrelt.'
+        },
+        {
+          id: 'flora_bara',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Lenterozen (Bara) · Piekbloei',
+          jp: 'Bara (バラ)',
+          latin: 'Rosa rose garden Japan',
+          where: 'Nakanoshima Park Osaka (13–15 mei) & Uminonakamichi (20 mei)',
+          wikiFile: 'Nakanoshima_Park_Rose_Garden_Osaka.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Nakanoshima+Park+Rose+Garden&type=image',
+          svgType: 'flora',
+          desc: 'Midden mei is de absolute piekbloei van ca. 3.700 rozenstruiken in Nakanoshima Park (Osaka) en duizenden rozen in Uminonakamichi Seaside Park (Fukuoka).'
+        },
+        {
+          id: 'flora_hanashobu',
+          habitat: 'stad',
+          habitatLabel: 'Stad & Rivierdelta',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Japanse Iris (Hanashobu)',
+          jp: 'Hanashobu (ハナショウブ)',
+          latin: 'Iris ensata',
+          where: 'Dazaifu Tenman-gū (21 mei) & tempelvijvers',
+          wikiFile: 'Iris_ensata_Dazaifu.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Iris+ensata+Japan&type=image',
+          svgType: 'flora',
+          desc: 'Eind mei opent de iconische voorjaars- en vroege regentijdbloem van Japan in de vijvers van Dazaifu Tenman-gū met duizenden paarse, witte en lila bloemen.'
+        },
+        {
+          id: 'flora_kirishima',
+          habitat: 'vulkaan',
+          habitatLabel: 'Vallei & Vulkaanvlakte',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Miyama-kirishima (Kyushu-bergazalea)',
+          jp: 'Miyama-kirishima (ミヤマキリシマ)',
+          latin: 'Rhododendron kiusianum',
+          where: 'Kuju-gebergte, Yamanami Highway & Mount Aso (23 mei)',
+          wikiFile: 'Rhododendron_kiusianum_Kuju.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Rhododendron+kiusianum&type=image',
+          svgType: 'flora',
+          desc: 'Endemische vulkaan-azalea van Kyushu die eind mei tot begin juni de groene hellingen van Kuju en Mount Aso kleurt met felroze en paarse bloementapijten.'
+        },
+        {
+          id: 'flora_ajisai',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Vroege Hortensia (Ajisai)',
+          jp: 'Ajisai (アジサイ)',
+          latin: 'Hydrangea macrophylla',
+          where: 'Kamishikimi, Takachiho & tempeltuinen (eind mei – 1 juni)',
+          wikiFile: 'Hydrangea_macrophylla_Japan.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Hydrangea+macrophylla+Japan+temple&type=image',
+          svgType: 'flora',
+          desc: 'Tegen eind mei en begin juni kleuren de eerste Japanse hortensia’s blauw en violet langs stenen tempeltrappen en in vochtige bergkloven.'
+        },
+        {
+          id: 'flora_sugi',
+          habitat: 'bos',
+          habitatLabel: 'Cederbos & Bergkloof',
+          group: 'flora',
+          groupLabel: 'Flora & Bloei (Mei – Juni)',
+          name: 'Sugi (Japanse Ceder) & Mosbossen',
+          jp: 'Sugi & Koke (スギ・苔)',
+          latin: 'Cryptomeria japonica',
+          where: 'Kamishikimi Kumanoza, Takachiho & Miyajima',
+          wikiFile: 'Kamishikimi_Kumanoimasu_Shrine.jpg',
+          commonsUrl: 'https://commons.wikimedia.org/wiki/Special:MediaSearch?search=Kamishikimi+Kumanoimasu+Shrine&type=image',
+          svgType: 'flora',
+          desc: 'Eeuwenoude, kaarsrechte Japanse ceders omgeven door felgroene mostapijten die in het late voorjaar extra fris geuren na een ochtendbui.'
+        }
+      ],
+
+      climateRegions: [
+        {
+          region: 'Kansai & Setouchi (Osaka, Hiroshima, Miyajima, Onomichi & Himeji)',
+          temps: 'Overdag 22–26 °C · Nachts 14–17 °C',
+          summary: 'Aangenaam, zonnig lenteweer met lange dagen en frisse bries langs de Seto Binnenzee. Eind mei/begin juni loopt de luchtvochtigheid in Osaka langzaam iets op richting de zomer.',
+          clothing: 'T-shirt of luchtig overhemd overdag, met een licht vest of windjack voor op de veerboot en ’s avonds.'
+        },
+        {
+          region: 'Fukuoka & Noordkust Kyushu (Dazaifu, Karatsu & Itoshima)',
+          temps: 'Overdag 22–25 °C · Nachts 14–17 °C',
+          summary: 'Mild kustklimaat vergelijkbaar met een mooie Nederlandse voorzomer. Perfect weer voor de ochtendruns langs Ohori Park en de kustroute langs de Omura-baai.',
+          clothing: 'Ademende laagjes, zonnebril en zonnebrandcrème; een opvouwbare paraplu in de daypack voor een incidentele lentebui.'
+        },
+        {
+          region: 'Hooglanden van Kyushu (Yufuin, Yamanami Highway, Kuju & Mount Aso)',
+          temps: 'Overdag 15–20 °C · Ochtend/Nacht 7–11 °C',
+          summary: 'Op 500 tot 1.500 meter hoogte (Yufuin, Kuju Flower Park, Daikanbo en de Nakadake-krater) is het merkbaar koeler en kan er ’s ochtends mist hangen of stevige wind staan.',
+          clothing: 'Laagjessysteem verplicht: fleece trui of licht donsjack/regenjack meenemen voor de ochtendwandeling, vulkaanrand en avondwandeling langs de vuurvliegjes.'
+        },
+        {
+          region: 'Binnenland & Zuidwest-Kyushu (Takachiho, Kumamoto & Nagasaki)',
+          temps: 'Overdag 23–27 °C · Nachts 15–18 °C',
+          summary: 'Warm en groen; in de diepe, schaduwrijke cederbossen van Takachiho en op de bootjes in Takachiho Gorge blijft het aangenaam koel, terwijl Kumamoto en Nagasaki al zomers aanvoelen.',
+          clothing: 'Luchtige wandelkleding met goede grip (vochtige stenen trappen in Takachiho) + lichte trui voor de avond op Mount Inasa.'
         }
       ],
 
       foodRegions: [
         {
-          region: 'Osaka · De Keuken van Japan',
+          region: 'Osaka · De Keuken van Japan (Kuidaore)',
           items: [
-            { dish: 'Takoyaki', desc: 'Krokant vanbuiten, romig vanbinnen met octopus en bonito-vlokken.', spots: 'Wanaka (Sennichimae/Namba) of Kukuru (Dotonbori)' },
-            { dish: 'Kansai-style Okonomiyaki', desc: 'Hartige pannenkoek waarin kool, beslag en varkensbuik of zeevruchten door elkaar zijn gemengd.', spots: 'Mizuno (Dotonbori) of Kiji (Takimi-koji onder Umeda Sky Building)' },
-            { dish: 'Kushikatsu', desc: 'Gefrituurde spiesjes in knapperig jasje (nooit twee keer dippen in de gezamenlijke sausbak!).', spots: 'Daruma (Shinsekai/Dotonbori) of Yaekatsu (Janjan Yokocho)' }
+            { dish: 'Takoyaki', desc: 'Krokant vanbuiten, romig vanbinnen met stukjes octopus, gember, lente-ui en dansende bonito-vlokken.', spots: 'Wanaka (Sennichimae/Namba) of Kukuru (Dotonbori)' },
+            { dish: 'Kansai-style Okonomiyaki & Negiyaki', desc: 'Hartige pannenkoek waarin kool, beslag en varkensbuik of zeevruchten door elkaar zijn gemengd; Negiyaki gebruikt extra veel fijne lente-ui en sojasaus.', spots: 'Mizuno (Dotonbori), Kiji (Takimi-koji onder Umeda Sky Building) of Yamamoto Negiyaki (Umeda)' },
+            { dish: 'Kushikatsu', desc: 'Gefrituurde spiesjes van vlees, vis en groenten in een flinterdun krokant jasje (regel: nooit twee keer dippen in de gezamenlijke sausbak!).', spots: 'Daruma (Shinsekai/Dotonbori) of Yaekatsu (Janjan Yokocho)' },
+            { dish: 'Kitsune Udon & Dashi-cultuur', desc: 'Dikke, veerkrachtige udon-noedels in heldere kombu- en bonito-bouillon met een zoet-hartig gestoofde plak tofu (abura-age).', spots: 'Usami-tei Matsubaya (Minamisenba) of Imai (Dotonbori)' },
+            { dish: 'Kobe Beef & Akashiyaki (Dagtrip Himeji/Kobe)', desc: 'Botermals gemarmerd Tajima/Kobe-rund van de teppan of luchtige eier-octopusballetjes gedoopt in warme dashi.', spots: 'Steakland / Mouriya (Sannomiya, Kobe) of Uonotana-markt (Akashi)' }
           ]
         },
         {
           region: 'Hiroshima, Miyajima & Onomichi',
           items: [
-            { dish: 'Hiroshima-style Okonomiyaki', desc: 'In laagjes op de teppan gebakken met crêpe, kool, taugé, yakisoba-noedels en ei.', spots: 'Hassho of Suigun (Okonomimura) of Rei-chan (Hiroshima Station ekie)' },
-            { dish: 'Kaki (Oesters) & Anago-meshi', desc: 'Vlezige oesters van de houtskoolgrill en gelakte zeepaling op dashi-rijst.', spots: 'Yakigaki no Hayashi (Miyajima) & Anagomeshi Ueno (bij de pier)' },
-            { dish: 'Momiji Manju & Onomichi Ramen', desc: 'Gefrituurde esdoornblad-cakejes en rijke sojabouillon met platte noedels.', spots: 'Momijido Honten (Miyajima) & Shukaen of Tsutafuji (Onomichi)' }
+            { dish: 'Hiroshima-style Okonomiyaki', desc: 'In duidelijke laagjes op de teppan gebakken met een dunne crêpe, berg kool, taugé, yakisoba-noedels en een spiegelei.', spots: 'Hassho of Suigun (Okonomimura) of Rei-chan (Hiroshima Station ekie)' },
+            { dish: 'Kaki (Oesters) & Anago-meshi', desc: 'Vlezige oesters uit de Hiroshima-baai (rauw, gegrild of gefrituurd) en gelakte zeepaling op smaakvolle dashi-rijst.', spots: 'Yakigaki no Hayashi (Miyajima) & Anagomeshi Ueno (bij de veerhaven Miyajimaguchi)' },
+            { dish: 'Momiji Manju & Age-Momiji', desc: 'Esdoornblad-cakejes gevuld met rode bonenpasta, matcha of custard — op Miyajima ook vers gefrituurd op een stokje.', spots: 'Momijido Honten (Miyajima winkelstraat)' },
+            { dish: 'Onomichi Ramen', desc: 'Rijke, heldere shoyu-bouillon met vis- en kipaccenten, platte noedels en kleine stukjes gesmolten varkensvet (seabura).', spots: 'Shukaen, Tsutafuji of Maruboshi (Onomichi haven)' }
           ]
         },
         {
-          region: 'Fukuoka, Yufuin, Aso, Takachiho, Kumamoto & Nagasaki',
+          region: 'Fukuoka & Noord-Kyushu (Karatsu, Itoshima & Mojiko)',
           items: [
-            { dish: 'Hakata Tonkotsu Ramen & Motsunabe', desc: 'Romige varkensbottenbouillon met dunne noedels en warme hotpot in Fukuoka.', spots: 'Hakata Issou, Shin-Shin & Yamanaka' },
-            { dish: 'Akaushi-don & Takachiho Beef', desc: 'Mals roodbruin Aso-rund op rijst en Miyazaki Wagyu in de bergen.', spots: 'Imakin Shokudo (Aso) & Restaurant Nagomi (Takachiho)' },
-            { dish: 'Kumamoto Ramen, Champon & Karatsu Burger', desc: 'Zwarte knoflookolie in Kumamoto, rijke noedelsoep in Nagasaki en burger in het dennenbos.', spots: 'Kokutei, Shikairo & Karatsu Burger Matsubaraten' }
+            { dish: 'Hakata Tonkotsu Ramen', desc: 'Romige, urenlang getrokken varkensbottenbouillon met flinterdunne rechte noedels (bestel "katamen" voor stevig en vraag een "kaedama" voor extra noedels).', spots: 'Hakata Issou, Shin-Shin of Ichiran Main Shop (Nakasu)' },
+            { dish: 'Motsunabe & Hakata Tetsunabe Gyoza', desc: 'Gezellige hotpot met runderorgaanvlees, kool, bieslook en knoflook in miso- of sojabouillon, plus knapperige kleine gyoza uit een gietijzeren pan.', spots: 'Yamanaka, Rakutenchi & Hakata Gion Tetsunabe' },
+            { dish: 'Yatai-straatstalletjes (Yakitori & Oden)', desc: 'Kleine houten eetkarretjes langs de rivier met plaats voor 8–10 gasten voor houtskool-yakitori, mentaiko-omelet en ramen.', spots: 'Nakasu-eiland & Tenjin (Watanabe-dori)' },
+            { dish: 'Umegae Mochi (Dazaifu)', desc: 'Vers gegrild rijstcakeje met een subtiel pruimenbloesemstempel en warme zoete rode bonenpasta.', spots: 'Kasanoya (tempelstraat Dazaifu Tenman-gū)' },
+            { dish: 'Karatsu Burger, Yobuko Ika & Mojiko Yaki Curry', desc: 'Ambachtelijke burger tussen de dennenbomen van Niji-no-Matsubara, glasheldere pijlinktvis in Yobuko en gegratineerde curry met ei in Mojiko.', spots: 'Karatsu Burger Matsubaraten & Bear Fruits (Mojiko Retro)' }
+          ]
+        },
+        {
+          region: 'Centraal & Zuidwest-Kyushu (Yufuin, Aso, Takachiho, Kumamoto & Nagasaki)',
+          items: [
+            { dish: 'Bungo Beef, Toriten & Dango-jiru (Yufuin)', desc: 'Lokaal Oita Wagyu-rundvlees, krokante kip-tempura met ponzu-saus en stevige misosoep met platte tarwenoedels en wortelgroenten.', spots: 'Yufuin Baien Kaiseki-diner & Yunotsubo Kaido' },
+            { dish: 'Akaushi-don (Mount Aso)', desc: 'Plakjes mals, roodbruin Aso-weiderund op een kom rijst met een gepocheerd ei, miso en wasabi.', spots: 'Imakin Shokudo (Uchinomaki, Aso)' },
+            { dish: 'Takachiho Beef & Nagashi Somen', desc: 'Prijswinnend Miyazaki Wagyu uit de bergvallei en ijskoude somen-noedels die door bamboegoten naar beneden glijden.', spots: 'Restaurant Nagomi (Gamadase Market) & Chiho-no-Ie (Takachiho Gorge)' },
+            { dish: 'Kumamoto Ramen, Basashi & Karashi Renkon', desc: 'Tonkotsu-ramen met geroosterde zwarte knoflookolie (mayu), flinterdun gesneden rauw paardenvlees (basashi) en lotuswortel gevuld met pittige mosterdmiso.', spots: 'Kokutei (Kumamoto Ramen) & Suganoya (Sakuranobaba Josaien)' },
+            { dish: 'Nagasaki Champon, Sara Udon & Castella', desc: 'Rijke noedelsoep met varkensvlees, zeevruchten en groenten (uitgevonden in Nagasaki), knapperige gefrituurde noedels met groentesaus en luchtige honing-sponscake.', spots: 'Shikairo (geboorteplaats Champon) & Fukusaya / Bunmeido (Castella)' }
           ]
         }
       ],
@@ -1576,9 +2701,9 @@
           id: 'run1',
           title: 'Route 1: Osaka · Kitahama, Sakuranomiya & Nakanoshima',
           dist: '~9,0 km',
-          start: 'Zentis Osaka',
-          desc: 'Vlak en grotendeels autovrij langs het water van de Okawa-rivier, het groene Kema Sakuranomiya Park en de rozentuin van Nakanoshima.',
-          url: 'https://www.google.com/maps/dir/34.6913,135.5065/34.6923,135.5110/34.7085,135.5195/34.6925,135.4950/34.6913,135.5065'
+          start: 'Zentis Osaka (Dojimahama)',
+          desc: 'Vlak en grotendeels autovrij langs het water van de Okawa-rivier, het groene Kema Sakuranomiya Park en de rozentuin van Nakanoshima Park.',
+          url: 'https://www.google.com/maps/dir/Zentis+Osaka/Kema+Sakuranomiya+Park,+Osaka/Nakanoshima+Park,+Osaka/Zentis+Osaka'
         },
         {
           id: 'run2',
@@ -1586,7 +2711,7 @@
           dist: '~8,8 km',
           start: 'Via Inn Prime Hiroshima Shinkansenguchi',
           desc: 'Over de verlaagde rivierpaden langs Shukkeien, Hiroshima Castle, A-Bomb Dome en Peace Memorial Park.',
-          url: 'https://www.google.com/maps/dir/34.3976,132.4754/34.4002,132.4675/34.4025,132.4590/34.3955,132.4536/34.3892,132.4542/34.3860,132.4668/34.3976,132.4754'
+          url: 'https://www.google.com/maps/dir/Via+Inn+Prime+Hiroshima+Shinkansenguchi/Hiroshima+Castle/Atomic+Bomb+Dome,+Hiroshima/Peace+Memorial+Park,+Hiroshima/Via+Inn+Prime+Hiroshima+Shinkansenguchi'
         },
         {
           id: 'run3a',
@@ -1594,15 +2719,31 @@
           dist: '~8,8 km',
           start: 'JR Kyushu Hotel Blossom Fukuoka',
           desc: 'Direct vanaf het hotel door rustig Tenjin naar de kasteelruïnes van Maizuru Park en de verende 2km-hardloopbaan van Ohori Park.',
-          url: 'https://www.google.com/maps/dir/33.5936,130.4063/33.5919,130.4024/33.5861,130.3832/33.5866,130.3763/33.5915,130.3752/33.5815,130.3765/33.5880,130.4015/33.5936,130.4063'
+          url: 'https://www.google.com/maps/dir/JR+Kyushu+Hotel+Blossom+Fukuoka/Maizuru+Park,+Fukuoka/Ohori+Park,+Fukuoka/JR+Kyushu+Hotel+Blossom+Fukuoka'
+        },
+        {
+          id: 'run3b',
+          title: 'Route 3B: Fukuoka · Hakata Haven & Bayside Lus',
+          dist: '~8,5 km',
+          start: 'JR Kyushu Hotel Blossom Fukuoka',
+          desc: 'Vlakke havenroute richting Bayside Place Hakata, Hakata Port Tower en Susaki Park.',
+          url: 'https://www.google.com/maps/dir/JR+Kyushu+Hotel+Blossom+Fukuoka/Bayside+Place+Hakata/Susaki+Park,+Fukuoka/JR+Kyushu+Hotel+Blossom+Fukuoka'
         },
         {
           id: 'run4',
           title: 'Route 4: Yufuin · Rijstvelden, Oita-rivier & Kinrin-meer',
           dist: '~8,0 km',
           start: 'Yufuin Baien Garden Resort',
-          desc: 'Ochtendrun rond 06:30 uur door de mistige vallei met zicht op Mount Yufu, langs de Oita-rivier en het dampende Kinrin-meer.',
-          url: 'https://www.google.com/maps/dir/33.2558,131.3524/33.2625,131.3551/33.2685,131.3620/33.2662,131.3688/33.2601,131.3655/33.2558,131.3524'
+          desc: 'Ochtendrun rond 06:30 uur door de mistige vallei met zicht op Mount Yufu, langs de Oita-rivier (Yufuin Station zijde) en het dampende Kinrin-meer.',
+          url: 'https://www.google.com/maps/dir/Yufuin+Baien+Garden+Resort/Yufuin+Station/Lake+Kinrin,+Yufuin/Yufuin+Baien+Garden+Resort'
+        },
+        {
+          id: 'run5',
+          title: 'Route 5: Nagasaki · Dejima Wharf & Seaside Park',
+          dist: '~8,2 km',
+          start: 'CANDEO HOTELS Nagasaki Shinchi Chinatown',
+          desc: 'Vlakke ochtendronde langs de havenpromenade van Dejima Wharf, Nagasaki Seaside Park en de waterkant.',
+          url: 'https://www.google.com/maps/dir/CANDEO+HOTELS+Nagasaki+Shinchi+Chinatown/Dejima+Wharf,+Nagasaki/Nagasaki+Seaside+Park/CANDEO+HOTELS+Nagasaki+Shinchi+Chinatown'
         }
       ],
 
@@ -1634,9 +2775,10 @@
       activeTab: 'itinerary',
       phaseFilter: 'all',
       daySearch: '',
+      destFilter: 'all',
       habitatFilter: 'all',
+      groupFilter: 'all',
       wildlifeSearch: '',
-      listSubTab: 'food',
       checkedItems: JSON.parse(localStorage.getItem('japan2027_checks_v2') || '{}')
     };
 
@@ -1645,6 +2787,7 @@
     function getSpeciesSvg(type) {
       const icons = {
         raptor: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#eef4fa"/><path d="M18 66 Q45 34 60 56 Q75 34 102 66 Q76 62 60 76 Q44 62 18 66Z" fill="#5c4033"/><circle cx="60" cy="49" r="7" fill="#5c4033"/></svg>`,
+        kurosagi: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#e2e8f0"/><path d="M58 28 Q72 28 70 42 L66 56 L78 76 L52 78 L56 54 Q46 42 58 28Z" fill="#1e293b"/><path d="M68 34 L88 38 L68 41Z" fill="#475569"/><path d="M60 78 L58 102 M68 78 L72 102" stroke="#84cc16" stroke-width="3.5" stroke-linecap="round"/></svg>`,
         mejiro: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#edf7ed"/><ellipse cx="62" cy="66" rx="22" ry="15" fill="#65a30d"/><circle cx="46" cy="52" r="11" fill="#65a30d"/><circle cx="44" cy="50" r="4.5" fill="#ffffff"/></svg>`,
         deer: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#fef3c7"/><ellipse cx="64" cy="68" rx="24" ry="15" fill="#b45309"/><circle cx="40" cy="40" r="9" fill="#b45309"/></svg>`,
         mudskipper: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#e7e5e4"/><ellipse cx="62" cy="68" rx="28" ry="12" fill="#57534e"/><circle cx="42" cy="54" r="5" fill="#ffffff"/><circle cx="51" cy="54" r="5" fill="#ffffff"/></svg>`,
@@ -1653,7 +2796,8 @@
         tanuki: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#f5efe6"/><circle cx="60" cy="64" r="26" fill="#927558"/><ellipse cx="49" cy="60" rx="8" ry="6" fill="#292524"/><ellipse cx="71" cy="60" rx="8" ry="6" fill="#292524"/></svg>`,
         serow: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#eef2f6"/><circle cx="60" cy="66" r="24" fill="#d1d5db"/><path d="M50 44 L46 26 M70 44 L74 26" stroke="#1f2937" stroke-width="4" stroke-linecap="round"/></svg>`,
         newt: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#fff1f2"/><path d="M26 60 Q58 46 94 64" stroke="#18181b" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M36 62 Q58 55 76 64" stroke="#ef4444" stroke-width="6" fill="none" stroke-linecap="round"/></svg>`,
-        oruri: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#eff6ff"/><ellipse cx="62" cy="68" rx="21" ry="15" fill="#1d4ed8"/><circle cx="45" cy="50" r="11" fill="#1e40af"/></svg>`
+        oruri: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#eff6ff"/><ellipse cx="62" cy="68" rx="21" ry="15" fill="#1d4ed8"/><circle cx="45" cy="50" r="11" fill="#1e40af"/></svg>`,
+        flora: `<svg viewBox="0 0 120 120"><rect width="120" height="120" rx="18" fill="#fdf2f8"/><circle cx="60" cy="44" r="14" fill="#ec4899"/><circle cx="44" cy="58" r="14" fill="#f472b6"/><circle cx="76" cy="58" r="14" fill="#f472b6"/><circle cx="50" cy="74" r="14" fill="#db2777"/><circle cx="70" cy="74" r="14" fill="#db2777"/><circle cx="60" cy="60" r="9" fill="#fef08a"/></svg>`
       };
       return icons[type] || icons.mejiro;
     }
@@ -1818,7 +2962,256 @@
       `;
     }
 
-    function renderStaysAndTransport() {
+    function renderDestinations() {
+      const destChips = [
+        { id: 'all', label: 'Alle bestemmingen' },
+        ...TRIP_DATA.destinations.map((d) => ({ id: d.id, label: d.name.split(' & ')[0] }))
+      ];
+
+      const visibleDests = TRIP_DATA.destinations.filter(
+        (d) => state.destFilter === 'all' || d.id === state.destFilter
+      );
+
+      return `
+        <div class="sticky-controls">
+          <div class="chip-row" style="padding-top:0;">
+            ${destChips.map((c) => `
+              <button type="button" data-dest="${c.id}"
+                class="chip-btn ${state.destFilter === c.id ? 'active-indigo' : ''}">
+                ${c.label}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="stack-lg">
+          ${visibleDests.map((dest) => {
+            const destRuns = TRIP_DATA.runs.filter((r) => dest.runs.includes(r.id));
+            return `
+              <section class="card">
+                <div class="card-top-row">
+                  <span class="eyebrow-accent">${dest.dates}</span>
+                  <span class="badge-indigo">Lokale Gids</span>
+                </div>
+                <h2 class="card-title" style="font-size:18px;">${dest.name}</h2>
+                <p class="card-sub">${dest.tagline}</p>
+
+                <div style="margin-top:14px;">
+                  <h3 style="font-size:14px; font-weight:700; color:var(--accent); margin-bottom:4px;">🍜 Lokaal Eten &amp; Drinken</h3>
+                  <div>
+                    ${dest.food.map((item) => `
+                      <div class="stop-row">
+                        <div style="font-weight:700; font-size:14px;">${item.dish}</div>
+                        <p class="card-body-text" style="margin-top:3px;">${item.desc}</p>
+                        <p style="font-size:12px; font-weight:600; color:var(--indigo); margin-top:4px;">📍 ${item.spots}</p>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <div class="callout callout-moss" style="margin-top:12px;">
+                  <strong>🌿 Natuur &amp; Bloei ter plekke (mei – juni):</strong> ${dest.nature}
+                </div>
+
+                <div class="callout callout-neutral" style="margin-top:10px;">
+                  <strong>💡 Praktische tip ter plekke:</strong> ${dest.tips}
+                </div>
+
+                ${destRuns.length > 0 ? `
+                  <div style="margin-top:14px;">
+                    <h3 style="font-size:14px; font-weight:700; color:var(--moss); margin-bottom:8px;">🏃‍♂️ Hardlooproute(s) vanaf je hotel</h3>
+                    <div class="stack-sm">
+                      ${destRuns.map((r) => `
+                        <div class="callout callout-neutral">
+                          <div class="card-top-row">
+                            <span style="font-weight:700; font-size:13.5px;">${r.title}</span>
+                            <span class="badge-moss">${r.dist}</span>
+                          </div>
+                          <p style="font-size:12.5px; margin-top:6px;">${r.desc}</p>
+                          <div style="margin-top:10px;">
+                            <a href="${r.url}" target="_blank" rel="noopener" class="btn-full btn-moss">
+                              🗺️ Open route in Google Maps
+                            </a>
+                          </div>
+                        </div>
+                      `).join('')}
+                    </div>
+                  </div>
+                ` : ''}
+              </section>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function renderMapcodes() {
+      return `
+        <div class="stack-md">
+          <div class="card">
+            <h2 class="section-heading">📍 Kyushu Roadtrip Navigatie &amp; GPS (22 – 28 mei)</h2>
+            <p class="card-body-text" style="color:var(--text-muted);">
+              Tik op <strong>Mapcode</strong> of <strong>Tel.nr.</strong> om direct te kopiëren voor de Toyota-navigatie, of tik op <strong>GPS</strong> om de locatie direct op de kaart te openen.
+            </p>
+          </div>
+
+          ${TRIP_DATA.mapcodeDays.map((group) => `
+            <section class="card">
+              <h3 style="font-size:14.5px; font-weight:700; color:var(--accent); padding-bottom:6px;">${group.dayTitle}</h3>
+              <div>
+                ${group.stops.map((s) => `
+                  <div class="stop-row">
+                    <div style="font-weight:700; font-size:14.5px;">${s.name}</div>
+                    <p class="card-sub" style="margin-top:3px;">${s.note}</p>
+                    <div class="btn-row">
+                      ${s.mapcode ? `
+                        <button type="button" data-copy="${s.mapcode}" data-label="Mapcode" class="btn-copy-primary">
+                          📋 Mapcode: ${s.mapcode}
+                        </button>
+                      ` : ''}
+                      ${s.phone ? `
+                        <button type="button" data-copy="${s.phone}" data-label="Telefoonnr." class="btn-copy-secondary">
+                          📞 Tel: ${s.phone}
+                        </button>
+                      ` : ''}
+                      ${s.gps ? `
+                        <a href="${s.mapsUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.mapsQuery || s.gps)}`}" target="_blank" rel="noopener" class="btn-copy-secondary" style="text-decoration:none; display:inline-flex; align-items:center;">
+                          📍 GPS (${s.gps}) ↗
+                        </a>
+                      ` : ''}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </section>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderWildlife() {
+      const habitats = [
+        { id: 'all', label: `Alle (${TRIP_DATA.wildlife.length})` },
+        { id: 'stad', label: '🏙️ Stad & Delta' },
+        { id: 'kust', label: '🌊 Zee & Kust' },
+        { id: 'vulkaan', label: '🌋 Vallei & Aso' },
+        { id: 'bos', label: '🌲 Bos & Kloof' }
+      ];
+
+      const groups = [
+        { id: 'all', label: 'Alle groepen' },
+        { id: 'vogels', label: '🦅 Vogels' },
+        { id: 'zoogdieren', label: '🦌 Zoogdieren' },
+        { id: 'overig', label: '🦎 Reptielen & Vissen' },
+        { id: 'insecten', label: '🦋 Insecten' },
+        { id: 'flora', label: '🌸 Flora & Bloei' }
+      ];
+
+      const filtered = TRIP_DATA.wildlife.filter((w) => {
+        const matchHab = state.habitatFilter === 'all' || w.habitat === state.habitatFilter;
+        const matchGroup = state.groupFilter === 'all' || w.group === state.groupFilter;
+        const q = state.wildlifeSearch.trim().toLowerCase();
+        const matchQ = !q ||
+          w.name.toLowerCase().includes(q) ||
+          w.jp.toLowerCase().includes(q) ||
+          w.latin.toLowerCase().includes(q) ||
+          w.where.toLowerCase().includes(q) ||
+          w.desc.toLowerCase().includes(q);
+        return matchHab && matchGroup && matchQ;
+      });
+
+      const groupOrder = [
+        { id: 'vogels', title: '🦅 Vogels (Mei – Juni)' },
+        { id: 'zoogdieren', title: '🦌 Zoogdieren (Mei – Juni)' },
+        { id: 'overig', title: '🦎 Reptielen, Amfibieën & Vissen' },
+        { id: 'insecten', title: '🦋 Insecten & Vuurvliegjes' },
+        { id: 'flora', title: '🌸 Flora & Bloei (12 mei – 2 juni)' }
+      ];
+
+      const renderCard = (w) => `
+        <article data-species-id="${w.id}" class="species-card">
+          <div class="species-media">
+            <div class="species-svg-wrap">${getSpeciesSvg(w.svgType)}</div>
+            <img
+              ${w.directUrl ? `data-direct-url="${w.directUrl}"` : ''}
+              data-wiki-file="${w.wikiFile}"
+              data-wiki-latin="${w.latin}"
+              data-wiki-width="320"
+              alt="${w.name}"
+              loading="lazy"
+              class="species-img hidden" />
+          </div>
+
+          <div class="species-content">
+            <div>
+              <div class="card-top-row">
+                <span class="badge-moss">${w.habitatLabel}</span>
+                <span style="font-size:11px; color:var(--text-muted); font-weight:600;">Vergroot ➔</span>
+              </div>
+              <h3 class="species-title">${w.name}</h3>
+              <p class="species-meta">${w.jp} · <em>${w.latin}</em></p>
+            </div>
+
+            <p class="species-desc">${w.desc}</p>
+
+            <div class="species-foot">
+              <span class="species-where">📍 ${w.where}</span>
+              <a href="${w.commonsUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="commons-link">
+                Foto's ↗
+              </a>
+            </div>
+          </div>
+        </article>
+      `;
+
+      const groupedHtml = groupOrder.map((grp) => {
+        const items = filtered.filter((w) => w.group === grp.id);
+        if (items.length === 0) return '';
+        return `
+          <section class="stack-sm">
+            <div class="card-top-row" style="padding: 4px 2px 0;">
+              <h2 class="section-heading">${grp.title}</h2>
+              <span class="badge-soft">${items.length} soorten</span>
+            </div>
+            ${items.map(renderCard).join('')}
+          </section>
+        `;
+      }).join('');
+
+      return `
+        <div class="sticky-controls">
+          <input id="wildlifeSearchInput" type="search" value="${state.wildlifeSearch.replace(/"/g, '&quot;')}"
+            placeholder="Zoek soort of bloei: Kwak, Rifreiger, Iris, Rozen, Tanuki..."
+            class="search-input" />
+          <div class="chip-row">
+            ${habitats.map((h) => `
+              <button type="button" data-habitat="${h.id}"
+                class="chip-btn ${state.habitatFilter === h.id ? 'active-moss' : ''}">
+                ${h.label}
+              </button>
+            `).join('')}
+          </div>
+          <div class="chip-row" style="padding-top:6px;">
+            ${groups.map((g) => `
+              <button type="button" data-group="${g.id}"
+                class="chip-btn ${state.groupFilter === g.id ? 'active-indigo' : ''}">
+                ${g.label}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="stack-lg">
+          ${filtered.length === 0 ? `
+            <div class="card" style="text-align:center; padding: 28px 16px;">
+              <p class="card-sub">Geen soorten gevonden voor "${state.wildlifeSearch}".</p>
+            </div>
+          ` : groupedHtml}
+        </div>
+      `;
+    }
+
+    function renderReisEnInfo() {
       return `
         <div class="stack-lg">
           <section class="card highlight">
@@ -1849,6 +3242,20 @@
           </section>
 
           <section class="stack-sm">
+            <h2 class="section-heading">🌤️ Weer, Klimaat &amp; Kledingadvies (12 mei – 2 juni)</h2>
+            ${TRIP_DATA.climateRegions.map((c) => `
+              <div class="card">
+                <div class="card-top-row">
+                  <span style="font-weight:700; color:var(--indigo);">${c.region}</span>
+                  <span class="badge-moss">${c.temps}</span>
+                </div>
+                <p class="card-body-text">${c.summary}</p>
+                <p class="card-sub" style="margin-top:8px; color:var(--text);"><strong>🧥 Advies:</strong> ${c.clothing}</p>
+              </div>
+            `).join('')}
+          </section>
+
+          <section class="stack-sm">
             <h2 class="section-heading">🏨 Accommodaties (19 nachten · 11 stops)</h2>
             ${TRIP_DATA.accommodations.map((a) => `
               <div class="card">
@@ -1862,217 +3269,31 @@
               </div>
             `).join('')}
           </section>
-        </div>
-      `;
-    }
 
-    function renderMapcodes() {
-      return `
-        <div class="stack-md">
-          <div class="card">
-            <h2 class="section-heading">📍 Kyushu Roadtrip Navigatie (22 – 28 mei)</h2>
-            <p class="card-body-text" style="color:var(--text-muted);">
-              Tik op <strong>Mapcode</strong> of <strong>Tel.nr.</strong> om direct te kopiëren. Voer de cijfers vóór het sterretje (*) in op de Toyota-navigatie.
-            </p>
-          </div>
-
-          ${TRIP_DATA.mapcodeDays.map((group) => `
-            <section class="card">
-              <h3 style="font-size:14.5px; font-weight:700; color:var(--accent); padding-bottom:6px;">${group.dayTitle}</h3>
-              <div>
-                ${group.stops.map((s) => `
-                  <div class="stop-row">
-                    <div style="font-weight:700; font-size:14.5px;">${s.name}</div>
-                    <p class="card-sub" style="margin-top:3px;">${s.note}</p>
-                    <div class="btn-row">
-                      ${s.mapcode ? `
-                        <button type="button" data-copy="${s.mapcode}" data-label="Mapcode" class="btn-copy-primary">
-                          📋 Mapcode: ${s.mapcode}
-                        </button>
-                      ` : ''}
-                      ${s.phone ? `
-                        <button type="button" data-copy="${s.phone}" data-label="Telefoonnr." class="btn-copy-secondary">
-                          📞 Tel: ${s.phone}
-                        </button>
-                      ` : ''}
-                    </div>
-                  </div>
-                `).join('')}
+          ${TRIP_DATA.checklists.map((cat) => `
+            <section class="stack-sm">
+              <h2 class="section-heading">✅ ${cat.category}</h2>
+              <div class="stack-sm">
+                ${cat.items.map((item) => {
+                  const checked = !!state.checkedItems[item.id];
+                  return `
+                    <label class="check-item">
+                      <input type="checkbox" data-check-id="${item.id}" ${checked ? 'checked' : ''} />
+                      <span class="check-text ${checked ? 'done' : ''}">${item.text}</span>
+                    </label>
+                  `;
+                }).join('')}
               </div>
             </section>
           `).join('')}
-        </div>
-      `;
-    }
 
-    function renderWildlife() {
-      const habitats = [
-        { id: 'all', label: `Alle (${TRIP_DATA.wildlife.length})` },
-        { id: 'stad', label: '🏙️ Stad & Delta' },
-        { id: 'kust', label: '🌊 Zee & Kust' },
-        { id: 'vulkaan', label: '🌋 Vallei & Aso' },
-        { id: 'bos', label: '🌲 Bos & Kloof' }
-      ];
-
-      const filtered = TRIP_DATA.wildlife.filter((w) => {
-        const matchHab = state.habitatFilter === 'all' || w.habitat === state.habitatFilter;
-        const q = state.wildlifeSearch.trim().toLowerCase();
-        const matchQ = !q ||
-          w.name.toLowerCase().includes(q) ||
-          w.jp.toLowerCase().includes(q) ||
-          w.latin.toLowerCase().includes(q) ||
-          w.where.toLowerCase().includes(q) ||
-          w.desc.toLowerCase().includes(q);
-        return matchHab && matchQ;
-      });
-
-      return `
-        <div class="sticky-controls">
-          <input id="wildlifeSearchInput" type="search" value="${state.wildlifeSearch.replace(/"/g, '&quot;')}"
-            placeholder="Zoek soort: Mejiro, Tanuki, Kamoshika, Mutsugoro..."
-            class="search-input" />
-          <div class="chip-row">
-            ${habitats.map((h) => `
-              <button type="button" data-habitat="${h.id}"
-                class="chip-btn ${state.habitatFilter === h.id ? 'active-moss' : ''}">
-                ${h.label}
-              </button>
-            `).join('')}
-          </div>
-        </div>
-
-        <div class="stack-sm">
-          ${filtered.length === 0 ? `
-            <div class="card" style="text-align:center; padding: 28px 16px;">
-              <p class="card-sub">Geen soorten gevonden voor "${state.wildlifeSearch}".</p>
-            </div>
-          ` : filtered.map((w) => `
-            <article data-species-id="${w.id}" class="species-card">
-              <div class="species-media">
-                <div class="species-svg-wrap">${getSpeciesSvg(w.svgType)}</div>
-                <img
-                  data-wiki-file="${w.wikiFile}"
-                  data-wiki-latin="${w.latin}"
-                  data-wiki-width="320"
-                  alt="${w.name}"
-                  loading="lazy"
-                  class="species-img hidden" />
-              </div>
-
-              <div class="species-content">
-                <div>
-                  <div class="card-top-row">
-                    <span class="badge-moss">${w.habitatLabel}</span>
-                    <span style="font-size:11px; color:var(--text-muted); font-weight:600;">Vergroot ➔</span>
-                  </div>
-                  <h3 class="species-title">${w.name}</h3>
-                  <p class="species-meta">${w.jp} · <em>${w.latin}</em></p>
-                </div>
-
-                <p class="species-desc">${w.desc}</p>
-
-                <div class="species-foot">
-                  <span class="species-where">📍 ${w.where}</span>
-                  <a href="${w.commonsUrl}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="commons-link">
-                    Foto's ↗
-                  </a>
-                </div>
-              </div>
-            </article>
-          `).join('')}
-        </div>
-      `;
-    }
-
-    function renderLists() {
-      const subTabs = [
-        { id: 'food', label: '🍜 Eten & Drinken' },
-        { id: 'runs', label: '🏃‍♂️ Hardlooproutes' },
-        { id: 'check', label: '🎒 Inpak & Acties' }
-      ];
-
-      let inner = '';
-      if (state.listSubTab === 'food') {
-        inner = `
-          <div class="stack-md">
-            ${TRIP_DATA.foodRegions.map((reg) => `
-              <section class="card">
-                <h3 style="font-size:15px; font-weight:700; color:var(--accent);">${reg.region}</h3>
-                <div>
-                  ${reg.items.map((item) => `
-                    <div class="stop-row">
-                      <div style="font-weight:700; font-size:14.5px;">${item.dish}</div>
-                      <p class="card-body-text" style="margin-top:4px;">${item.desc}</p>
-                      <p style="font-size:12px; font-weight:600; color:var(--indigo); margin-top:4px;">📍 ${item.spots}</p>
-                    </div>
-                  `).join('')}
-                </div>
-              </section>
-            `).join('')}
-          </div>
-        `;
-      } else if (state.listSubTab === 'runs') {
-        inner = `
-          <div class="stack-sm">
-            ${TRIP_DATA.runs.map((r) => `
-              <div class="card">
-                <div class="card-top-row">
-                  <span style="font-weight:700; color:var(--moss);">${r.dist}</span>
-                  <span class="card-sub">Start: ${r.start}</span>
-                </div>
-                <h3 class="card-title">${r.title}</h3>
-                <p class="card-body-text">${r.desc}</p>
-                <div style="margin-top:12px;">
-                  <a href="${r.url}" target="_blank" rel="noopener" class="btn-full btn-moss">
-                    🗺️ Open GPS-route in Google Maps
-                  </a>
-                </div>
-              </div>
-            `).join('')}
-          </div>
-        `;
-      } else {
-        inner = `
-          <div class="stack-lg">
-            ${TRIP_DATA.checklists.map((cat) => `
-              <section class="stack-sm">
-                <h3 class="section-heading">${cat.category}</h3>
-                <div class="stack-sm">
-                  ${cat.items.map((item) => {
-                    const checked = !!state.checkedItems[item.id];
-                    return `
-                      <label class="check-item">
-                        <input type="checkbox" data-check-id="${item.id}" ${checked ? 'checked' : ''} />
-                        <span class="check-text ${checked ? 'done' : ''}">${item.text}</span>
-                      </label>
-                    `;
-                  }).join('')}
-                </div>
-              </section>
-            `).join('')}
-
-            <section class="callout callout-accent">
-              <h3 style="font-weight:700; font-size:14px; color:var(--accent);">⚠️ Belangrijkste Aandachtspunten</h3>
-              <ul class="bullet-list" style="margin-top:8px;">
-                <li><span class="bullet-dot">•</span><span>Geen verkoudheidspillen/neussprays met <em>pseudo-efedrine</em> of <em>codeïne</em> meenemen.</span></li>
-                <li><span class="bullet-dot">•</span><span>Zakmessen/multitools (&gt;6 cm) nooit in broekzak of handbagage; alleen in ruimbagage.</span></li>
-              </ul>
-            </section>
-          </div>
-        `;
-      }
-
-      return `
-        <div class="stack-md">
-          <div class="segmented-bar">
-            ${subTabs.map((t) => `
-              <button type="button" data-subtab="${t.id}"
-                class="seg-btn ${state.listSubTab === t.id ? 'active' : ''}">
-                ${t.label}
-              </button>
-            `).join('')}
-          </div>
-          ${inner}
+          <section class="callout callout-accent">
+            <h3 style="font-weight:700; font-size:14px; color:var(--accent);">⚠️ Belangrijkste Aandachtspunten</h3>
+            <ul class="bullet-list" style="margin-top:8px;">
+              <li><span class="bullet-dot">•</span><span>Geen verkoudheidspillen/neussprays met <em>pseudo-efedrine</em> of <em>codeïne</em> meenemen.</span></li>
+              <li><span class="bullet-dot">•</span><span>Zakmessen/multitools (&gt;6 cm) nooit in broekzak of handbagage; alleen in ruimbagage.</span></li>
+            </ul>
+          </section>
         </div>
       `;
     }
@@ -2129,7 +3350,7 @@
 
       document.getElementById('modalBackdrop').classList.remove('hidden');
 
-      const thumbUrl = await fetchWikimediaThumb(w.wikiFile, w.latin, 800);
+      const thumbUrl = w.directUrl || await fetchWikimediaThumb(w.wikiFile, w.latin, 800);
       const modalImg = document.getElementById('modalSpeciesPhoto');
       if (thumbUrl && modalImg) {
         modalImg.src = thumbUrl;
@@ -2158,8 +3379,8 @@
             if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
           });
         }
-      } else if (state.activeTab === 'stays') {
-        main.innerHTML = renderStaysAndTransport();
+      } else if (state.activeTab === 'destinations') {
+        main.innerHTML = renderDestinations();
       } else if (state.activeTab === 'mapcodes') {
         main.innerHTML = renderMapcodes();
       } else if (state.activeTab === 'wildlife') {
@@ -2174,8 +3395,8 @@
           });
         }
         hydrateVisibleWildlifeImages();
-      } else if (state.activeTab === 'lists') {
-        main.innerHTML = renderLists();
+      } else if (state.activeTab === 'info') {
+        main.innerHTML = renderReisEnInfo();
       }
     }
 
@@ -2193,15 +3414,21 @@
         renderApp();
         return;
       }
+      const destBtn = e.target.closest('[data-dest]');
+      if (destBtn) {
+        state.destFilter = destBtn.getAttribute('data-dest');
+        renderApp();
+        return;
+      }
       const habitatBtn = e.target.closest('[data-habitat]');
       if (habitatBtn) {
         state.habitatFilter = habitatBtn.getAttribute('data-habitat');
         renderApp();
         return;
       }
-      const subTabBtn = e.target.closest('[data-subtab]');
-      if (subTabBtn) {
-        state.listSubTab = subTabBtn.getAttribute('data-subtab');
+      const groupBtn = e.target.closest('[data-group]');
+      if (groupBtn) {
+        state.groupFilter = groupBtn.getAttribute('data-group');
         renderApp();
         return;
       }
@@ -2237,8 +3464,20 @@
       if (e.target.id === 'modalBackdrop') closeModal();
     });
 
-    applyInitialTheme();
-    renderApp();
+    function bootApp() {
+      try {
+        applyInitialTheme();
+        renderApp();
+      } catch (err) {
+        console.error('Fout bij opstarten:', err);
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootApp, { once: true });
+    } else {
+      bootApp();
+    }
   </script>
 </body>
 </html>
